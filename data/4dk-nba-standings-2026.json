@@ -1,7 +1,7 @@
 {
   "league": "NBA",
   "season": "2026-27",
-  "updated_utc": "2026-11-29 17:03 UTC",
+  "updated_utc": "2026-11-29 23:16 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
   "status": "verified",
   "teams": [
@@ -138,6 +138,17 @@
       "group": "overall"
     },
     {
+      "id": "14",
+      "name": "Miami Heat",
+      "abbreviation": "MIA",
+      "wins": 12,
+      "losses": 7,
+      "ties": null,
+      "pct": 0.632,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+      "group": "overall"
+    },
+    {
       "id": "18",
       "name": "New York Knicks",
       "abbreviation": "NY",
@@ -146,17 +157,6 @@
       "ties": null,
       "pct": 0.632,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-      "group": "overall"
-    },
-    {
-      "id": "14",
-      "name": "Miami Heat",
-      "abbreviation": "MIA",
-      "wins": 11,
-      "losses": 7,
-      "ties": null,
-      "pct": 0.611,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
       "group": "overall"
     },
     {
@@ -197,9 +197,9 @@
       "name": "Cleveland Cavaliers",
       "abbreviation": "CLE",
       "wins": 9,
-      "losses": 10,
+      "losses": 11,
       "ties": null,
-      "pct": 0.474,
+      "pct": 0.45,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
       "group": "overall"
     },
