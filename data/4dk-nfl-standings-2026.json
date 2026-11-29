@@ -1,7 +1,7 @@
 {
   "league": "NFL",
   "season": "2026",
-  "updated_utc": "2026-11-28 00:38 UTC",
+  "updated_utc": "2026-11-29 23:16 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/football/nfl/standings",
   "status": "verified",
   "teams": [
@@ -39,6 +39,17 @@
       "group": "overall"
     },
     {
+      "id": "4",
+      "name": "Cincinnati Bengals",
+      "abbreviation": "CIN",
+      "wins": 8,
+      "losses": 3,
+      "ties": 0,
+      "pct": 0.727,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+      "group": "overall"
+    },
+    {
       "id": "7",
       "name": "Denver Broncos",
       "abbreviation": "DEN",
@@ -61,6 +72,17 @@
       "group": "overall"
     },
     {
+      "id": "30",
+      "name": "Jacksonville Jaguars",
+      "abbreviation": "JAX",
+      "wins": 8,
+      "losses": 3,
+      "ties": 0,
+      "pct": 0.727,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+      "group": "overall"
+    },
+    {
       "id": "12",
       "name": "Kansas City Chiefs",
       "abbreviation": "KC",
@@ -72,35 +94,13 @@
       "group": "overall"
     },
     {
-      "id": "4",
-      "name": "Cincinnati Bengals",
-      "abbreviation": "CIN",
-      "wins": 7,
-      "losses": 3,
-      "ties": 0,
-      "pct": 0.7,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-      "group": "overall"
-    },
-    {
-      "id": "30",
-      "name": "Jacksonville Jaguars",
-      "abbreviation": "JAX",
-      "wins": 7,
-      "losses": 3,
-      "ties": 0,
-      "pct": 0.7,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-      "group": "overall"
-    },
-    {
       "id": "16",
       "name": "Minnesota Vikings",
       "abbreviation": "MIN",
-      "wins": 7,
+      "wins": 8,
       "losses": 3,
       "ties": 0,
-      "pct": 0.7,
+      "pct": 0.727,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
       "group": "overall"
     },
@@ -108,10 +108,10 @@
       "id": "19",
       "name": "New York Giants",
       "abbreviation": "NYG",
-      "wins": 6,
+      "wins": 7,
       "losses": 3,
       "ties": 1,
-      "pct": 0.65,
+      "pct": 0.682,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
       "group": "overall"
     },
@@ -193,6 +193,17 @@
       "group": "overall"
     },
     {
+      "id": "34",
+      "name": "Houston Texans",
+      "abbreviation": "HOU",
+      "wins": 5,
+      "losses": 6,
+      "ties": 0,
+      "pct": 0.455,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+      "group": "overall"
+    },
+    {
       "id": "28",
       "name": "Washington Commanders",
       "abbreviation": "WSH",
@@ -212,28 +223,6 @@
       "ties": 0,
       "pct": 0.417,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-      "group": "overall"
-    },
-    {
-      "id": "34",
-      "name": "Houston Texans",
-      "abbreviation": "HOU",
-      "wins": 4,
-      "losses": 6,
-      "ties": 0,
-      "pct": 0.4,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-      "group": "overall"
-    },
-    {
-      "id": "33",
-      "name": "Baltimore Ravens",
-      "abbreviation": "BAL",
-      "wins": 4,
-      "losses": 7,
-      "ties": 0,
-      "pct": 0.364,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
       "group": "overall"
     },
     {
@@ -259,25 +248,25 @@
       "group": "overall"
     },
     {
-      "id": "1",
-      "name": "Atlanta Falcons",
-      "abbreviation": "ATL",
-      "wins": 3,
-      "losses": 7,
+      "id": "33",
+      "name": "Baltimore Ravens",
+      "abbreviation": "BAL",
+      "wins": 4,
+      "losses": 8,
       "ties": 0,
-      "pct": 0.3,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+      "pct": 0.333,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
       "group": "overall"
     },
     {
-      "id": "18",
-      "name": "New Orleans Saints",
-      "abbreviation": "NO",
-      "wins": 3,
-      "losses": 7,
+      "id": "20",
+      "name": "New York Jets",
+      "abbreviation": "NYJ",
+      "wins": 4,
+      "losses": 8,
       "ties": 0,
-      "pct": 0.3,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+      "pct": 0.333,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
       "group": "overall"
     },
     {
@@ -303,25 +292,36 @@
       "group": "overall"
     },
     {
+      "id": "1",
+      "name": "Atlanta Falcons",
+      "abbreviation": "ATL",
+      "wins": 3,
+      "losses": 8,
+      "ties": 0,
+      "pct": 0.273,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+      "group": "overall"
+    },
+    {
+      "id": "18",
+      "name": "New Orleans Saints",
+      "abbreviation": "NO",
+      "wins": 3,
+      "losses": 8,
+      "ties": 0,
+      "pct": 0.273,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+      "group": "overall"
+    },
+    {
       "id": "11",
       "name": "Indianapolis Colts",
       "abbreviation": "IND",
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
-      "pct": 0.273,
+      "pct": 0.25,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-      "group": "overall"
-    },
-    {
-      "id": "20",
-      "name": "New York Jets",
-      "abbreviation": "NYJ",
-      "wins": 3,
-      "losses": 8,
-      "ties": 0,
-      "pct": 0.273,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
       "group": "overall"
     },
     {
@@ -340,9 +340,9 @@
       "name": "Miami Dolphins",
       "abbreviation": "MIA",
       "wins": 1,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "pct": 0.1,
+      "pct": 0.091,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
       "group": "overall"
     },
@@ -351,9 +351,9 @@
       "name": "Tennessee Titans",
       "abbreviation": "TEN",
       "wins": 1,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "pct": 0.1,
+      "pct": 0.091,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
       "group": "overall"
     }
