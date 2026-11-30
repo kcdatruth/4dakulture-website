@@ -2,8 +2,20 @@
   "version": 1,
   "season": 2026,
   "current_week": 12,
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "articles": [
+    {
+      "type": "SUNDAY",
+      "week": 12,
+      "date": "2026-11-29",
+      "title": "What We Learned Sunday · Week 12 Deluxe",
+      "url": "nfl-sunday-recap-week12-2026.html",
+      "summary": "San Francisco erases a 14-point deficit behind nine sacks. Stevenson scores four times, the Giants win on a punt return, and Mendoza earns his first win under the Sunday night lights.",
+      "snf_spotlight": {
+        "fragment": "snf",
+        "title": "Raiders 16, Browns 13 · Mendoza’s first win"
+      }
+    },
     {
       "type": "TNF",
       "week": 12,
