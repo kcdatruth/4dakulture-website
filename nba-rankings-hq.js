@@ -7,7 +7,7 @@
   const root = document.getElementById('rankings-app');
   const panel = document.getElementById('hub-panel');
   if (!root || !panel) return;
-  const PLAYER_SOURCE = 'top-50-nba-players-2026-27.html';
+  const PLAYER_SOURCE = 'nba-top-50-december-2026.html';
   const TEAM_SOURCE = 'nba-power-rankings-2026-27.html';
   const state = {tab:'players', filter:'all', search:'', playerRank:1, teamRank:1, compareA:1, compareB:2, players:[], teams:[], history:null};
   const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
@@ -18,7 +18,7 @@
   const essays = arr => arr.map(p=>`<p>${esc(p)}</p>`).join('');
   const motion = (name, current, previous) => {
     if (!previous) return { label:'INITIAL', prior:'—', cls:'', line:'Opening-night edition • no previous ranking' };
-    if (!Object.prototype.hasOwnProperty.call(previous, name)) return { label:'NEW', prior:'NR', cls:'new', line:'New to the November Top 50' };
+    if (!Object.prototype.hasOwnProperty.call(previous, name)) return { label:'NEW', prior:'NR', cls:'new', line:'New to the December Top 50' };
     const old = Number(previous[name]);
     if (!Number.isInteger(old) || old < 1) return {label:'INITIAL', prior:'—', cls:'', line:'No verified previous ranking'};
     const d = old-current;
@@ -50,7 +50,7 @@
       };
     }).filter(p=>p.rank>=1&&p.rank<=50&&p.name).sort((a,b)=>a.rank-b.rank);
     if (players.length!==50 || new Set(players.map(p=>p.rank)).size!==50) throw new Error('Top 50 article did not return all 50 uniquely ranked players.');
-    return {players,history};
+    history={previous:Object.fromEntries([...doc.querySelectorAll('section.rank-entry[id^="rank-"]')].map(c=>[text(c.querySelector('h2')),Number(text(c.querySelectorAll('.rm-value')[1]).replace('#',''))]).filter(([name,rank])=>name&&rank>0))}; return {players,history};
   }
   function readTeams(doc) {
     const teams=[...doc.querySelectorAll('section.team-card[id^="rank-"]')].map(section=>{
@@ -110,8 +110,8 @@
     const movement=motion(p.name,p.rank,state.history?.previous);
     return `<article class="profile" id="active-ranking-profile" aria-label="4DK profile: ${esc(p.name)}">
      <div class="profile-hero"><img class="profile-hero-image" src="${esc(p.image)}" alt="Portrait of ${esc(p.name)}" loading="lazy" decoding="async" onerror="this.hidden=true"><div class="profile-hero-content"><span class="eyebrow">FULL 4DK PLAYER PROFILE</span><div class="profile-rank">#${p.rank}</div><h3>${esc(p.name)}</h3><div class="subtitle">${esc(p.team)} • ${esc(p.position)}</div><div class="profile-movement-top" style="display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px;padding:10px 14px;border:1px solid #b88b5d;background:#211c21;color:#f2cc8a;font-size:14px;font-weight:900;letter-spacing:.04em"><span>RANK MOVEMENT</span><strong style="font-size:20px;color:#f4d092">${esc(movement.label)}</strong><small style="color:#ddd0c4;font-weight:600">PREVIOUS ${esc(movement.prior)}</small></div></div></div>
-     <div class="profile-inner"><div class="facts"><div class="fact"><small>AGE · NOV 3, 2026</small><strong>${esc(p.age)}</strong></div><div class="fact"><small>CURRENT RANK</small><strong>#${p.rank}</strong></div><div class="fact"><small>PREVIOUS RANK</small><strong>${esc(movement.prior)}</strong></div></div>
-     <h4>${esc(p.statLabel||'2025–26 REGULAR SEASON')}</h4><div class="statline">${esc(p.stats||'No stat line listed in original profile')}</div>
+     <div class="profile-inner"><div class="facts"><div class="fact"><small>AGE · DEC 1, 2026</small><strong>${esc(p.age)}</strong></div><div class="fact"><small>CURRENT RANK</small><strong>#${p.rank}</strong></div><div class="fact"><small>PREVIOUS RANK</small><strong>${esc(movement.prior)}</strong></div></div>
+     <h4>${esc(p.statLabel||'2026–27 REGULAR SEASON')}</h4><div class="statline">${esc(p.stats||'No stat line listed in original profile')}</div>
      <div class="movement-banner"><span>RANKING HISTORY<br>${esc(movement.line)}</span><b>${esc(movement.label)}</b></div>
      <div class="analysis"><h4>THE COMPLETE 4DK BREAKDOWN</h4>${essays(p.content)||'<p>Read the original feature for the full 4DK analysis.</p>'}</div>
      <a class="source-cta" href="${esc(p.href)}">OPEN THE ORIGINAL PLAYER ARTICLE <span aria-hidden="true">↗</span></a>
@@ -175,9 +175,9 @@
     const newcomers=havePrevious?changes.filter(p=>p.motion.cls==='new').length:0;
     panel.innerHTML=`<div class="hub-title"><div><span class="eyebrow">4DK RANKING ARCHIVE • 2026–27</span><h2>EVERY MOVE HAS TO BE EARNED.</h2><p>Historic comparisons use actual 4DK ranking editions. No invented rises, falls or weekly shifts.</p></div></div>
       <div class="history"><span class="eyebrow">${havePrevious?'LATEST VERIFIED COMPARISON':'OPENING-NIGHT BASELINE'}</span><h3>${havePrevious?'A REAL RANKING-TO-RANKING COMPARISON.':'THE FIRST 50. THE STARTING LINE.'}</h3>
-       <p>${havePrevious?'November 3, 2026 rankings compared with the October 16 opening edition. Returning players show verified movement; new additions are marked NEW.':'The currently published 4DK Top 50 establishes the initial 2026–27 edition. Since the ranking-history file contains no prior edition, every player is correctly labeled INITIAL. No arrows appear until a later editorial update supplies an authentic previous-rank map.'}</p>
+       <p>${havePrevious?'December 1, 2026 rankings compared with the November edition. Returning players show verified movement; new additions are marked NEW.':'The currently published 4DK Top 50 establishes the initial 2026–27 edition. Since the ranking-history file contains no prior edition, every player is correctly labeled INITIAL. No arrows appear until a later editorial update supplies an authentic previous-rank map.'}</p>
        <div class="history-grid"><div class="history-box"><b>${havePrevious?up:50}</b><small>${havePrevious?'RANKED HIGHER':'INITIAL POSITIONS'}</small></div><div class="history-box"><b>${havePrevious?down:'—'}</b><small>${havePrevious?'RANKED LOWER':'PRIOR EDITION'}</small></div><div class="history-box"><b>${havePrevious?same:'0'}</b><small>${havePrevious?'UNCHANGED':'VERIFIED MOVES'}</small></div></div>
-       <p class="history-newcomers">${havePrevious?`${newcomers} new entries in the November edition. Returning players compared with October 16.`:''}</p><div class="history-legend"><span><b>↑</b> Higher rank</span><span><b>↓</b> Lower rank</span><span><b>→</b> No change</span><span><b>NEW</b> New entry</span><span><b>INITIAL</b> First edition</span></div>
+       <p class="history-newcomers">${havePrevious?`${newcomers} new entries in the December edition. Returning players compared with November.`:''}</p><div class="history-legend"><span><b>↑</b> Higher rank</span><span><b>↓</b> Lower rank</span><span><b>→</b> No change</span><span><b>NEW</b> New entry</span><span><b>INITIAL</b> First edition</span></div>
       </div><div class="board"><div class="board-head"><strong>PLAYER RANK MOVEMENT • SOURCE HISTORY</strong><small>ALL 50</small></div><div class="board-scroll" data-history-list></div></div>
       <div class="history-footer">Power rankings: the 30-team preseason board is a baseline as well. No regular-season team movement is implied or automatically generated.</div>`;
     const list=panel.querySelector('[data-history-list]');
@@ -208,7 +208,7 @@
       <h3>${esc(p.name)}</h3>
       <span class="compare-team">${esc(p.team)} · ${esc(p.position)}</span>
       <div class="compare-portrait">${comparePhoto(p)}</div>
-      <div class="compare-player-footer"><span>AGE · NOV 3, 2026</span><strong>${esc(p.age)}</strong></div>
+      <div class="compare-player-footer"><span>AGE · DEC 1, 2026</span><strong>${esc(p.age)}</strong></div>
     </div>`;
   }
   function compareOptions(selected,other) {
@@ -359,7 +359,7 @@
     }
     roundRect(ctx,W/2-54,top+cardH*.43,108,94,48,'#b6383d');ctx.fillStyle='#fff';ctx.font='900 47px Impact, sans-serif';ctx.fillText('VS',W/2-30,top+cardH*.43+62);
     const statTop=top+cardH+55;
-    ctx.fillStyle='#edc887';ctx.font='900 37px Impact, sans-serif';ctx.fillText('2025–26 • BY THE NUMBERS',55,statTop);
+    ctx.fillStyle='#edc887';ctx.font='900 37px Impact, sans-serif';ctx.fillText('2026–27 • BY THE NUMBERS',55,statTop);
     const fields=[['PPG','POINTS'],['RPG','REBOUNDS'],['APG','ASSISTS']];
     const fieldGap=story?86:65;
     fields.forEach(([code,label],i)=>{const y=statTop+50+i*fieldGap;const av=publishedStat(a,code),bv=publishedStat(b,code);
@@ -410,12 +410,12 @@
      <button class="compare-swap" type="button" id="compare-swap" aria-label="Swap player positions" title="Swap players">⇄ <span>SWAP</span></button>
      <label for="compare-select-b">PLAYER TWO<select id="compare-select-b">${compareOptions(b.rank,a.rank)}</select></label></div>
     <div class="compare-presets" role="group" aria-label="Quick matchup examples"><span>QUICK MATCHUPS</span>
-      <button type="button" data-matchup="1-2">WEMBY / SGA</button><button type="button" data-matchup="3-4">LUKA / JOKIĆ</button><button type="button" data-matchup="44-48">FLAGG / JA</button>
+      <button type="button" data-matchup="1-3">WEMBY / SGA</button><button type="button" data-matchup="2-5">LUKA / JOKIĆ</button><button type="button" data-matchup="24-25">FLAGG / WAGNER</button>
     </div>
     <div class="compare-card-grid">${comparePortrait(a,'a')}<div class="compare-vs" aria-hidden="true">VS</div>${comparePortrait(b,'b')}</div>
     <div class="compare-rank-note"><span><b>4DK BOARD POSITION</b><br>#${a.rank} ${esc(a.name)} · #${b.rank} ${esc(b.name)}</span>
        <span class="compare-rank-gap">${Math.abs(a.rank-b.rank)} RANK ${Math.abs(a.rank-b.rank)===1?'PLACE':'PLACES'} APART</span></div>
-    <div class="compare-stats"><div class="compare-stats-head"><span class="eyebrow">2025–26 · PUBLISHED PLAYER STAT LINES</span><h3>BY THE NUMBERS.</h3><p>Values are read directly from our existing Top 50. Bars are proportional within each statistic, not a composite score.</p></div>
+    <div class="compare-stats"><div class="compare-stats-head"><span class="eyebrow">2026–27 · PUBLISHED PLAYER STAT LINES</span><h3>BY THE NUMBERS.</h3><p>Values are read directly from our existing Top 50. Bars are proportional within each statistic, not a composite score.</p></div>
       <div class="compare-metric-names"><span>${esc(a.name)}</span><span>${esc(b.name)}</span></div>
       ${compareMetric(a,b,'POINTS','PPG')}${compareMetric(a,b,'REBOUNDS','RPG')}${compareMetric(a,b,'ASSISTS','APG')}
       ${compareMetric(a,b,'GAMES PLAYED','G')}${compareMetric(a,b,'FIELD GOAL %','FG%')}
