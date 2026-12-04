@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "checked_utc": "2026-12-03 09:23 UTC",
+  "checked_utc": "2026-12-04 16:22 UTC",
   "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
   "status": "verified",
-  "matched": 488,
+  "matched": 490,
   "identity_column": "athlete_id",
   "players": {
     "aarongordon": {
@@ -49,15 +49,15 @@
     "acebailey": {
       "name": "Ace Bailey",
       "athlete_id": "4873138.0",
-      "games": 22,
-      "ppg": 13.9,
-      "rpg": 6.0,
+      "games": 23,
+      "ppg": 13.8,
+      "rpg": 6.1,
       "apg": 2.0,
-      "spg": 1.0,
+      "spg": 1.1,
       "bpg": 1.0,
-      "fg_pct": 45.9,
-      "fg3_pct": 28.9,
-      "ft_pct": 77.4
+      "fg_pct": 45.7,
+      "fg3_pct": 28.8,
+      "ft_pct": 78.8
     },
     "adaymara": {
       "name": "Aday Mara",
@@ -114,14 +114,14 @@
     "ajdybantsa": {
       "name": "AJ Dybantsa",
       "athlete_id": "5142718.0",
-      "games": 17,
-      "ppg": 16.7,
-      "rpg": 7.1,
+      "games": 18,
+      "ppg": 17.2,
+      "rpg": 7.4,
       "apg": 3.1,
       "spg": 1.1,
-      "bpg": 0.4,
-      "fg_pct": 41.4,
-      "fg3_pct": 28.1,
+      "bpg": 0.3,
+      "fg_pct": 42.8,
+      "fg3_pct": 28.4,
       "ft_pct": 72.3
     },
     "ajgreen": {
@@ -192,15 +192,15 @@
     "alexsarr": {
       "name": "Alex Sarr",
       "athlete_id": "5160992.0",
-      "games": 20,
-      "ppg": 10.8,
-      "rpg": 6.4,
+      "games": 21,
+      "ppg": 10.5,
+      "rpg": 6.3,
       "apg": 1.5,
       "spg": 0.8,
-      "bpg": 1.2,
-      "fg_pct": 52.2,
-      "fg3_pct": 34.3,
-      "ft_pct": 68.4
+      "bpg": 1.1,
+      "fg_pct": 51.9,
+      "fg3_pct": 35.2,
+      "ft_pct": 67.5
     },
     "alhorford": {
       "name": "Al Horford",
@@ -309,15 +309,15 @@
     "andrewwiggins": {
       "name": "Andrew Wiggins",
       "athlete_id": "3059319.0",
-      "games": 20,
+      "games": 21,
       "ppg": 8.8,
-      "rpg": 2.9,
-      "apg": 1.6,
+      "rpg": 2.8,
+      "apg": 1.5,
       "spg": 0.6,
       "bpg": 0.8,
-      "fg_pct": 43.2,
-      "fg3_pct": 32.0,
-      "ft_pct": 86.7
+      "fg_pct": 42.5,
+      "fg3_pct": 31.6,
+      "ft_pct": 85.3
     },
     "anferneesimons": {
       "name": "Anfernee Simons",
@@ -348,15 +348,15 @@
     "anthonydavis": {
       "name": "Anthony Davis",
       "athlete_id": "6583.0",
-      "games": 18,
-      "ppg": 25.3,
-      "rpg": 10.1,
-      "apg": 2.3,
+      "games": 19,
+      "ppg": 24.9,
+      "rpg": 10.3,
+      "apg": 2.4,
       "spg": 1.2,
-      "bpg": 1.2,
-      "fg_pct": 53.1,
-      "fg3_pct": 33.3,
-      "ft_pct": 82.6
+      "bpg": 1.3,
+      "fg_pct": 52.6,
+      "fg3_pct": 32.6,
+      "ft_pct": 82.4
     },
     "anthonyedwards": {
       "name": "Anthony Edwards",
@@ -452,15 +452,15 @@
     "bamadebayo": {
       "name": "Bam Adebayo",
       "athlete_id": "4066261.0",
-      "games": 20,
-      "ppg": 18.8,
-      "rpg": 8.4,
-      "apg": 3.5,
-      "spg": 1.9,
+      "games": 21,
+      "ppg": 19.0,
+      "rpg": 8.6,
+      "apg": 3.8,
+      "spg": 1.8,
       "bpg": 0.7,
-      "fg_pct": 52.0,
-      "fg3_pct": 25.8,
-      "ft_pct": 74.5
+      "fg_pct": 51.7,
+      "fg3_pct": 26.9,
+      "ft_pct": 71.8
     },
     "baylorscheierman": {
       "name": "Baylor Scheierman",
@@ -530,14 +530,14 @@
     "bilalcoulibaly": {
       "name": "Bilal Coulibaly",
       "athlete_id": "5104155.0",
-      "games": 20,
-      "ppg": 7.2,
-      "rpg": 4.2,
+      "games": 21,
+      "ppg": 6.8,
+      "rpg": 4.0,
       "apg": 0.8,
-      "spg": 0.9,
+      "spg": 0.8,
       "bpg": 1.0,
-      "fg_pct": 44.8,
-      "fg3_pct": 27.6,
+      "fg_pct": 44.4,
+      "fg3_pct": 27.1,
       "ft_pct": 74.2
     },
     "blakewesley": {
@@ -556,14 +556,14 @@
     "bobbyportis": {
       "name": "Bobby Portis",
       "athlete_id": "3064482.0",
-      "games": 20,
+      "games": 21,
       "ppg": 7.3,
-      "rpg": 5.5,
+      "rpg": 5.6,
       "apg": 1.3,
       "spg": 0.8,
-      "bpg": 0.4,
+      "bpg": 0.3,
       "fg_pct": 37.9,
-      "fg3_pct": 30.4,
+      "fg3_pct": 31.0,
       "ft_pct": 80.0
     },
     "bogdanbogdanovic": {
@@ -699,15 +699,15 @@
     "bricesensabaugh": {
       "name": "Brice Sensabaugh",
       "athlete_id": "5105839.0",
-      "games": 22,
+      "games": 23,
       "ppg": 11.0,
-      "rpg": 3.5,
-      "apg": 1.9,
-      "spg": 0.5,
+      "rpg": 3.4,
+      "apg": 2.0,
+      "spg": 0.6,
       "bpg": 0.3,
-      "fg_pct": 46.9,
-      "fg3_pct": 42.0,
-      "ft_pct": 81.8
+      "fg_pct": 46.6,
+      "fg3_pct": 42.3,
+      "ft_pct": 83.3
     },
     "bronnyjames": {
       "name": "Bronny James",
@@ -803,15 +803,15 @@
     "buddyhield": {
       "name": "Buddy Hield",
       "athlete_id": "2990984.0",
-      "games": 18,
-      "ppg": 10.5,
-      "rpg": 2.9,
+      "games": 19,
+      "ppg": 10.8,
+      "rpg": 3.2,
       "apg": 2.2,
       "spg": 0.7,
       "bpg": 0.2,
-      "fg_pct": 49.7,
-      "fg3_pct": 44.0,
-      "ft_pct": 75.0
+      "fg_pct": 50.7,
+      "fg3_pct": 46.2,
+      "ft_pct": 71.4
     },
     "cadecunningham": {
       "name": "Cade Cunningham",
@@ -933,15 +933,15 @@
     "camthomas": {
       "name": "Cam Thomas",
       "athlete_id": "4432174.0",
-      "games": 1,
-      "ppg": 5.0,
-      "rpg": 1.0,
+      "games": 2,
+      "ppg": 11.0,
+      "rpg": 0.5,
       "apg": 2.0,
       "spg": 1.0,
       "bpg": 0.0,
-      "fg_pct": 28.6,
-      "fg3_pct": 33.3,
-      "ft_pct": null
+      "fg_pct": 44.4,
+      "fg3_pct": 50.0,
+      "ft_pct": 100.0
     },
     "camwhitmore": {
       "name": "Cam Whitmore",
@@ -1128,14 +1128,14 @@
     "chrisyoungblood": {
       "name": "Chris Youngblood",
       "athlete_id": "4706557.0",
-      "games": 6,
-      "ppg": 6.0,
-      "rpg": 1.3,
-      "apg": 1.0,
-      "spg": 0.5,
-      "bpg": 0.2,
-      "fg_pct": 37.0,
-      "fg3_pct": 34.8,
+      "games": 7,
+      "ppg": 5.1,
+      "rpg": 1.4,
+      "apg": 0.9,
+      "spg": 0.4,
+      "bpg": 0.1,
+      "fg_pct": 34.5,
+      "fg3_pct": 32.0,
       "ft_pct": 80.0
     },
     "cjmccollum": {
@@ -1271,9 +1271,9 @@
     "craigporterjr": {
       "name": "Craig Porter Jr.",
       "athlete_id": "4701233.0",
-      "games": 14,
-      "ppg": 1.9,
-      "rpg": 2.3,
+      "games": 15,
+      "ppg": 1.8,
+      "rpg": 2.2,
       "apg": 1.7,
       "spg": 0.4,
       "bpg": 0.4,
@@ -1297,11 +1297,11 @@
     "dailynswain": {
       "name": "Dailyn Swain",
       "athlete_id": "4848625.0",
-      "games": 5,
-      "ppg": 2.8,
-      "rpg": 1.2,
+      "games": 6,
+      "ppg": 2.3,
+      "rpg": 1.0,
       "apg": 0.8,
-      "spg": 0.4,
+      "spg": 0.3,
       "bpg": 0.0,
       "fg_pct": 35.7,
       "fg3_pct": 16.7,
@@ -1427,15 +1427,15 @@
     "darrynpeterson": {
       "name": "Darryn Peterson",
       "athlete_id": "5041955.0",
-      "games": 22,
-      "ppg": 16.4,
-      "rpg": 4.5,
-      "apg": 3.9,
+      "games": 23,
+      "ppg": 16.7,
+      "rpg": 4.3,
+      "apg": 3.8,
       "spg": 1.1,
-      "bpg": 0.7,
-      "fg_pct": 41.1,
-      "fg3_pct": 31.7,
-      "ft_pct": 78.9
+      "bpg": 0.9,
+      "fg_pct": 41.2,
+      "fg3_pct": 31.1,
+      "ft_pct": 78.8
     },
     "davidjonesgarcia": {
       "name": "David Jones Garcia",
@@ -1453,15 +1453,15 @@
     "davionmitchell": {
       "name": "Davion Mitchell",
       "athlete_id": "4278053.0",
-      "games": 20,
+      "games": 21,
       "ppg": 16.7,
       "rpg": 2.4,
-      "apg": 8.8,
+      "apg": 8.9,
       "spg": 1.3,
       "bpg": 0.6,
-      "fg_pct": 51.3,
-      "fg3_pct": 44.3,
-      "ft_pct": 72.9
+      "fg_pct": 52.2,
+      "fg3_pct": 45.0,
+      "ft_pct": 71.7
     },
     "dayronsharpe": {
       "name": "Day'Ron Sharpe",
@@ -1492,15 +1492,15 @@
     "deandreayton": {
       "name": "Deandre Ayton",
       "athlete_id": "4278129.0",
-      "games": 21,
+      "games": 22,
       "ppg": 3.5,
-      "rpg": 4.0,
-      "apg": 0.7,
+      "rpg": 3.9,
+      "apg": 0.6,
       "spg": 0.1,
       "bpg": 0.3,
-      "fg_pct": 66.0,
+      "fg_pct": 66.1,
       "fg3_pct": null,
-      "ft_pct": 37.5
+      "ft_pct": 30.0
     },
     "deandrehunter": {
       "name": "De'Andre Hunter",
@@ -1583,15 +1583,15 @@
     "deniavdija": {
       "name": "Deni Avdija",
       "athlete_id": "4683021.0",
-      "games": 19,
-      "ppg": 23.7,
+      "games": 20,
+      "ppg": 23.9,
       "rpg": 7.1,
-      "apg": 5.9,
-      "spg": 1.1,
+      "apg": 6.1,
+      "spg": 1.0,
       "bpg": 0.5,
-      "fg_pct": 50.0,
-      "fg3_pct": 37.5,
-      "ft_pct": 71.3
+      "fg_pct": 50.2,
+      "fg3_pct": 38.2,
+      "ft_pct": 72.5
     },
     "dennisschroder": {
       "name": "Dennis Schroder",
@@ -1752,28 +1752,28 @@
     "donovanclingan": {
       "name": "Donovan Clingan",
       "athlete_id": "5105565.0",
-      "games": 21,
+      "games": 22,
       "ppg": 11.5,
-      "rpg": 11.3,
+      "rpg": 11.5,
       "apg": 2.1,
-      "spg": 0.6,
+      "spg": 0.5,
       "bpg": 2.3,
-      "fg_pct": 56.4,
-      "fg3_pct": 38.5,
-      "ft_pct": 58.7
+      "fg_pct": 56.3,
+      "fg3_pct": 36.4,
+      "ft_pct": 58.3
     },
     "donovanmitchell": {
       "name": "Donovan Mitchell",
       "athlete_id": "3908809.0",
-      "games": 20,
-      "ppg": 25.2,
+      "games": 21,
+      "ppg": 25.0,
       "rpg": 4.4,
-      "apg": 5.2,
+      "apg": 5.1,
       "spg": 1.6,
       "bpg": 0.5,
-      "fg_pct": 48.8,
+      "fg_pct": 48.5,
       "fg3_pct": 33.8,
-      "ft_pct": 79.0
+      "ft_pct": 79.3
     },
     "dorianfinneysmith": {
       "name": "Dorian Finney-Smith",
@@ -2064,15 +2064,15 @@
     "giannisantetokounmpo": {
       "name": "Giannis Antetokounmpo",
       "athlete_id": "3032977.0",
-      "games": 19,
-      "ppg": 28.4,
-      "rpg": 12.8,
-      "apg": 5.2,
+      "games": 20,
+      "ppg": 28.5,
+      "rpg": 12.9,
+      "apg": 5.1,
       "spg": 0.9,
-      "bpg": 1.1,
-      "fg_pct": 60.2,
-      "fg3_pct": 25.0,
-      "ft_pct": 64.4
+      "bpg": 1.2,
+      "fg_pct": 60.4,
+      "fg3_pct": 26.8,
+      "ft_pct": 63.4
     },
     "gogabitadze": {
       "name": "Goga Bitadze",
@@ -2259,14 +2259,14 @@
     "isaacokoro": {
       "name": "Isaac Okoro",
       "athlete_id": "4432822.0",
-      "games": 20,
-      "ppg": 7.5,
-      "rpg": 2.8,
+      "games": 21,
+      "ppg": 7.3,
+      "rpg": 2.6,
       "apg": 1.8,
       "spg": 0.7,
       "bpg": 0.4,
       "fg_pct": 40.7,
-      "fg3_pct": 29.2,
+      "fg3_pct": 29.4,
       "ft_pct": 77.6
     },
     "isaiahcollier": {
@@ -2623,15 +2623,15 @@
     "jalensmith": {
       "name": "Jalen Smith",
       "athlete_id": "4397189.0",
-      "games": 17,
-      "ppg": 14.5,
-      "rpg": 7.4,
+      "games": 18,
+      "ppg": 14.4,
+      "rpg": 7.6,
       "apg": 2.4,
-      "spg": 0.6,
+      "spg": 0.7,
       "bpg": 0.9,
       "fg_pct": 54.1,
-      "fg3_pct": 41.5,
-      "ft_pct": 77.8
+      "fg3_pct": 41.4,
+      "ft_pct": 75.9
     },
     "jalensuggs": {
       "name": "Jalen Suggs",
@@ -2714,15 +2714,15 @@
     "jamesharden": {
       "name": "James Harden",
       "athlete_id": "3992.0",
-      "games": 19,
+      "games": 20,
       "ppg": 19.1,
-      "rpg": 4.6,
-      "apg": 6.3,
+      "rpg": 4.7,
+      "apg": 6.4,
       "spg": 0.8,
       "bpg": 0.5,
-      "fg_pct": 40.3,
-      "fg3_pct": 38.0,
-      "ft_pct": 89.2
+      "fg_pct": 40.7,
+      "fg3_pct": 38.9,
+      "ft_pct": 88.2
     },
     "jameswiseman": {
       "name": "James Wiseman",
@@ -2753,14 +2753,14 @@
     "jamorant": {
       "name": "Ja Morant",
       "athlete_id": "4279888.0",
-      "games": 6,
-      "ppg": 16.5,
-      "rpg": 2.8,
-      "apg": 5.8,
-      "spg": 0.8,
+      "games": 7,
+      "ppg": 16.1,
+      "rpg": 2.6,
+      "apg": 5.6,
+      "spg": 0.7,
       "bpg": 0.3,
-      "fg_pct": 49.4,
-      "fg3_pct": 37.5,
+      "fg_pct": 47.4,
+      "fg3_pct": 36.7,
       "ft_pct": 92.3
     },
     "jaracewalker": {
@@ -2831,15 +2831,15 @@
     "jarrettallen": {
       "name": "Jarrett Allen",
       "athlete_id": "4066328.0",
-      "games": 18,
-      "ppg": 12.9,
-      "rpg": 8.6,
-      "apg": 1.8,
+      "games": 19,
+      "ppg": 13.4,
+      "rpg": 8.7,
+      "apg": 1.7,
       "spg": 0.8,
       "bpg": 1.2,
-      "fg_pct": 63.6,
+      "fg_pct": 64.5,
       "fg3_pct": 60.0,
-      "ft_pct": 72.3
+      "ft_pct": 71.4
     },
     "jaserichardson": {
       "name": "Jase Richardson",
@@ -2883,15 +2883,15 @@
     "jaxsonhayes": {
       "name": "Jaxson Hayes",
       "athlete_id": "4397077.0",
-      "games": 18,
-      "ppg": 8.7,
-      "rpg": 6.5,
+      "games": 19,
+      "ppg": 9.1,
+      "rpg": 6.7,
       "apg": 1.6,
       "spg": 0.8,
       "bpg": 1.1,
-      "fg_pct": 62.5,
+      "fg_pct": 64.4,
       "fg3_pct": 0.0,
-      "ft_pct": 72.5
+      "ft_pct": 72.9
     },
     "jayhuff": {
       "name": "Jay Huff",
@@ -2974,27 +2974,27 @@
     "jaylontyson": {
       "name": "Jaylon Tyson",
       "athlete_id": "4683747.0",
-      "games": 12,
-      "ppg": 8.0,
-      "rpg": 3.6,
-      "apg": 2.4,
-      "spg": 0.7,
+      "games": 13,
+      "ppg": 7.7,
+      "rpg": 3.7,
+      "apg": 2.5,
+      "spg": 0.6,
       "bpg": 0.3,
-      "fg_pct": 39.1,
-      "fg3_pct": 29.8,
-      "ft_pct": 77.8
+      "fg_pct": 36.3,
+      "fg3_pct": 27.4,
+      "ft_pct": 81.8
     },
     "jaysonkent": {
       "name": "Jayson Kent",
       "athlete_id": "4703889.0",
-      "games": 10,
-      "ppg": 3.7,
+      "games": 11,
+      "ppg": 3.6,
       "rpg": 1.5,
       "apg": 0.4,
-      "spg": 0.6,
+      "spg": 0.5,
       "bpg": 0.0,
-      "fg_pct": 35.9,
-      "fg3_pct": 34.6,
+      "fg_pct": 37.5,
+      "fg3_pct": 37.0,
       "ft_pct": 0.0
     },
     "jaysontatum": {
@@ -3221,14 +3221,14 @@
     "jordanhawkins": {
       "name": "Jordan Hawkins",
       "athlete_id": "4683750.0",
-      "games": 12,
-      "ppg": 7.3,
+      "games": 13,
+      "ppg": 6.7,
       "rpg": 1.5,
-      "apg": 1.0,
+      "apg": 1.1,
       "spg": 0.3,
-      "bpg": 0.3,
-      "fg_pct": 43.1,
-      "fg3_pct": 33.3,
+      "bpg": 0.2,
+      "fg_pct": 39.7,
+      "fg3_pct": 30.4,
       "ft_pct": 88.9
     },
     "jordanmclaughlin": {
@@ -3299,14 +3299,14 @@
     "joshgiddey": {
       "name": "Josh Giddey",
       "athlete_id": "4871145.0",
-      "games": 19,
-      "ppg": 10.2,
+      "games": 20,
+      "ppg": 10.3,
       "rpg": 6.3,
-      "apg": 9.4,
+      "apg": 9.2,
       "spg": 0.4,
-      "bpg": 0.6,
-      "fg_pct": 41.3,
-      "fg3_pct": 27.1,
+      "bpg": 0.7,
+      "fg_pct": 41.8,
+      "fg3_pct": 28.0,
       "ft_pct": 63.9
     },
     "joshgreen": {
@@ -3351,14 +3351,14 @@
     "joshokogie": {
       "name": "Josh Okogie",
       "athlete_id": "4065663.0",
-      "games": 21,
+      "games": 22,
       "ppg": 4.1,
       "rpg": 2.7,
       "apg": 1.0,
       "spg": 0.9,
       "bpg": 0.2,
-      "fg_pct": 32.1,
-      "fg3_pct": 29.5,
+      "fg_pct": 31.8,
+      "fg3_pct": 28.6,
       "ft_pct": 74.2
     },
     "joshuajefferson": {
@@ -3377,15 +3377,15 @@
     "jrueholiday": {
       "name": "Jrue Holiday",
       "athlete_id": "3995.0",
-      "games": 21,
-      "ppg": 13.9,
+      "games": 22,
+      "ppg": 13.8,
       "rpg": 3.8,
-      "apg": 4.6,
-      "spg": 1.3,
+      "apg": 4.5,
+      "spg": 1.2,
       "bpg": 0.2,
-      "fg_pct": 44.8,
+      "fg_pct": 44.3,
       "fg3_pct": 40.3,
-      "ft_pct": 87.5
+      "ft_pct": 88.0
     },
     "julianchampagnie": {
       "name": "Julian Champagnie",
@@ -3468,15 +3468,15 @@
     "jusufnurkic": {
       "name": "Jusuf Nurkic",
       "athlete_id": "3102530.0",
-      "games": 3,
-      "ppg": 8.0,
-      "rpg": 8.7,
-      "apg": 11.0,
-      "spg": 0.7,
+      "games": 4,
+      "ppg": 7.3,
+      "rpg": 7.5,
+      "apg": 8.8,
+      "spg": 0.8,
       "bpg": 0.0,
-      "fg_pct": 52.6,
-      "fg3_pct": 57.1,
-      "ft_pct": null
+      "fg_pct": 45.8,
+      "fg3_pct": 44.4,
+      "ft_pct": 60.0
     },
     "karimlopez": {
       "name": "Karim Lopez",
@@ -3715,15 +3715,28 @@
     "keyontegeorge": {
       "name": "Keyonte George",
       "athlete_id": "4433627.0",
-      "games": 21,
+      "games": 22,
       "ppg": 21.0,
-      "rpg": 4.0,
-      "apg": 6.5,
+      "rpg": 3.9,
+      "apg": 6.3,
       "spg": 1.0,
       "bpg": 0.2,
-      "fg_pct": 44.7,
-      "fg3_pct": 36.1,
-      "ft_pct": 81.6
+      "fg_pct": 44.5,
+      "fg3_pct": 35.8,
+      "ft_pct": 82.7
+    },
+    "khalifadiop": {
+      "name": "Khalifa Diop",
+      "athlete_id": null,
+      "games": 1,
+      "ppg": 0.0,
+      "rpg": 1.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "fg3_pct": null,
+      "ft_pct": null
     },
     "khamanmaluach": {
       "name": "Khaman Maluach",
@@ -3741,14 +3754,14 @@
     "khrismiddleton": {
       "name": "Khris Middleton",
       "athlete_id": "6609.0",
-      "games": 13,
-      "ppg": 4.2,
+      "games": 14,
+      "ppg": 3.9,
       "rpg": 1.9,
       "apg": 1.1,
       "spg": 0.4,
       "bpg": 0.0,
-      "fg_pct": 45.0,
-      "fg3_pct": 45.5,
+      "fg_pct": 42.9,
+      "fg3_pct": 41.7,
       "ft_pct": 72.7
     },
     "kingstonflemings": {
@@ -3767,15 +3780,15 @@
     "klaythompson": {
       "name": "Klay Thompson",
       "athlete_id": "6475.0",
-      "games": 19,
-      "ppg": 14.7,
-      "rpg": 1.7,
+      "games": 20,
+      "ppg": 14.9,
+      "rpg": 1.9,
       "apg": 2.2,
       "spg": 0.4,
       "bpg": 0.7,
-      "fg_pct": 42.2,
-      "fg3_pct": 41.5,
-      "ft_pct": 95.0
+      "fg_pct": 41.9,
+      "fg3_pct": 40.6,
+      "ft_pct": 88.9
     },
     "koapeat": {
       "name": "Koa Peat",
@@ -3884,14 +3897,14 @@
     "kylefilipowski": {
       "name": "Kyle Filipowski",
       "athlete_id": "4684793.0",
-      "games": 15,
-      "ppg": 4.5,
+      "games": 16,
+      "ppg": 4.3,
       "rpg": 3.4,
       "apg": 1.1,
-      "spg": 0.3,
+      "spg": 0.4,
       "bpg": 0.1,
-      "fg_pct": 45.8,
-      "fg3_pct": 20.0,
+      "fg_pct": 44.3,
+      "fg3_pct": 19.0,
       "ft_pct": 47.6
     },
     "kylekuzma": {
@@ -3923,15 +3936,15 @@
     "kyshawngeorge": {
       "name": "Kyshawn George",
       "athlete_id": "5174563.0",
-      "games": 21,
-      "ppg": 17.6,
+      "games": 22,
+      "ppg": 18.1,
       "rpg": 4.6,
-      "apg": 4.4,
-      "spg": 0.8,
+      "apg": 4.5,
+      "spg": 0.7,
       "bpg": 1.1,
-      "fg_pct": 46.9,
-      "fg3_pct": 39.2,
-      "ft_pct": 79.7
+      "fg_pct": 47.4,
+      "fg3_pct": 40.0,
+      "ft_pct": 80.0
     },
     "labaronphilonjr": {
       "name": "Labaron Philon Jr.",
@@ -4040,15 +4053,15 @@
     "leonardmiller": {
       "name": "Leonard Miller",
       "athlete_id": "5044385.0",
-      "games": 12,
-      "ppg": 5.4,
+      "games": 13,
+      "ppg": 5.3,
       "rpg": 3.2,
-      "apg": 1.0,
+      "apg": 1.1,
       "spg": 0.4,
-      "bpg": 0.6,
-      "fg_pct": 44.1,
-      "fg3_pct": 17.2,
-      "ft_pct": 80.0
+      "bpg": 0.5,
+      "fg_pct": 42.9,
+      "fg3_pct": 19.4,
+      "ft_pct": 75.0
     },
     "liammcneeley": {
       "name": "Liam McNeeley",
@@ -4274,15 +4287,15 @@
     "matasbuzelis": {
       "name": "Matas Buzelis",
       "athlete_id": "4711294.0",
-      "games": 20,
-      "ppg": 16.5,
-      "rpg": 5.0,
+      "games": 21,
+      "ppg": 16.4,
+      "rpg": 4.9,
       "apg": 1.8,
       "spg": 0.5,
       "bpg": 0.8,
-      "fg_pct": 47.0,
-      "fg3_pct": 36.8,
-      "ft_pct": 87.5
+      "fg_pct": 45.7,
+      "fg3_pct": 36.1,
+      "ft_pct": 88.5
     },
     "matissethybulle": {
       "name": "Matisse Thybulle",
@@ -4339,14 +4352,14 @@
     "meleekthomas": {
       "name": "Meleek Thomas",
       "athlete_id": "5041951.0",
-      "games": 18,
-      "ppg": 12.7,
+      "games": 19,
+      "ppg": 12.3,
       "rpg": 2.6,
-      "apg": 1.9,
+      "apg": 1.8,
       "spg": 1.3,
       "bpg": 0.2,
-      "fg_pct": 48.1,
-      "fg3_pct": 43.9,
+      "fg_pct": 47.6,
+      "fg3_pct": 44.0,
       "ft_pct": 70.0
     },
     "micahpeavy": {
@@ -4365,26 +4378,26 @@
     "micahpotter": {
       "name": "Micah Potter",
       "athlete_id": "4066399.0",
-      "games": 12,
+      "games": 13,
       "ppg": 3.1,
-      "rpg": 2.5,
-      "apg": 0.3,
+      "rpg": 2.7,
+      "apg": 0.5,
       "spg": 0.2,
       "bpg": 0.2,
-      "fg_pct": 44.4,
-      "fg3_pct": 35.3,
-      "ft_pct": 87.5
+      "fg_pct": 40.6,
+      "fg3_pct": 33.3,
+      "ft_pct": 88.9
     },
     "michaelporterjr": {
       "name": "Michael Porter Jr.",
       "athlete_id": "4278104.0",
       "games": 20,
       "ppg": 20.3,
-      "rpg": 6.9,
+      "rpg": 6.8,
       "apg": 1.9,
       "spg": 1.1,
       "bpg": 0.3,
-      "fg_pct": 46.0,
+      "fg_pct": 46.2,
       "fg3_pct": 39.3,
       "ft_pct": 76.0
     },
@@ -4560,14 +4573,14 @@
     "myrongardner": {
       "name": "Myron Gardner",
       "athlete_id": "4431772.0",
-      "games": 14,
-      "ppg": 2.9,
-      "rpg": 2.0,
+      "games": 15,
+      "ppg": 3.4,
+      "rpg": 1.9,
       "apg": 0.7,
-      "spg": 0.0,
+      "spg": 0.1,
       "bpg": 0.3,
-      "fg_pct": 46.4,
-      "fg3_pct": 33.3,
+      "fg_pct": 50.0,
+      "fg3_pct": 36.0,
       "ft_pct": 80.0
     },
     "najimarshall": {
@@ -4638,15 +4651,15 @@
     "nicclaxton": {
       "name": "Nic Claxton",
       "athlete_id": "4278067.0",
-      "games": 10,
-      "ppg": 8.3,
-      "rpg": 4.2,
-      "apg": 1.4,
-      "spg": 0.6,
-      "bpg": 1.2,
-      "fg_pct": 60.4,
+      "games": 11,
+      "ppg": 7.9,
+      "rpg": 4.3,
+      "apg": 1.3,
+      "spg": 0.5,
+      "bpg": 1.1,
+      "fg_pct": 56.1,
       "fg3_pct": null,
-      "ft_pct": 82.6
+      "ft_pct": 79.3
     },
     "nickeilalexanderwalker": {
       "name": "Nickeil Alexander-Walker",
@@ -4703,14 +4716,14 @@
     "nikolajovic": {
       "name": "Nikola Jovic",
       "athlete_id": "4997528.0",
-      "games": 11,
-      "ppg": 3.5,
-      "rpg": 2.7,
-      "apg": 1.5,
+      "games": 12,
+      "ppg": 3.3,
+      "rpg": 2.6,
+      "apg": 1.6,
       "spg": 0.4,
-      "bpg": 0.5,
-      "fg_pct": 31.4,
-      "fg3_pct": 25.0,
+      "bpg": 0.6,
+      "fg_pct": 30.6,
+      "fg3_pct": 23.8,
       "ft_pct": 75.0
     },
     "nikolatopic": {
@@ -4755,14 +4768,14 @@
     "noaessengue": {
       "name": "Noa Essengue",
       "athlete_id": "5242496.0",
-      "games": 19,
-      "ppg": 5.6,
-      "rpg": 3.0,
+      "games": 20,
+      "ppg": 5.8,
+      "rpg": 3.1,
       "apg": 0.6,
-      "spg": 0.5,
+      "spg": 0.6,
       "bpg": 0.2,
-      "fg_pct": 44.4,
-      "fg3_pct": 32.4,
+      "fg_pct": 44.9,
+      "fg3_pct": 31.7,
       "ft_pct": 62.9
     },
     "noahclowney": {
@@ -4950,14 +4963,14 @@
     "patrickwilliams": {
       "name": "Patrick Williams",
       "athlete_id": "4431687.0",
-      "games": 13,
-      "ppg": 6.8,
-      "rpg": 3.2,
-      "apg": 1.4,
+      "games": 14,
+      "ppg": 6.7,
+      "rpg": 3.0,
+      "apg": 1.3,
       "spg": 0.8,
-      "bpg": 0.5,
-      "fg_pct": 42.1,
-      "fg3_pct": 35.9,
+      "bpg": 0.4,
+      "fg_pct": 42.5,
+      "fg3_pct": 38.1,
       "ft_pct": 90.9
     },
     "patspencer": {
@@ -5015,14 +5028,14 @@
     "pellelarsson": {
       "name": "Pelle Larsson",
       "athlete_id": "4601025.0",
-      "games": 17,
-      "ppg": 11.4,
-      "rpg": 3.1,
-      "apg": 3.4,
+      "games": 18,
+      "ppg": 10.8,
+      "rpg": 3.0,
+      "apg": 3.3,
       "spg": 1.1,
       "bpg": 0.1,
-      "fg_pct": 49.2,
-      "fg3_pct": 42.9,
+      "fg_pct": 48.8,
+      "fg3_pct": 42.1,
       "ft_pct": 88.5
     },
     "petenance": {
@@ -5041,15 +5054,15 @@
     "peytonwatson": {
       "name": "Peyton Watson",
       "athlete_id": "4576087.0",
-      "games": 17,
-      "ppg": 11.0,
+      "games": 18,
+      "ppg": 11.4,
       "rpg": 4.5,
-      "apg": 2.5,
+      "apg": 2.4,
       "spg": 0.7,
-      "bpg": 1.6,
-      "fg_pct": 41.4,
-      "fg3_pct": 30.0,
-      "ft_pct": 61.9
+      "bpg": 1.7,
+      "fg_pct": 41.8,
+      "fg3_pct": 28.9,
+      "ft_pct": 64.4
     },
     "pjhall": {
       "name": "PJ Hall",
@@ -5314,15 +5327,15 @@
     "ryanconwell": {
       "name": "Ryan Conwell",
       "athlete_id": "5107157.0",
-      "games": 18,
-      "ppg": 7.2,
+      "games": 19,
+      "ppg": 7.5,
       "rpg": 2.0,
-      "apg": 1.4,
+      "apg": 1.5,
       "spg": 0.8,
-      "bpg": 0.1,
-      "fg_pct": 36.4,
-      "fg3_pct": 32.5,
-      "ft_pct": 88.5
+      "bpg": 0.2,
+      "fg_pct": 37.4,
+      "fg3_pct": 34.9,
+      "ft_pct": 87.1
     },
     "ryandunn": {
       "name": "Ryan Dunn",
@@ -5405,15 +5418,15 @@
     "sammerrill": {
       "name": "Sam Merrill",
       "athlete_id": "4066757.0",
-      "games": 15,
-      "ppg": 8.1,
+      "games": 16,
+      "ppg": 8.5,
       "rpg": 2.9,
       "apg": 1.9,
-      "spg": 0.9,
+      "spg": 1.1,
       "bpg": 0.2,
-      "fg_pct": 39.8,
-      "fg3_pct": 35.5,
-      "ft_pct": 85.0
+      "fg_pct": 41.1,
+      "fg3_pct": 36.2,
+      "ft_pct": 86.4
     },
     "sandromamukelashvili": {
       "name": "Sandro Mamukelashvili",
@@ -5444,15 +5457,15 @@
     "scoothenderson": {
       "name": "Scoot Henderson",
       "athlete_id": "4683678.0",
-      "games": 21,
-      "ppg": 10.9,
+      "games": 22,
+      "ppg": 11.5,
       "rpg": 2.6,
       "apg": 1.9,
       "spg": 0.6,
       "bpg": 0.3,
-      "fg_pct": 36.4,
-      "fg3_pct": 24.8,
-      "ft_pct": 77.9
+      "fg_pct": 38.0,
+      "fg3_pct": 26.9,
+      "ft_pct": 79.2
     },
     "scottiebarnes": {
       "name": "Scottie Barnes",
@@ -5509,15 +5522,15 @@
     "sidycissoko": {
       "name": "Sidy Cissoko",
       "athlete_id": "5081727.0",
-      "games": 21,
-      "ppg": 8.4,
+      "games": 22,
+      "ppg": 8.1,
       "rpg": 3.8,
       "apg": 1.7,
       "spg": 0.7,
       "bpg": 0.4,
-      "fg_pct": 44.5,
-      "fg3_pct": 34.5,
-      "ft_pct": 74.4
+      "fg_pct": 42.9,
+      "fg3_pct": 33.0,
+      "ft_pct": 75.6
     },
     "simonefontecchio": {
       "name": "Simone Fontecchio",
@@ -5704,15 +5717,15 @@
     "thomasbryant": {
       "name": "Thomas Bryant",
       "athlete_id": "3934723.0",
-      "games": 15,
+      "games": 16,
       "ppg": 7.6,
-      "rpg": 4.1,
-      "apg": 0.7,
+      "rpg": 4.2,
+      "apg": 0.6,
       "spg": 0.3,
       "bpg": 0.3,
-      "fg_pct": 47.4,
-      "fg3_pct": 33.3,
-      "ft_pct": 75.7
+      "fg_pct": 46.3,
+      "fg3_pct": 32.6,
+      "ft_pct": 76.9
     },
     "tidjanesalaun": {
       "name": "Tidjane Salaun",
@@ -5808,28 +5821,28 @@
     "toumanicamara": {
       "name": "Toumani Camara",
       "athlete_id": "4431736.0",
-      "games": 21,
-      "ppg": 12.4,
-      "rpg": 4.0,
+      "games": 22,
+      "ppg": 12.6,
+      "rpg": 4.2,
       "apg": 1.4,
-      "spg": 0.9,
+      "spg": 1.0,
       "bpg": 0.6,
-      "fg_pct": 44.2,
-      "fg3_pct": 37.1,
+      "fg_pct": 45.0,
+      "fg3_pct": 38.0,
       "ft_pct": 83.3
     },
     "traeyoung": {
       "name": "Trae Young",
       "athlete_id": "4277905.0",
-      "games": 21,
-      "ppg": 17.6,
+      "games": 22,
+      "ppg": 17.3,
       "rpg": 2.6,
       "apg": 8.8,
-      "spg": 1.4,
+      "spg": 1.3,
       "bpg": 0.1,
-      "fg_pct": 38.7,
-      "fg3_pct": 35.8,
-      "ft_pct": 85.6
+      "fg_pct": 38.9,
+      "fg3_pct": 36.4,
+      "ft_pct": 85.7
     },
     "traycejacksondavis": {
       "name": "Trayce Jackson-Davis",
@@ -5860,37 +5873,37 @@
     "trejohnson": {
       "name": "Tre Johnson",
       "athlete_id": "5238230.0",
-      "games": 19,
-      "ppg": 7.9,
+      "games": 20,
+      "ppg": 8.7,
       "rpg": 1.8,
       "apg": 0.9,
-      "spg": 0.5,
+      "spg": 0.6,
       "bpg": 0.1,
-      "fg_pct": 36.4,
-      "fg3_pct": 26.7,
+      "fg_pct": 37.7,
+      "fg3_pct": 29.3,
       "ft_pct": 90.0
     },
     "trejones": {
       "name": "Tre Jones",
       "athlete_id": "4395626.0",
-      "games": 20,
-      "ppg": 11.7,
-      "rpg": 2.3,
-      "apg": 4.6,
+      "games": 21,
+      "ppg": 11.8,
+      "rpg": 2.4,
+      "apg": 4.4,
       "spg": 1.0,
-      "bpg": 0.3,
-      "fg_pct": 48.2,
-      "fg3_pct": 22.2,
-      "ft_pct": 85.7
+      "bpg": 0.2,
+      "fg_pct": 48.0,
+      "fg3_pct": 19.4,
+      "ft_pct": 85.2
     },
     "tremann": {
       "name": "Tre Mann",
       "athlete_id": "4432819.0",
-      "games": 11,
-      "ppg": 1.1,
+      "games": 12,
+      "ppg": 1.0,
       "rpg": 0.3,
-      "apg": 0.5,
-      "spg": 0.5,
+      "apg": 0.4,
+      "spg": 0.4,
       "bpg": 0.2,
       "fg_pct": 30.8,
       "fg3_pct": 16.7,
@@ -6055,14 +6068,14 @@
     "tyreseproctor": {
       "name": "Tyrese Proctor",
       "athlete_id": "5023693.0",
-      "games": 20,
-      "ppg": 8.5,
-      "rpg": 2.9,
-      "apg": 2.5,
+      "games": 21,
+      "ppg": 8.1,
+      "rpg": 2.8,
+      "apg": 2.4,
       "spg": 0.4,
       "bpg": 0.1,
-      "fg_pct": 47.4,
-      "fg3_pct": 42.0,
+      "fg_pct": 46.4,
+      "fg3_pct": 41.4,
       "ft_pct": 66.7
     },
     "tyusjones": {
@@ -6172,15 +6185,15 @@
     "willriley": {
       "name": "Will Riley",
       "athlete_id": "5144126.0",
-      "games": 18,
-      "ppg": 2.9,
-      "rpg": 0.9,
-      "apg": 0.3,
+      "games": 19,
+      "ppg": 3.1,
+      "rpg": 1.0,
+      "apg": 0.4,
       "spg": 0.1,
       "bpg": 0.1,
-      "fg_pct": 44.2,
-      "fg3_pct": 26.3,
-      "ft_pct": 69.2
+      "fg_pct": 42.9,
+      "fg3_pct": 26.1,
+      "ft_pct": 73.3
     },
     "yanghansen": {
       "name": "Yang Hansen",
@@ -6250,14 +6263,14 @@
     "zachcollins": {
       "name": "Zach Collins",
       "athlete_id": "4066650.0",
-      "games": 12,
-      "ppg": 3.3,
-      "rpg": 2.5,
-      "apg": 1.3,
-      "spg": 0.3,
+      "games": 13,
+      "ppg": 3.4,
+      "rpg": 2.4,
+      "apg": 1.2,
+      "spg": 0.2,
       "bpg": 0.4,
-      "fg_pct": 36.2,
-      "fg3_pct": 22.2,
+      "fg_pct": 36.7,
+      "fg3_pct": 26.3,
       "ft_pct": 100.0
     },
     "zachedey": {
@@ -6285,6 +6298,19 @@
       "fg_pct": 49.6,
       "fg3_pct": 39.3,
       "ft_pct": 84.3
+    },
+    "zackaustin": {
+      "name": "Zack Austin",
+      "athlete_id": null,
+      "games": 1,
+      "ppg": 3.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 50.0,
+      "fg3_pct": 50.0,
+      "ft_pct": null
     },
     "zekennaji": {
       "name": "Zeke Nnaji",
