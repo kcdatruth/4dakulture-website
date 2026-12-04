@@ -1,9 +1,18 @@
 {
   "version": 1,
   "season": 2026,
-  "current_week": 12,
-  "updated": "2026-12-01",
+  "current_week": 13,
+  "updated": "2026-12-03",
   "articles": [
+    {
+      "type": "TNF",
+      "week": 13,
+      "date": "2026-12-03",
+      "title": "THE KINGDOM RESPONDS. THE RAMS FEEL THE PRESSURE.",
+      "url": "nfl-thursday-recap-week13-2026.html",
+      "summary": "Mahomes throws for 315, Walker scores the go-ahead touchdown and Chris Jones closes the door at SoFi. Kansas City takes the AFC’s second seed for the night. Los Angeles holds the NFC’s seventh by half a game.",
+      "score": "KC 17–10 LAR"
+    },
     {
       "type": "TNF",
       "week": 12,

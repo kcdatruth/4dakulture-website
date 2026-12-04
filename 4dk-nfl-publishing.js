@@ -1,7 +1,7 @@
 /* 4DK NFL centralized article display — update nfl-articles.json to publish a new edition. */
 (()=>{'use strict';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const archive=location.pathname.split('/').pop()==='nfl-thursday-recaps.html';
+const archive=Boolean(document.querySelector('.tnr-grid'));
 fetch('nfl-articles.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('feed unavailable');return r.json()}).then(data=>{
  const items=(data.articles||[]).filter(a=>a.url&&a.title&&/^nfl-[a-z0-9-]+\.html$/.test(a.url)).sort((a,b)=>b.date.localeCompare(a.date));
  const tnf=items.filter(a=>a.type==='TNF');if(!tnf.length)return;
