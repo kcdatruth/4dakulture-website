@@ -1,21 +1,21 @@
 {
   "season": "2026-27",
-  "checked_utc": "2026-12-04 16:22 UTC",
+  "checked_utc": "2026-12-05 16:33 UTC",
   "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
   "status": "verified",
   "matched": 60,
   "unmatched": [],
   "players": {
     "Victor Wembanyama": {
-      "games": 21,
-      "ppg": 31.0,
-      "rpg": 12.5,
-      "apg": 3.2,
+      "games": 22,
+      "ppg": 31.4,
+      "rpg": 12.2,
+      "apg": 3.1,
       "spg": 1.5,
-      "bpg": 3.8,
-      "fg_pct": 53.8,
-      "fg3_pct": 32.6,
-      "ft_pct": 77.4
+      "bpg": 3.7,
+      "fg_pct": 54.1,
+      "fg3_pct": 33.1,
+      "ft_pct": 77.9
     },
     "Luka Doncic": {
       "games": 20,
@@ -106,15 +106,15 @@
       "ft_pct": 75.0
     },
     "Tyrese Maxey": {
-      "games": 22,
-      "ppg": 25.1,
+      "games": 23,
+      "ppg": 24.7,
       "rpg": 3.4,
       "apg": 5.7,
-      "spg": 1.2,
+      "spg": 1.3,
       "bpg": 0.4,
-      "fg_pct": 47.6,
-      "fg3_pct": 34.5,
-      "ft_pct": 89.6
+      "fg_pct": 46.4,
+      "fg3_pct": 33.1,
+      "ft_pct": 89.9
     },
     "Jaylen Brown": {
       "games": 16,
@@ -161,15 +161,15 @@
       "ft_pct": 87.7
     },
     "Jalen Johnson": {
-      "games": 18,
-      "ppg": 20.7,
+      "games": 19,
+      "ppg": 20.8,
       "rpg": 9.4,
-      "apg": 6.6,
-      "spg": 0.9,
-      "bpg": 0.6,
-      "fg_pct": 47.6,
-      "fg3_pct": 24.3,
-      "ft_pct": 77.8
+      "apg": 6.5,
+      "spg": 0.8,
+      "bpg": 0.5,
+      "fg_pct": 48.2,
+      "fg3_pct": 23.7,
+      "ft_pct": 78.5
     },
     "Scottie Barnes": {
       "games": 15,
@@ -249,15 +249,15 @@
       "ft_pct": 82.4
     },
     "LeBron James": {
-      "games": 17,
-      "ppg": 17.5,
-      "rpg": 6.9,
-      "apg": 6.8,
+      "games": 18,
+      "ppg": 18.1,
+      "rpg": 6.8,
+      "apg": 6.7,
       "spg": 1.1,
       "bpg": 0.6,
-      "fg_pct": 50.7,
-      "fg3_pct": 34.8,
-      "ft_pct": 74.2
+      "fg_pct": 51.5,
+      "fg3_pct": 38.4,
+      "ft_pct": 75.4
     },
     "Evan Mobley": {
       "games": 12,
@@ -304,15 +304,15 @@
       "ft_pct": 70.0
     },
     "Joel Embiid": {
-      "games": 16,
-      "ppg": 19.6,
-      "rpg": 9.2,
-      "apg": 4.4,
-      "spg": 0.9,
+      "games": 17,
+      "ppg": 19.9,
+      "rpg": 9.1,
+      "apg": 4.6,
+      "spg": 1.0,
       "bpg": 1.1,
-      "fg_pct": 39.3,
-      "fg3_pct": 14.9,
-      "ft_pct": 87.6
+      "fg_pct": 39.8,
+      "fg3_pct": 17.6,
+      "ft_pct": 87.1
     },
     "Tyrese Haliburton": {
       "games": 5,
@@ -326,15 +326,15 @@
       "ft_pct": 85.0
     },
     "Cooper Flagg": {
-      "games": 20,
-      "ppg": 24.6,
+      "games": 21,
+      "ppg": 25.2,
       "rpg": 6.5,
-      "apg": 6.8,
-      "spg": 2.2,
-      "bpg": 0.9,
-      "fg_pct": 47.0,
-      "fg3_pct": 31.6,
-      "ft_pct": 85.8
+      "apg": 6.9,
+      "spg": 2.1,
+      "bpg": 1.0,
+      "fg_pct": 47.4,
+      "fg3_pct": 31.4,
+      "ft_pct": 86.7
     },
     "Trae Young": {
       "games": 22,
@@ -414,15 +414,15 @@
       "ft_pct": 73.3
     },
     "Stephon Castle": {
-      "games": 22,
-      "ppg": 17.6,
-      "rpg": 5.5,
-      "apg": 6.6,
+      "games": 23,
+      "ppg": 17.5,
+      "rpg": 5.6,
+      "apg": 6.5,
       "spg": 1.0,
       "bpg": 0.4,
-      "fg_pct": 44.3,
-      "fg3_pct": 39.3,
-      "ft_pct": 82.3
+      "fg_pct": 44.2,
+      "fg3_pct": 40.3,
+      "ft_pct": 79.4
     },
     "Domantas Sabonis": {
       "games": 20,
@@ -469,26 +469,26 @@
       "ft_pct": 87.0
     },
     "De'Aaron Fox": {
-      "games": 20,
-      "ppg": 12.4,
-      "rpg": 3.8,
-      "apg": 5.3,
+      "games": 21,
+      "ppg": 12.7,
+      "rpg": 4.0,
+      "apg": 5.7,
       "spg": 1.0,
-      "bpg": 0.5,
-      "fg_pct": 46.2,
-      "fg3_pct": 24.2,
-      "ft_pct": 84.2
+      "bpg": 0.4,
+      "fg_pct": 46.6,
+      "fg3_pct": 24.3,
+      "ft_pct": 83.3
     },
     "Dylan Harper": {
-      "games": 18,
-      "ppg": 19.0,
-      "rpg": 5.2,
+      "games": 19,
+      "ppg": 19.6,
+      "rpg": 5.1,
       "apg": 4.5,
       "spg": 0.8,
       "bpg": 0.1,
-      "fg_pct": 52.5,
-      "fg3_pct": 31.7,
-      "ft_pct": 85.2
+      "fg_pct": 53.0,
+      "fg3_pct": 31.9,
+      "ft_pct": 85.9
     },
     "Julius Randle": {
       "games": 21,
@@ -502,15 +502,15 @@
       "ft_pct": 80.7
     },
     "Kyrie Irving": {
-      "games": 17,
-      "ppg": 20.5,
+      "games": 18,
+      "ppg": 20.3,
       "rpg": 3.7,
-      "apg": 4.8,
-      "spg": 1.2,
-      "bpg": 0.5,
-      "fg_pct": 43.5,
-      "fg3_pct": 34.8,
-      "ft_pct": 88.1
+      "apg": 4.9,
+      "spg": 1.1,
+      "bpg": 0.4,
+      "fg_pct": 42.8,
+      "fg3_pct": 33.8,
+      "ft_pct": 88.5
     },
     "Ty Jerome": {
       "games": 18,
@@ -535,15 +535,15 @@
       "ft_pct": 79.6
     },
     "Nickeil Alexander-Walker": {
-      "games": 21,
-      "ppg": 20.3,
+      "games": 22,
+      "ppg": 20.4,
       "rpg": 3.3,
-      "apg": 2.9,
-      "spg": 1.2,
-      "bpg": 0.3,
-      "fg_pct": 39.8,
-      "fg3_pct": 33.3,
-      "ft_pct": 89.5
+      "apg": 2.8,
+      "spg": 1.1,
+      "bpg": 0.4,
+      "fg_pct": 40.5,
+      "fg3_pct": 33.8,
+      "ft_pct": 90.0
     },
     "Jaden McDaniels": {
       "games": 23,
