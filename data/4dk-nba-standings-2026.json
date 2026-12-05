@@ -1,29 +1,18 @@
 {
   "league": "NBA",
   "season": "2026-27",
-  "updated_utc": "2026-12-04 17:13 UTC",
+  "updated_utc": "2026-12-05 17:22 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
   "status": "verified",
   "teams": [
     {
-      "id": "20",
-      "name": "Philadelphia 76ers",
-      "abbreviation": "PHI",
-      "wins": 18,
-      "losses": 5,
-      "ties": null,
-      "pct": 0.783,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-      "group": "overall"
-    },
-    {
       "id": "24",
       "name": "San Antonio Spurs",
       "abbreviation": "SA",
-      "wins": 18,
+      "wins": 19,
       "losses": 5,
       "ties": null,
-      "pct": 0.783,
+      "pct": 0.792,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
       "group": "overall"
     },
@@ -47,6 +36,17 @@
       "ties": null,
       "pct": 0.773,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+      "group": "overall"
+    },
+    {
+      "id": "20",
+      "name": "Philadelphia 76ers",
+      "abbreviation": "PHI",
+      "wins": 18,
+      "losses": 6,
+      "ties": null,
+      "pct": 0.75,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
       "group": "overall"
     },
     {
@@ -105,6 +105,17 @@
       "group": "overall"
     },
     {
+      "id": "1",
+      "name": "Atlanta Hawks",
+      "abbreviation": "ATL",
+      "wins": 14,
+      "losses": 8,
+      "ties": null,
+      "pct": 0.636,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+      "group": "overall"
+    },
+    {
       "id": "2",
       "name": "Boston Celtics",
       "abbreviation": "BOS",
@@ -116,28 +127,6 @@
       "group": "overall"
     },
     {
-      "id": "1",
-      "name": "Atlanta Hawks",
-      "abbreviation": "ATL",
-      "wins": 13,
-      "losses": 8,
-      "ties": null,
-      "pct": 0.619,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-      "group": "overall"
-    },
-    {
-      "id": "6",
-      "name": "Dallas Mavericks",
-      "abbreviation": "DAL",
-      "wins": 12,
-      "losses": 9,
-      "ties": null,
-      "pct": 0.571,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-      "group": "overall"
-    },
-    {
       "id": "7",
       "name": "Denver Nuggets",
       "abbreviation": "DEN",
@@ -146,6 +135,17 @@
       "ties": null,
       "pct": 0.55,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+      "group": "overall"
+    },
+    {
+      "id": "6",
+      "name": "Dallas Mavericks",
+      "abbreviation": "DAL",
+      "wins": 12,
+      "losses": 10,
+      "ties": null,
+      "pct": 0.545,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
       "group": "overall"
     },
     {
