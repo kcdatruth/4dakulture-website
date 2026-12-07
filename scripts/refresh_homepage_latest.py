@@ -27,7 +27,9 @@ def main():
             item["title"] = f"Week {week[0]} — What We Learned Sunday"
         for field in ("url", "hub"):
             path = item.get(field, "")
-            if not SAFE.fullmatch(path) or not (ROOT / path).is_file():
+            filename, separator, fragment = path.partition("#")
+            valid_fragment = not separator or re.fullmatch(r"[a-zA-Z0-9_-]+", fragment)
+            if not valid_fragment or not SAFE.fullmatch(filename) or not (ROOT / filename).is_file():
                 raise ValueError(f"Missing or invalid {field}: {path}")
     previous = json.loads(FEED.read_text(encoding="utf-8"))
     if data["sections"] != previous["sections"]:

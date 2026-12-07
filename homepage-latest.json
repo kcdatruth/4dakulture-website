@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated": "2026-11-16",
+  "updated": "2026-12-07",
   "sections": [
     {
       "id": "nfl",
       "label": "NFL WEEKLY HQ",
-      "title": "Week 10 Deluxe — What We Learned Sunday",
-      "url": "nfl-sunday-recap-week10-2026.html",
+      "title": "Week 13 — What We Learned Sunday",
+      "url": "nfl-sunday-recap-week13-2026.html",
       "hub": "nfl-weekly-hq.html",
       "hubLabel": "NFL Weekly HQ"
     },
