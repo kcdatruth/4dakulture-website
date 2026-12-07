@@ -2,8 +2,20 @@
   "version": 1,
   "season": 2026,
   "current_week": 13,
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "articles": [
+    {
+      "type": "SUNDAY",
+      "week": 13,
+      "date": "2026-12-06",
+      "title": "THE CONTENDERS ARE SEPARATING.",
+      "url": "nfl-sunday-recap-week13-2026.html",
+      "summary": "Purdy throws four touchdowns in his return, Jefferson goes for 219, and Pittsburgh draws level with Cincinnati on Boswell’s final kick.",
+      "snf_spotlight": {
+        "fragment": "snf",
+        "title": "Steelers 13, Texans 10 · Boswell at the gun"
+      }
+    },
     {
       "type": "TNF",
       "week": 13,
