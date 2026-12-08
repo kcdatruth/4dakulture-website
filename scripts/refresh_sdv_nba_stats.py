@@ -184,6 +184,12 @@ def main(publish):
             identity_column=identity_column,players=league_players)
         league_path.write_text(json.dumps(league_payload,indent=2,ensure_ascii=False)+'\n')
         print('WROTE:',league_path.relative_to(ROOT),'players:',len(league_players))
+        # Preserve the legacy URL with a synchronized projection of the canonical data.
+        leaders_path = ROOT / 'data/4dk-nba-league-leaders-2026-27.json'
+        leaders = dict(season='2026-27', status='verified', scope='full-league',
+            checked_utc=league_payload['checked_utc'], source=URL, matched=len(league_players),
+            players={p['name']: {k:v for k,v in p.items() if k not in ('name','athlete_id')} for p in league_players.values()})
+        leaders_path.write_text(json.dumps(leaders,indent=2,ensure_ascii=False)+'\n')
     elif not publish:
         print('LEAGUEWIDE DRY RUN:',len(league_players),'players; no files changed')
 
