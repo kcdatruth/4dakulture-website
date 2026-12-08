@@ -2,16 +2,20 @@ name: 4DK Free NBA Season Averages
 
 on:
   workflow_dispatch:
+  workflow_call:
   push:
     branches: [main]
     paths:
       - 'scripts/refresh_sdv_nba_stats.py'
+      - 'scripts/espn_live_fallback.py'
+      - '4dk-current-season-stats.js'
+      - 'nba-rankings-hq.js'
       - 'scripts/validate_4dk_league_stats.py'
       - '4dk-nba-player-file.js'
       - '.github/workflows/4dk-free-nba-averages.yml'
   schedule:
-    - cron: '35 13 * * *'
-    - cron: '35 7 * * *'
+    # Evening, post-midnight UTC, and morning retries; UTC schedule shifts with DST.
+    - cron: '35 5,7,10,13 * * *'
 
 permissions:
   contents: write
@@ -34,22 +38,32 @@ jobs:
         run: pip install pandas pyarrow requests
 
       - name: Refresh and validate NBA averages
-        run: python scripts/refresh_sdv_nba_stats.py --publish
+        run: |
+          for attempt in 1 2 3; do
+            if python scripts/refresh_sdv_nba_stats.py --publish; then exit 0; fi
+            if [ "$attempt" -lt 3 ]; then sleep $((attempt * 60)); fi
+          done
+          echo "::error::NBA stats verification failed after three attempts; previous published data retained"
+          exit 1
 
       - name: Validate leaguewide dataset and Player Files JavaScript
         run: |
           python scripts/validate_4dk_league_stats.py
+          python -m py_compile scripts/refresh_sdv_nba_stats.py scripts/espn_live_fallback.py
+          node --check 4dk-current-season-stats.js
+          node scripts/test_current_season_stats.cjs
+          node --check nba-rankings-hq.js
           node --check 4dk-nba-player-file.js
           node --check 4dk-player-files-2.js
           node --check 4dk-league-player-directory.js
 
       - name: Commit verified dataset only
         run: |
-          git add data/4dk-player-stats-2026-27.json data/4dk-nba-league-stats-2026-27.json
-          if ! git diff --cached --quiet -- data/4dk-player-stats-2026-27.json data/4dk-nba-league-stats-2026-27.json; then
+          git add data/4dk-player-stats-2026-27.json data/4dk-nba-league-stats-2026-27.json data/4dk-nba-league-leaders-2026-27.json
+          if ! git diff --cached --quiet -- data/4dk-player-stats-2026-27.json data/4dk-nba-league-stats-2026-27.json data/4dk-nba-league-leaders-2026-27.json; then
             git config user.name "4DK Stats Bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/4dk-player-stats-2026-27.json data/4dk-nba-league-stats-2026-27.json
+            git add data/4dk-player-stats-2026-27.json data/4dk-nba-league-stats-2026-27.json data/4dk-nba-league-leaders-2026-27.json
             git commit -m "Refresh verified 4DK NBA player averages"
             for attempt in 1 2 3 4 5; do
               if git push; then

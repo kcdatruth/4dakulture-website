@@ -4,21 +4,26 @@
 (async function(){
  const stamp=document.getElementById('last-update');
  try {
-  let res=await fetch('data/4dk-nba-league-leaders-2026-27.json',{cache:'no-store'});
-  let fullLeague=res.ok;
-  if(!res.ok)res=await fetch('data/4dk-player-stats-2026-27.json',{cache:'no-store'});
+  const res=await fetch('data/4dk-nba-league-stats-2026-27.json',{cache:'no-store'});
   if(!res.ok)throw new Error('dataset unavailable');
   const data=await res.json();
-  if(data.status!=='verified'||!data.players||!data.checked_utc)throw new Error('dataset not verified');
-  const people=Object.entries(data.players).map(([name,stats])=>({name,...stats}));
-  if(people.length<40)throw new Error('insufficient verified coverage');
-  stamp.textContent='LAST VERIFIED UPDATE · '+data.checked_utc+' · '+people.length+(fullLeague?' LEAGUE PLAYERS':' TRACKED PLAYERS · NOT FULL LEAGUE');
+  if(data.status!=='verified'||data.season!=='2026-27'||!data.players||!data.checked_utc)throw new Error('dataset not verified');
+  const people=Object.values(data.players);
+  if(people.length<200)throw new Error('insufficient verified coverage');
+  const age=(Date.now()-Date.parse(data.checked_utc.replace(' UTC','Z').replace(' ','T')))/3600000;
+  stamp.textContent=(age>36?'REFRESH DELAYED · ':'')+'LAST VERIFIED UPDATE · '+data.checked_utc+' · '+people.length+' LEAGUE PLAYERS';
+  // During migration only, keep older qualified shooting tables explicitly dated.
+  let legacy=null;
+  if(!people.every(p=>Number.isFinite(p.fga)&&Number.isFinite(p.three_pa)&&Number.isFinite(p.fta))){
+   try{const r=await fetch('data/4dk-nba-league-leaders-2026-27.json',{cache:'no-store'});const d=await r.json();if(r.ok&&d.status==='verified'&&d.season==='2026-27'&&d.checked_utc&&Object.keys(d.players||{}).length>=200)legacy=d;}catch(_){}
+  }
   document.querySelectorAll('[data-stat]').forEach(el=>{
    const field=el.dataset.stat,unit=el.dataset.unit;
    const attemptRules={fg_pct:['fga',5],fg3_pct:['three_pa',3],ft_pct:['fta',2]};
    const rule=attemptRules[field];
-   const maxGP=Math.max(...people.map(p=>Number(p.games)||0));
-   const sorted=people.filter(p=>{
+   const source=rule&&legacy?Object.entries(legacy.players).map(([name,stats])=>({name,...stats})):people;
+   const maxGP=Math.max(...source.map(p=>Number(p.games)||0));
+   const sorted=source.filter(p=>{
     if(typeof p[field]!=='number'||!Number.isFinite(p[field]))return false;
     if(!rule)return true;
     return Number.isFinite(p[rule[0]]) && p[rule[0]]>=rule[1]*p.games && p.games>=Math.max(3,Math.ceil(maxGP/2));
@@ -35,6 +40,7 @@
     const value=document.createElement('span');value.className='val';value.textContent=p[field].toFixed(1)+(field.endsWith('_pct')?'%':'');
     row.append(rank,info,value);return row;
    }));
+   if(rule&&legacy){const notice=document.createElement('p');notice.className='state';notice.textContent='Previous verified qualified shooting table · '+legacy.checked_utc+' · awaiting synchronized attempt totals';el.prepend(notice);}
   });
  }catch(e){
   stamp.textContent='VERIFIED DATA TEMPORARILY UNAVAILABLE';
