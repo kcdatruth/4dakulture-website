@@ -415,11 +415,11 @@
     <div class="compare-card-grid">${comparePortrait(a,'a')}<div class="compare-vs" aria-hidden="true">VS</div>${comparePortrait(b,'b')}</div>
     <div class="compare-rank-note"><span><b>4DK BOARD POSITION</b><br>#${a.rank} ${esc(a.name)} · #${b.rank} ${esc(b.name)}</span>
        <span class="compare-rank-gap">${Math.abs(a.rank-b.rank)} RANK ${Math.abs(a.rank-b.rank)===1?'PLACE':'PLACES'} APART</span></div>
-    <div class="compare-stats"><div class="compare-stats-head"><span class="eyebrow">2026–27 · PUBLISHED PLAYER STAT LINES</span><h3>BY THE NUMBERS.</h3><p>Values are read directly from our existing Top 50. Bars are proportional within each statistic, not a composite score.</p></div>
+    <div class="compare-stats"><div class="compare-stats-head"><span class="eyebrow">2026–27 · PUBLISHED PLAYER STAT LINES</span><h3>BY THE NUMBERS.</h3><p>Values use verified current-season averages when available, otherwise the original edition snapshot. Bars are proportional within each statistic, not a composite score.</p></div>
       <div class="compare-metric-names"><span>${esc(a.name)}</span><span>${esc(b.name)}</span></div>
       ${compareMetric(a,b,'POINTS','PPG')}${compareMetric(a,b,'REBOUNDS','RPG')}${compareMetric(a,b,'ASSISTS','APG')}
       ${compareMetric(a,b,'GAMES PLAYED','G')}${compareMetric(a,b,'FIELD GOAL %','FG%')}
-      <div class="compare-stat-raw"><div><strong>${esc(a.name)}</strong><p>${esc(a.stats||'Not supplied')}</p></div><div><strong>${esc(b.name)}</strong><p>${esc(b.stats||'Not supplied')}</p></div></div>
+      <div class="compare-stat-raw"><div><strong>${esc(a.name)}</strong><p>${esc(a.stats||'Not supplied')}</p><small>${esc(a.statLabel||'Edition snapshot')}</small></div><div><strong>${esc(b.name)}</strong><p>${esc(b.stats||'Not supplied')}</p><small>${esc(b.statLabel||'Edition snapshot')}</small></div></div>
       <p class="fineprint">${esc(gamesText)} Different game totals and injury absences affect interpretation. A dash (—) means the published source does not supply a comparable value; it does not mean zero.</p>
     </div>
     ${verdictMarkup(a,b)}
@@ -450,6 +450,11 @@
       const [pDoc,tDoc]=await Promise.all([loadSource(PLAYER_SOURCE),loadSource(TEAM_SOURCE)]);
       const data=readPlayers(pDoc);state.players=data.players;state.history=data.history;
       state.teams=readTeams(tDoc);
+      try {
+        const api=window.FourDKSeasonStats;
+        const verified=await api.load();
+        for(const p of state.players){const row=api.find(verified,p.name);if(row){p.stats=api.line(row);p.statLabel=verified.label;}}
+      } catch (_) { /* Retain explicitly dated editorial snapshots. */ }
       if(location.hash){const rank=Number(location.hash.slice(1).replace('player-',''));if(rank>=1&&rank<=50)state.playerRank=rank;}
       const requested=new URLSearchParams(location.search).get('compare');
       if(requested){const match=/^(\d{1,2})-(\d{1,2})$/.exec(requested);if(match){const a=Number(match[1]),b=Number(match[2]);if(a>=1&&a<=50&&b>=1&&b<=50&&a!==b){state.compareA=a;state.compareB=b;state.tab='compare';tabMarkup('compare');}}}
