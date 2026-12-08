@@ -76,6 +76,6 @@
 - [ ] Finish the full individual reports, team leaders, last five and injury verification. The paragraphs below are draft angles, not the finished Deluxe copy.
 - [ ] Reconcile the Dec. 7 player snapshots with the four final box scores. The current site averages still show 15 games and 27.5 PPG for Barnes and don't reflect his 54-point game. Do not copy them as Dec. 7 figures.
 - [ ] Confirm all current-team portraits, complete conference and division standings and play-in positions, and verify the Cup section at the Dec. 7 cutoff.
-- [ ] Stage homepage, NBA newsroom and Rankings HQ links without changing the Dec. 1 edition, then run mobile and navigation QA before requesting publication approval.
+- [ ] Run mobile and navigation QA on the staged homepage, NBA newsroom and Rankings HQ links. Dec. 1 stays in the archive.
 
 Sources: [Dec. 1 4DK baseline](../nba-weekly-boards-2026-12-01.html), [standings snapshot](../data/4dk-nba-standings-2026.json), [NBA weekly awards](https://www.nba.com/news/nba-players-week-sengun-wagner-week-7), and [NBA Dec. 7 recap and Cup preview](https://www.nba.com/news/starting-5-december-8-2026).
