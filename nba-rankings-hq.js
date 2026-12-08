@@ -189,13 +189,14 @@
      No generated scouting grades, simulated winners, or invented ranking movement. */
   function publishedStat(p, stat) {
     const label = String(p.stats || '');
-    const match = new RegExp('(?:^|\\s|•)([0-9]+(?:\\.[0-9]+)?)\\s*' + stat + '(?=\\s|$|•)', 'i').exec(label);
+    const pattern=stat==='G'?'GP?':stat;
+    const match = new RegExp('(?:^|\\s|•|·)([0-9]+(?:\\.[0-9]+)?)\\s*' + pattern + '(?=\\s|$|•|·)', 'i').exec(label);
     if (!match) return null;
     const val=Number(match[1]);
     return Number.isFinite(val) ? val : null;
   }
   function seasonGames(p) {
-    const match=/\b(\d+)\s*G\b/.exec(String(p.stats||''));
+    const match=/\b(\d+)\s*GP?\b/.exec(String(p.stats||''));
     return match ? Number(match[1]) : null;
   }
   function comparePhoto(p) {
