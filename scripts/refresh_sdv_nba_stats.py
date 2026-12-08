@@ -81,7 +81,7 @@ def main(publish):
     response.raise_for_status()
     if not 1000 <= len(response.content) <= 100_000_000: fail('Unexpected source download size')
     df = pd.read_parquet(io.BytesIO(response.content))
-    df = append_recent_missing_games(df)
+    df = append_recent_missing_games(df, require_complete=True)
     needed = set(FIELDS) | {'athlete_display_name','game_id','season_type','did_not_play'}
     if needed - set(df.columns): fail('Missing source columns: '+str(sorted(needed-set(df.columns))))
     if 'season' in df.columns:
@@ -137,7 +137,77 @@ def main(publish):
             continue
         # Names are a fallback key; if a normalized name maps to multiple athlete IDs,
         # do not silently merge two different players.
-        ids = sorted(set(str(v) for v in rows[identity_column].dropna())) if identity_column else []
+        ids = sorted(set(re.sub(r'\.0
+        if len(ids) > 1:
+            print('::warning::Ambiguous player identity excluded: ' + ', '.join(names_in_group))
+            continue
+        gp = len(rows)
+        if not 1 <= gp <= 82:
+            fail('Implausible leaguewide games played for '+names_in_group[0])
+        for field in FIELDS:
+            if rows[field].isna().any() or (rows[field] < 0).any():
+                fail('Invalid leaguewide '+field+' for '+names_in_group[0])
+        for made, attempted in [('field_goals_made','field_goals_attempted'),('three_point_field_goals_made','three_point_field_goals_attempted'),('free_throws_made','free_throws_attempted')]:
+            if (rows[made] > rows[attempted]).any():
+                fail('Leaguewide made exceeds attempted for '+names_in_group[0])
+        totals = rows[FIELDS].sum()
+        def average(field): return official_average(totals[field], gp)
+        def percentage(made, attempted):
+            return round(float(totals[made])*100/float(totals[attempted]),1) if totals[attempted] else None
+        name = names_in_group[0]
+        league_players[player_key] = dict(name=name, athlete_id=ids[0] if ids else None,
+            games=gp, ppg=average('points'), rpg=average('rebounds'), apg=average('assists'),
+            spg=average('steals'), bpg=average('blocks'),
+            fg_pct=percentage('field_goals_made','field_goals_attempted'),
+            fg3_pct=percentage('three_point_field_goals_made','three_point_field_goals_attempted'),
+            ft_pct=percentage('free_throws_made','free_throws_attempted'),
+            three_pm=average('three_point_field_goals_made'),
+            fga=int(totals['field_goals_attempted']),
+            three_pa=int(totals['three_point_field_goals_attempted']),
+            fta=int(totals['free_throws_attempted']))
+    if not 200 <= len(league_players) <= 700:
+        fail('Unexpected full-league player coverage')
+    if len(league_players) < len(result):
+        fail('Leaguewide dataset unexpectedly smaller than ranked coverage')
+    previous_league = json.loads(league_path.read_text()) if league_path.exists() else {}
+    if len(league_players) < len(previous_league.get('players',{})) * 0.85:
+        fail('Suspicious drop in leaguewide coverage')
+    for key, entry in league_players.items():
+        prior = previous_league.get('players',{}).get(key)
+        if prior and entry['games'] < prior.get('games',0):
+            fail('Leaguewide source regressed for '+entry['name'])
+    league_changed = league_players != previous_league.get('players',{})
+    if publish and league_changed:
+        league_payload = dict(schemaVersion=1,season='2026-27',
+            checked_utc=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'),
+            source=URL,status='verified',matched=len(league_players),
+            identity_column=identity_column,players=league_players)
+        league_path.write_text(json.dumps(league_payload,indent=2,ensure_ascii=False)+'\n')
+        print('WROTE:',league_path.relative_to(ROOT),'players:',len(league_players))
+    elif not publish:
+        print('LEAGUEWIDE DRY RUN:',len(league_players),'players; no files changed')
+
+    changed = result != previous.get('players',{}) or previous.get('matched') != len(result)
+    print(f'VALIDATED: all 50 ranked + {len(result)-50} others; unmatched mentions={missing_mentions}; changed={changed}; publish={publish}')
+    if not publish:
+        print('DRY RUN: No files changed'); return
+    if not changed:
+        print('No changes; original timestamp preserved')
+        warn_if_unchanged(previous.get('checked_utc'))
+        return
+    payload = dict(season='2026-27',checked_utc=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'),source=URL,status='verified',matched=len(result),unmatched=missing_mentions,players=result)
+    PATH.write_text(json.dumps(payload,indent=2,ensure_ascii=False)+'\n')
+    print('WROTE ONLY:',PATH.relative_to(ROOT))
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--publish',action='store_true')
+    args=parser.parse_args()
+    try: main(args.publish)
+    except Exception as exc:
+        print(f'::error title=4DK source validation failed::{type(exc).__name__}: {exc}')
+        sys.exit(1)
+, '', str(v)) for v in rows[identity_column].dropna())) if identity_column else []
         if len(ids) > 1:
             print('::warning::Ambiguous player identity excluded: ' + ', '.join(names_in_group))
             continue
