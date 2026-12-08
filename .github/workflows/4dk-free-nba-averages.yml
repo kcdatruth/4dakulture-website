@@ -51,6 +51,7 @@ jobs:
           python scripts/validate_4dk_league_stats.py
           python -m py_compile scripts/refresh_sdv_nba_stats.py scripts/espn_live_fallback.py
           node --check 4dk-current-season-stats.js
+          node scripts/test_current_season_stats.cjs
           node --check nba-rankings-hq.js
           node --check 4dk-nba-player-file.js
           node --check 4dk-player-files-2.js
