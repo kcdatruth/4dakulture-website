@@ -106,15 +106,22 @@ def append_recent_missing_games(df, days=5, require_complete=False):
             continue
         for event in events:
             game_id = _id(event.get("id", ""))
-            if not game_id or game_id in known:
+            if not game_id or str(event.get("season", {}).get("type", "")) != "2":
                 continue
-            if not event.get("status", {}).get("type", {}).get("completed", False):
+            status = event.get("status", {}).get("type", {})
+            if not status.get("completed", False):
+                if status.get("state") == "in":
+                    failures.append(game_id + ": game still in progress")
                 continue
-            if str(event.get("season", {}).get("type", "")) != "2":
+            if game_id in known:
                 continue
             try:
                 summary = _get(session, "/summary", {"event": game_id})
                 game_rows = _parse_game(game_id, summary)
+                competitors = event.get("competitions", [{}])[0].get("competitors", [])
+                scores = [int(t["score"]) for t in competitors if str(t.get("score", "")).isdigit()]
+                if len(scores) == 2 and sum(r["points"] for r in game_rows) != sum(scores):
+                    raise ValueError("ESPN final box-score points do not match scoreboard")
                 additions.extend(game_rows)
                 known.add(game_id)
                 print(f"ESPN FALLBACK: added verified final game {game_id}, {len(game_rows)} player rows")
