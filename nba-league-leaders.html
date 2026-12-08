@@ -4,15 +4,14 @@
 (async function(){
  const stamp=document.getElementById('last-update');
  try {
-  let res=await fetch('data/4dk-nba-league-leaders-2026-27.json',{cache:'no-store'});
-  let fullLeague=res.ok;
-  if(!res.ok)res=await fetch('data/4dk-player-stats-2026-27.json',{cache:'no-store'});
+  const res=await fetch('data/4dk-nba-league-stats-2026-27.json',{cache:'no-store'});
   if(!res.ok)throw new Error('dataset unavailable');
   const data=await res.json();
-  if(data.status!=='verified'||!data.players||!data.checked_utc)throw new Error('dataset not verified');
-  const people=Object.entries(data.players).map(([name,stats])=>({name,...stats}));
-  if(people.length<40)throw new Error('insufficient verified coverage');
-  stamp.textContent='LAST VERIFIED UPDATE · '+data.checked_utc+' · '+people.length+(fullLeague?' LEAGUE PLAYERS':' TRACKED PLAYERS · NOT FULL LEAGUE');
+  if(data.status!=='verified'||data.season!=='2026-27'||!data.players||!data.checked_utc)throw new Error('dataset not verified');
+  const people=Object.values(data.players);
+  if(people.length<200)throw new Error('insufficient verified coverage');
+  const age=(Date.now()-Date.parse(data.checked_utc.replace(' UTC','Z').replace(' ','T')))/3600000;
+  stamp.textContent=(age>36?'REFRESH DELAYED · ':'')+'LAST VERIFIED UPDATE · '+data.checked_utc+' · '+people.length+' LEAGUE PLAYERS';
   document.querySelectorAll('[data-stat]').forEach(el=>{
    const field=el.dataset.stat,unit=el.dataset.unit;
    const attemptRules={fg_pct:['fga',5],fg3_pct:['three_pa',3],ft_pct:['fta',2]};
