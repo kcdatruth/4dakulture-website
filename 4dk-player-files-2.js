@@ -5,7 +5,7 @@ const id=root.dataset['4dkProfileId'];
 const safe=(v)=>String(v??'');
 const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=safe(txt);return n};
 try{
- const [pRes,sRes]=await Promise.all([fetch('data/4dk-player-files.json',{cache:'no-store'}),fetch('data/4dk-player-stats-2026-27.json',{cache:'no-store'})]);
+ const [pRes,sRes]=await Promise.all([fetch('data/4dk-player-files.json',{cache:'no-store'}),fetch('data/4dk-nba-league-stats-2026-27.json',{cache:'no-store'})]);
  if(!pRes.ok)throw Error('Player identity unavailable');
  const catalog=await pRes.json(),p=catalog.players.find(x=>x.id===id);
  if(!p)throw Error('Player not found');
@@ -16,10 +16,11 @@ try{
  const status=el('p','pf2-status','2026–27 statistics currently unavailable or unverified');section.append(status);
  if(sRes.ok){const stats=await sRes.json();if(stats.status==='verified'&&stats.season===catalog.season&&stats.players){
  const normalize=s=>safe(s).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
- const match=Object.entries(stats.players).find(([name])=>normalize(name)===normalize(p.name));
- const s=match&&match[1];
+ const key=normalize(p.name);
+ const s=stats.players[key==='camboozer'?'cameronboozer':key];
  if(s&&Number.isFinite(s.games)&&s.games>0){
- status.textContent='2026–27 season averages · '+s.games+' games · dataset checked '+safe(stats.checked_utc||'date unavailable');
+ const age=(Date.now()-Date.parse(String(stats.checked_utc||'').replace(' UTC','Z').replace(' ','T')))/3600000;
+ status.textContent=(age>36?'Last verified averages (refresh delayed)':'2026–27 season averages')+' · '+s.games+' games · dataset checked '+safe(stats.checked_utc||'date unavailable');
  const grid=el('div','pf2-grid');
  for(const [key,label] of [['ppg','PPG'],['rpg','RPG'],['apg','APG'],['spg','SPG'],['bpg','BPG'],['fg_pct','FG%'],['fg3_pct','3PT%'],['ft_pct','FT%']]){
  const cell=el('div','pf2-stat'),value=el('strong','',Number.isFinite(s[key])?s[key].toFixed(1):'—');
