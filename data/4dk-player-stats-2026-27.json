@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "checked_utc": "2026-12-07 20:58 UTC",
+  "checked_utc": "2026-12-08 03:08 UTC",
   "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
   "status": "verified",
   "matched": 60,
@@ -271,15 +271,15 @@
       "ft_pct": 62.2
     },
     "Bam Adebayo": {
-      "games": 21,
+      "games": 22,
       "ppg": 19.0,
-      "rpg": 8.6,
-      "apg": 3.8,
+      "rpg": 8.3,
+      "apg": 3.6,
       "spg": 1.8,
       "bpg": 0.7,
-      "fg_pct": 51.7,
-      "fg3_pct": 26.9,
-      "ft_pct": 71.8
+      "fg_pct": 51.6,
+      "fg3_pct": 27.9,
+      "ft_pct": 72.7
     },
     "Deni Avdija": {
       "games": 21,
@@ -315,15 +315,15 @@
       "ft_pct": 87.1
     },
     "Tyrese Haliburton": {
-      "games": 5,
-      "ppg": 19.8,
-      "rpg": 4.0,
-      "apg": 8.8,
+      "games": 6,
+      "ppg": 22.0,
+      "rpg": 3.8,
+      "apg": 8.0,
       "spg": 1.0,
-      "bpg": 0.6,
-      "fg_pct": 50.7,
-      "fg3_pct": 38.7,
-      "ft_pct": 85.0
+      "bpg": 0.7,
+      "fg_pct": 54.8,
+      "fg3_pct": 46.2,
+      "ft_pct": 88.0
     },
     "Cooper Flagg": {
       "games": 21,
@@ -381,15 +381,15 @@
       "ft_pct": 84.6
     },
     "Pascal Siakam": {
-      "games": 21,
+      "games": 22,
       "ppg": 22.7,
-      "rpg": 5.9,
+      "rpg": 5.6,
       "apg": 3.6,
       "spg": 0.9,
       "bpg": 0.1,
-      "fg_pct": 51.0,
-      "fg3_pct": 36.3,
-      "ft_pct": 72.9
+      "fg_pct": 51.2,
+      "fg3_pct": 37.0,
+      "ft_pct": 73.5
     },
     "Austin Reaves": {
       "games": 17,
