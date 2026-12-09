@@ -1,7 +1,7 @@
 {
   "league": "NBA",
   "season": "2026-27",
-  "updated_utc": "2026-12-09 02:51 UTC",
+  "updated_utc": "2026-12-09 23:35 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
   "status": "verified",
   "teams": [
@@ -9,10 +9,10 @@
       "id": "24",
       "name": "San Antonio Spurs",
       "abbreviation": "SA",
-      "wins": 19,
+      "wins": 20,
       "losses": 5,
       "ties": null,
-      "pct": 0.792,
+      "pct": 0.8,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
       "group": "overall"
     },
@@ -72,17 +72,6 @@
       "group": "overall"
     },
     {
-      "id": "29",
-      "name": "Memphis Grizzlies",
-      "abbreviation": "MEM",
-      "wins": 16,
-      "losses": 8,
-      "ties": null,
-      "pct": 0.667,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-      "group": "overall"
-    },
-    {
       "id": "22",
       "name": "Portland Trail Blazers",
       "abbreviation": "POR",
@@ -91,6 +80,17 @@
       "ties": null,
       "pct": 0.652,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+      "group": "overall"
+    },
+    {
+      "id": "29",
+      "name": "Memphis Grizzlies",
+      "abbreviation": "MEM",
+      "wins": 16,
+      "losses": 9,
+      "ties": null,
+      "pct": 0.64,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
       "group": "overall"
     },
     {
