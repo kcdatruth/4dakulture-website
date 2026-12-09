@@ -1,7 +1,7 @@
 {
   "league": "NBA",
   "season": "2026-27",
-  "updated_utc": "2026-12-08 05:45 UTC",
+  "updated_utc": "2026-12-09 02:51 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
   "status": "verified",
   "teams": [
@@ -61,6 +61,17 @@
       "group": "overall"
     },
     {
+      "id": "2",
+      "name": "Boston Celtics",
+      "abbreviation": "BOS",
+      "wins": 16,
+      "losses": 8,
+      "ties": null,
+      "pct": 0.667,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "group": "overall"
+    },
+    {
       "id": "29",
       "name": "Memphis Grizzlies",
       "abbreviation": "MEM",
@@ -72,17 +83,6 @@
       "group": "overall"
     },
     {
-      "id": "2",
-      "name": "Boston Celtics",
-      "abbreviation": "BOS",
-      "wins": 15,
-      "losses": 8,
-      "ties": null,
-      "pct": 0.652,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-      "group": "overall"
-    },
-    {
       "id": "22",
       "name": "Portland Trail Blazers",
       "abbreviation": "POR",
@@ -91,17 +91,6 @@
       "ties": null,
       "pct": 0.652,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-      "group": "overall"
-    },
-    {
-      "id": "1",
-      "name": "Atlanta Hawks",
-      "abbreviation": "ATL",
-      "wins": 14,
-      "losses": 8,
-      "ties": null,
-      "pct": 0.636,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
       "group": "overall"
     },
     {
@@ -124,6 +113,17 @@
       "ties": null,
       "pct": 0.636,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+      "group": "overall"
+    },
+    {
+      "id": "1",
+      "name": "Atlanta Hawks",
+      "abbreviation": "ATL",
+      "wins": 14,
+      "losses": 9,
+      "ties": null,
+      "pct": 0.609,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
       "group": "overall"
     },
     {
