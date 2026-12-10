@@ -137,8 +137,7 @@ def main(publish):
             continue
         # Names are a fallback key; if a normalized name maps to multiple athlete IDs,
         # do not silently merge two different players.
-        ids = sorted(set(re.sub(r'\.0
-        if len(ids) > 1:
+        ids = sorted(set(re.sub(r'\.0        if len(ids) > 1:
             print('::warning::Ambiguous player identity excluded: ' + ', '.join(names_in_group))
             continue
         gp = len(rows)
@@ -212,8 +211,7 @@ if __name__=='__main__':
     try: main(args.publish)
     except Exception as exc:
         print(f'::error title=4DK source validation failed::{type(exc).__name__}: {exc}')
-        sys.exit(1)
-, '', str(v)) for v in rows[identity_column].dropna())) if identity_column else []
+        sys.exit(1), '', str(v)) for v in rows[identity_column].dropna())) if identity_column else []
         if len(ids) > 1:
             print('::warning::Ambiguous player identity excluded: ' + ', '.join(names_in_group))
             continue
@@ -236,10 +234,18 @@ if __name__=='__main__':
             spg=average('steals'), bpg=average('blocks'),
             fg_pct=percentage('field_goals_made','field_goals_attempted'),
             fg3_pct=percentage('three_point_field_goals_made','three_point_field_goals_attempted'),
-            ft_pct=percentage('free_throws_made','free_throws_attempted'))
+            ft_pct=percentage('free_throws_made','free_throws_attempted'),
+            three_pm=average('three_point_field_goals_made'),
+            fga=int(totals['field_goals_attempted']),
+            three_pa=int(totals['three_point_field_goals_attempted']),
+            fta=int(totals['free_throws_attempted']))
+    if not 200 <= len(league_players) <= 700:
+        fail('Unexpected full-league player coverage')
     if len(league_players) < len(result):
         fail('Leaguewide dataset unexpectedly smaller than ranked coverage')
     previous_league = json.loads(league_path.read_text()) if league_path.exists() else {}
+    if len(league_players) < len(previous_league.get('players',{})) * 0.85:
+        fail('Suspicious drop in leaguewide coverage')
     for key, entry in league_players.items():
         prior = previous_league.get('players',{}).get(key)
         if prior and entry['games'] < prior.get('games',0):
@@ -252,6 +258,12 @@ if __name__=='__main__':
             identity_column=identity_column,players=league_players)
         league_path.write_text(json.dumps(league_payload,indent=2,ensure_ascii=False)+'\n')
         print('WROTE:',league_path.relative_to(ROOT),'players:',len(league_players))
+        # Preserve the legacy URL with a synchronized projection of the canonical data.
+        leaders_path = ROOT / 'data/4dk-nba-league-leaders-2026-27.json'
+        leaders = dict(season='2026-27', status='verified', scope='full-league',
+            checked_utc=league_payload['checked_utc'], source=URL, matched=len(league_players),
+            players={p['name']: {k:v for k,v in p.items() if k not in ('name','athlete_id')} for p in league_players.values()})
+        leaders_path.write_text(json.dumps(leaders,indent=2,ensure_ascii=False)+'\n')
     elif not publish:
         print('LEAGUEWIDE DRY RUN:',len(league_players),'players; no files changed')
 
