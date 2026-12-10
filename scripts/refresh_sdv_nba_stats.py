@@ -137,7 +137,8 @@ def main(publish):
             continue
         # Names are a fallback key; if a normalized name maps to multiple athlete IDs,
         # do not silently merge two different players.
-        ids = sorted(set(re.sub(r'\.0        if len(ids) > 1:
+        ids = sorted(set(str(v).removesuffix('.0') for v in rows[identity_column].dropna())) if identity_column else []
+        if len(ids) > 1:
             print('::warning::Ambiguous player identity excluded: ' + ', '.join(names_in_group))
             continue
         gp = len(rows)
