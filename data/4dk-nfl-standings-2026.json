@@ -1,7 +1,7 @@
 {
   "league": "NFL",
   "season": "2026",
-  "updated_utc": "2026-12-08 05:45 UTC",
+  "updated_utc": "2026-12-11 08:38 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/football/nfl/standings",
   "status": "verified",
   "teams": [
@@ -39,6 +39,17 @@
       "group": "overall"
     },
     {
+      "id": "16",
+      "name": "Minnesota Vikings",
+      "abbreviation": "MIN",
+      "wins": 10,
+      "losses": 3,
+      "ties": 0,
+      "pct": 0.769,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+      "group": "overall"
+    },
+    {
       "id": "7",
       "name": "Denver Broncos",
       "abbreviation": "DEN",
@@ -69,17 +80,6 @@
       "ties": 0,
       "pct": 0.75,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-      "group": "overall"
-    },
-    {
-      "id": "16",
-      "name": "Minnesota Vikings",
-      "abbreviation": "MIN",
-      "wins": 9,
-      "losses": 3,
-      "ties": 0,
-      "pct": 0.75,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
       "group": "overall"
     },
     {
@@ -160,17 +160,6 @@
       "group": "overall"
     },
     {
-      "id": "17",
-      "name": "New England Patriots",
-      "abbreviation": "NE",
-      "wins": 7,
-      "losses": 5,
-      "ties": 0,
-      "pct": 0.583,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-      "group": "overall"
-    },
-    {
       "id": "26",
       "name": "Seattle Seahawks",
       "abbreviation": "SEA",
@@ -179,6 +168,17 @@
       "ties": 0,
       "pct": 0.583,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+      "group": "overall"
+    },
+    {
+      "id": "17",
+      "name": "New England Patriots",
+      "abbreviation": "NE",
+      "wins": 7,
+      "losses": 6,
+      "ties": 0,
+      "pct": 0.538,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
       "group": "overall"
     },
     {
