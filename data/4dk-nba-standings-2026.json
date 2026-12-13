@@ -1,7 +1,7 @@
 {
   "league": "NBA",
   "season": "2026-27",
-  "updated_utc": "2026-12-11 08:38 UTC",
+  "updated_utc": "2026-12-13 00:22 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
   "status": "verified",
   "teams": [
@@ -72,6 +72,17 @@
       "group": "overall"
     },
     {
+      "id": "29",
+      "name": "Memphis Grizzlies",
+      "abbreviation": "MEM",
+      "wins": 17,
+      "losses": 9,
+      "ties": null,
+      "pct": 0.654,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+      "group": "overall"
+    },
+    {
       "id": "8",
       "name": "Detroit Pistons",
       "abbreviation": "DET",
@@ -91,17 +102,6 @@
       "ties": null,
       "pct": 0.652,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
-      "group": "overall"
-    },
-    {
-      "id": "29",
-      "name": "Memphis Grizzlies",
-      "abbreviation": "MEM",
-      "wins": 16,
-      "losses": 9,
-      "ties": null,
-      "pct": 0.64,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
       "group": "overall"
     },
     {
@@ -318,9 +318,9 @@
       "name": "Milwaukee Bucks",
       "abbreviation": "MIL",
       "wins": 5,
-      "losses": 20,
+      "losses": 21,
       "ties": null,
-      "pct": 0.2,
+      "pct": 0.192,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
       "group": "overall"
     },
