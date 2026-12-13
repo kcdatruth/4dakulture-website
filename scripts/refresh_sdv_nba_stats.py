@@ -4,7 +4,7 @@ import argparse, datetime, io, json, pathlib, re, sys, unicodedata
 from decimal import Decimal, ROUND_HALF_UP
 import pandas as pd
 import requests
-from espn_live_fallback import append_recent_missing_games
+from espn_live_fallback import append_recent_missing_games, is_cup_championship_game
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 PATH = ROOT / 'data/4dk-player-stats-2026-27.json'
@@ -87,6 +87,10 @@ def main(publish):
     if 'season' in df.columns:
         df = df[pd.to_numeric(df['season'], errors='coerce') == 2027].copy()
     df = df[df['season_type'].astype(str).isin(['2','regular','Regular Season']) & (~df['did_not_play'].fillna(False).astype(bool))].copy()
+    cup_final = df['game_id'].map(is_cup_championship_game)
+    if cup_final.any():
+        print(f'NBA CUP: excluded {int(cup_final.sum())} championship player-game rows')
+    df = df.loc[~cup_final].copy()
     if df.empty: fail('No regular-season rows')
     df['key'] = df['athlete_display_name'].map(norm)
     if df.duplicated(subset=['game_id','key']).any():

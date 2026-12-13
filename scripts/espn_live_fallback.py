@@ -29,6 +29,15 @@ def _id(value):
     return re.sub(r"\.0$", "", str(value or ""))
 
 
+def is_cup_championship_game(value):
+    """2026 NBA Cup final: excluded from regular-season player totals.
+
+    ESPN/SportsDataverse use the ESPN event ID; accept the official NBA ID
+    too. Earlier Cup rounds count as regular-season games.
+    """
+    return _id(value).lstrip("0") in {"401909456", "62600001"}
+
+
 def _parse_game(game_id, summary):
     box = summary.get("boxscore", {}).get("players", [])
     if len(box) != 2:
@@ -106,7 +115,7 @@ def append_recent_missing_games(df, days=5, require_complete=False):
             continue
         for event in events:
             game_id = _id(event.get("id", ""))
-            if not game_id or str(event.get("season", {}).get("type", "")) != "2":
+            if not game_id or is_cup_championship_game(game_id) or str(event.get("season", {}).get("type", "")) != "2":
                 continue
             status = event.get("status", {}).get("type", {})
             if not status.get("completed", False):
