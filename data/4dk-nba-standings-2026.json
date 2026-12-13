@@ -1,7 +1,7 @@
 {
   "league": "NBA",
   "season": "2026-27",
-  "updated_utc": "2026-12-13 07:00 UTC",
+  "updated_utc": "2026-12-13 23:58 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
   "status": "verified",
   "teams": [
@@ -64,10 +64,10 @@
       "id": "2",
       "name": "Boston Celtics",
       "abbreviation": "BOS",
-      "wins": 16,
+      "wins": 17,
       "losses": 8,
       "ties": null,
-      "pct": 0.667,
+      "pct": 0.68,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
       "group": "overall"
     },
@@ -185,22 +185,11 @@
       "id": "25",
       "name": "Oklahoma City Thunder",
       "abbreviation": "OKC",
-      "wins": 12,
+      "wins": 13,
       "losses": 12,
       "ties": null,
-      "pct": 0.5,
+      "pct": 0.52,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
-      "group": "overall"
-    },
-    {
-      "id": "28",
-      "name": "Toronto Raptors",
-      "abbreviation": "TOR",
-      "wins": 10,
-      "losses": 13,
-      "ties": null,
-      "pct": 0.435,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
       "group": "overall"
     },
     {
@@ -212,6 +201,17 @@
       "ties": null,
       "pct": 0.417,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+      "group": "overall"
+    },
+    {
+      "id": "28",
+      "name": "Toronto Raptors",
+      "abbreviation": "TOR",
+      "wins": 10,
+      "losses": 14,
+      "ties": null,
+      "pct": 0.417,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
       "group": "overall"
     },
     {
@@ -263,9 +263,9 @@
       "name": "Brooklyn Nets",
       "abbreviation": "BKN",
       "wins": 8,
-      "losses": 15,
+      "losses": 16,
       "ties": null,
-      "pct": 0.348,
+      "pct": 0.333,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
       "group": "overall"
     },
