@@ -1,5 +1,27 @@
 [
   {
+    "date_iso": "2026-12-12",
+    "date": "December 12, 2026",
+    "label": "NBA NIGHTCAP DELUXE • FINAL",
+    "title": "THE YOUNG GUNS ARE TAKING OVER.",
+    "deck": "Yaxel Lendeborg closes in Cleveland, Cedric Coward owns the glass and Kingston Flemings hands out 17 assists in Portland. All eight Saturday finals.",
+    "player": "Yaxel Lendeborg • 27 PTS • 7 REB • 9 AST",
+    "game": "8 NBA finals • December 12",
+    "href": "nba-nightcap-2026-12-12.html",
+    "rookie": "Kingston Flemings • 17 AST"
+  },
+  {
+    "date_iso": "2026-12-11",
+    "date": "December 11, 2026",
+    "label": "NBA NIGHTCAP DELUXE • FINAL",
+    "title": "THE CUP BELONGS TO BOSTON.",
+    "deck": "Paul George closes the door on San Antonio as Boston wins its first NBA Cup, 94–84. Tatum earns tournament MVP.",
+    "player": "Jayson Tatum • NBA Cup MVP",
+    "game": "NBA Cup Final • December 11",
+    "href": "nba-nightcap-2026-12-11.html",
+    "rookie": ""
+  },
+  {
     "date_iso": "2026-12-10",
     "date": "December 10, 2026",
     "label": "NBA NIGHTCAP DELUXE • FINAL",
