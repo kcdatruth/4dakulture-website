@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-13",
   "articles": [
+    {
+      "type": "TNF",
+      "week": 14,
+      "date": "2026-12-10",
+      "title": "MINNESOTA TOOK AWAY THE LAST YARD.",
+      "url": "nfl-thursday-recap-week14-2026.html",
+      "summary": "Jalen Redmond shuts down the run, Will Reichard hits from 57 and Jacob Thomas picks off New England’s last chance. Minnesota wins 10–9 in Foxborough.",
+      "score": "MIN 10–9 NE"
+    },
     {
       "type": "TNF",
       "week": 13,
