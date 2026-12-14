@@ -1,7 +1,7 @@
 {
   "league": "NBA",
   "season": "2026-27",
-  "updated_utc": "2026-12-13 23:58 UTC",
+  "updated_utc": "2026-12-14 07:08 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
   "status": "verified",
   "teams": [
@@ -9,10 +9,10 @@
       "id": "24",
       "name": "San Antonio Spurs",
       "abbreviation": "SA",
-      "wins": 20,
+      "wins": 21,
       "losses": 5,
       "ties": null,
-      "pct": 0.8,
+      "pct": 0.808,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
       "group": "overall"
     },
@@ -21,9 +21,9 @@
       "name": "Houston Rockets",
       "abbreviation": "HOU",
       "wins": 19,
-      "losses": 5,
+      "losses": 6,
       "ties": null,
-      "pct": 0.792,
+      "pct": 0.76,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
       "group": "overall"
     },
@@ -94,17 +94,6 @@
       "group": "overall"
     },
     {
-      "id": "8",
-      "name": "Detroit Pistons",
-      "abbreviation": "DET",
-      "wins": 15,
-      "losses": 8,
-      "ties": null,
-      "pct": 0.652,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-      "group": "overall"
-    },
-    {
       "id": "1",
       "name": "Atlanta Hawks",
       "abbreviation": "ATL",
@@ -113,6 +102,17 @@
       "ties": null,
       "pct": 0.625,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+      "group": "overall"
+    },
+    {
+      "id": "8",
+      "name": "Detroit Pistons",
+      "abbreviation": "DET",
+      "wins": 15,
+      "losses": 9,
+      "ties": null,
+      "pct": 0.625,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
       "group": "overall"
     },
     {
@@ -193,6 +193,17 @@
       "group": "overall"
     },
     {
+      "id": "4",
+      "name": "Chicago Bulls",
+      "abbreviation": "CHI",
+      "wins": 10,
+      "losses": 14,
+      "ties": null,
+      "pct": 0.417,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+      "group": "overall"
+    },
+    {
       "id": "21",
       "name": "Phoenix Suns",
       "abbreviation": "PHX",
@@ -226,24 +237,13 @@
       "group": "overall"
     },
     {
-      "id": "4",
-      "name": "Chicago Bulls",
-      "abbreviation": "CHI",
-      "wins": 9,
-      "losses": 14,
-      "ties": null,
-      "pct": 0.391,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-      "group": "overall"
-    },
-    {
       "id": "11",
       "name": "Indiana Pacers",
       "abbreviation": "IND",
-      "wins": 9,
+      "wins": 10,
       "losses": 15,
       "ties": null,
-      "pct": 0.375,
+      "pct": 0.4,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
       "group": "overall"
     },
@@ -273,10 +273,10 @@
       "id": "3",
       "name": "New Orleans Pelicans",
       "abbreviation": "NO",
-      "wins": 7,
+      "wins": 8,
       "losses": 18,
       "ties": null,
-      "pct": 0.28,
+      "pct": 0.308,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
       "group": "overall"
     },
@@ -307,9 +307,9 @@
       "name": "LA Clippers",
       "abbreviation": "LAC",
       "wins": 5,
-      "losses": 18,
+      "losses": 19,
       "ties": null,
-      "pct": 0.217,
+      "pct": 0.208,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
       "group": "overall"
     },
@@ -329,9 +329,9 @@
       "name": "Sacramento Kings",
       "abbreviation": "SAC",
       "wins": 3,
-      "losses": 20,
+      "losses": 21,
       "ties": null,
-      "pct": 0.13,
+      "pct": 0.125,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
       "group": "overall"
     }
