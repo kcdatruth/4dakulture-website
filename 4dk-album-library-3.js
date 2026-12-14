@@ -96,9 +96,11 @@
       {name:'It Was Written',artist:'Nas',href:'album-files-it-was-written.html',vol:'four',cover:'album-files-it-was-written-cover.jpg',rating:'9.3'},
       {name:'Muddy Waters',artist:'Redman',href:'album-files-muddy-waters.html',vol:'four',cover:'',rating:'9.2'},
       {name:'The Documentary',artist:'The Game',href:'album-files-the-documentary.html',vol:'four',cover:'',rating:'9.1'},
-      {name:'Savage Life',artist:'Webbie',href:'album-files-savage-life.html',vol:'four',cover:'https://coverartarchive.org/release/56b371b5-28f6-4b9c-a1e5-a6c9970425c3/front-500',rating:'9.2'}
+      {name:'Savage Life',artist:'Webbie',href:'album-files-savage-life.html',vol:'four',cover:'https://coverartarchive.org/release/56b371b5-28f6-4b9c-a1e5-a6c9970425c3/front-500',rating:'9.2'},
+      {name:'Victory Lap',artist:'Nipsey Hussle',href:'album-files-victory-lap.html',vol:'four',cover:'https://coverartarchive.org/release/f3e04338-fc3a-4904-b7f2-4ddcdf119df7/front-500',rating:'9.33'},
+      {name:'Blank Face LP',artist:'ScHoolboy Q',href:'album-files-blank-face-lp.html',vol:'five',cover:'blank-face-lp-original.webp',rating:'9.26'}
     ];
-    let volume='all',q='',covers={}; const volLabel={one:'I',two:'II',three:'III',four:'IV'};
+    let volume='all',q='',covers={}; const volLabel={one:'I',two:'II',three:'III',four:'IV',five:'V'};
     const output=$('#fx-album-results'),detail=$('#fx-album-detail');
     function render(){const items=albums.filter(a=>(volume==='all'||a.vol===volume)&&(`${a.name} ${a.artist} ${a.href} ${a.vol}`).toLowerCase().includes(q));
       $('#fx-album-status').textContent=`${items.length} completed issues shown · ${albums.length} published issue links preserved`;
