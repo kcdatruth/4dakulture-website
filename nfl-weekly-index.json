@@ -2,8 +2,24 @@
   "version": 1,
   "season": 2026,
   "current_week": 14,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "articles": [
+    {
+      "type": "SUNDAY",
+      "week": 14,
+      "date": "2026-12-13",
+      "title": "THE PLAYOFF PICTURE IS GETTING REAL.",
+      "url": "nfl-sunday-recap-week14-2026.html",
+      "summary": "Allen delivers five total touchdowns, Hubbard powers Carolina, Smith-Njigba explodes, and San Francisco clinches the NFC West. All 13 Sunday games plus the Monday result update.",
+      "snf_spotlight": {
+        "fragment": "snf",
+        "title": "Buffalo 40, Green Bay 37 · Allen's comeback"
+      },
+      "mnf_spotlight": {
+        "fragment": "mnf",
+        "title": "Jacksonville 27, Pittsburgh 9 · Monday result update"
+      }
+    },
     {
       "type": "TNF",
       "week": 14,
