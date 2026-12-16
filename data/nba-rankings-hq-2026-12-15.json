@@ -1,0 +1,2862 @@
+{
+  "edition": "2026-12-15",
+  "cutoff": "2026-12-14",
+  "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
+  "stats_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
+  "teams": [
+    {
+      "rank": 1,
+      "previous_rank": 1,
+      "alias": "SAS",
+      "name": "San Antonio Spurs",
+      "wins": 21,
+      "losses": 5,
+      "last_five": "LWWWW",
+      "leaders": {
+        "points": "victorwembanyama",
+        "rebounds": "victorwembanyama",
+        "assists": "stephoncastle"
+      },
+      "availability": "Fox and Keldon Johnson out (hamstrings); Harper questionable (ankle) for Dec. 15.",
+      "last_five_games": [
+        {
+          "date": "2026-12-13",
+          "opponent": "LAC",
+          "home": true,
+          "result": "W",
+          "score": "111-106"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "MEM",
+          "home": false,
+          "result": "W",
+          "score": "109-91"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "DAL",
+          "home": false,
+          "result": "W",
+          "score": "129-122"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "TOR",
+          "home": true,
+          "result": "W",
+          "score": "120-109"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "MIL",
+          "result": "L",
+          "score": "125-132",
+          "home": false
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "previous_rank": 6,
+      "alias": "MIA",
+      "name": "Miami Heat",
+      "wins": 17,
+      "losses": 8,
+      "last_five": "WLWWW",
+      "leaders": {
+        "points": "giannisantetokounmpo",
+        "rebounds": "giannisantetokounmpo",
+        "assists": "davionmitchell"
+      },
+      "availability": "Giannis available with toe soreness; Pelle Larsson available with an ankle sprain Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "CHI",
+          "home": false,
+          "result": "W",
+          "score": "125-120"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "NYK",
+          "home": true,
+          "result": "W",
+          "score": "104-98"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "CLE",
+          "home": true,
+          "result": "W",
+          "score": "139-89"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "IND",
+          "home": false,
+          "result": "L",
+          "score": "110-138"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "WAS",
+          "home": true,
+          "result": "W",
+          "score": "125-121"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "previous_rank": 4,
+      "alias": "MIN",
+      "name": "Minnesota Timberwolves",
+      "wins": 20,
+      "losses": 7,
+      "last_five": "WWLWW",
+      "leaders": {
+        "points": "ayodosunmu",
+        "rebounds": "rudygobert",
+        "assists": "lameloball"
+      },
+      "availability": "Anthony Edwards out (knee arthroscopy), Donte DiVincenzo out (Achilles surgery); LaMelo Ball available Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "UTA",
+          "home": false,
+          "result": "W",
+          "score": "119-115"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "PHX",
+          "home": false,
+          "result": "W",
+          "score": "131-119"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "SAC",
+          "home": false,
+          "result": "L",
+          "score": "106-109"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "LAC",
+          "home": true,
+          "result": "W",
+          "score": "105-104"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "LAC",
+          "home": false,
+          "result": "W",
+          "score": "124-122"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "previous_rank": 10,
+      "alias": "BOS",
+      "name": "Boston Celtics",
+      "wins": 18,
+      "losses": 8,
+      "last_five": "WWWWW",
+      "leaders": {
+        "points": "jaysontatum",
+        "rebounds": "neemiasqueta",
+        "assists": "jaysontatum"
+      },
+      "availability": "Tatum and Mitchell Robinson rested Dec. 14; Payton Pritchard out for personal reasons.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "WAS",
+          "home": true,
+          "result": "W",
+          "score": "134-103"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "BKN",
+          "home": false,
+          "result": "W",
+          "score": "115-105"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "ATL",
+          "home": false,
+          "result": "W",
+          "score": "111-97"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "DET",
+          "home": false,
+          "result": "W",
+          "score": "117-103"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "CHA",
+          "home": true,
+          "result": "W",
+          "score": "105-99"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "previous_rank": 3,
+      "alias": "LAL",
+      "name": "Los Angeles Lakers",
+      "wins": 19,
+      "losses": 6,
+      "last_five": "LWWLW",
+      "leaders": {
+        "points": "lukadoncic",
+        "rebounds": "walkerkessler",
+        "assists": "lukadoncic"
+      },
+      "availability": "Dončić out Dec. 14 (right calf contusion); Grimes available (finger splint).",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "NOP",
+          "home": true,
+          "result": "W",
+          "score": "111-103"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "UTA",
+          "home": true,
+          "result": "L",
+          "score": "119-120"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "OKC",
+          "home": false,
+          "result": "W",
+          "score": "117-113"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "NOP",
+          "home": false,
+          "result": "W",
+          "score": "129-123"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "HOU",
+          "result": "L",
+          "score": "105-110",
+          "home": false
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "previous_rank": 2,
+      "alias": "HOU",
+      "name": "Houston Rockets",
+      "wins": 19,
+      "losses": 7,
+      "last_five": "WWWLL",
+      "leaders": {
+        "points": "alperensengun",
+        "rebounds": "alperensengun",
+        "assists": "alperensengun"
+      },
+      "availability": "Şengün out Dec. 14 (illness); Fred VanVleet out (knee management).",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "NYK",
+          "home": true,
+          "result": "L",
+          "score": "107-113"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "CHI",
+          "home": false,
+          "result": "L",
+          "score": "107-115"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "LAC",
+          "home": false,
+          "result": "W",
+          "score": "127-113"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "PHX",
+          "home": true,
+          "result": "W",
+          "score": "121-110"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "TOR",
+          "home": true,
+          "result": "W",
+          "score": "119-114"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "previous_rank": 5,
+      "alias": "PHI",
+      "name": "Philadelphia 76ers",
+      "wins": 18,
+      "losses": 9,
+      "last_five": "WLLLL",
+      "leaders": {
+        "points": "tyresemaxey",
+        "rebounds": "joelembiid",
+        "assists": "lebronjames"
+      },
+      "availability": "Jaylen Brown out (hamstring management); Embiid available despite hip soreness Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "ORL",
+          "home": false,
+          "result": "L",
+          "score": "101-133"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "ORL",
+          "home": true,
+          "result": "L",
+          "score": "100-118"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "DET",
+          "home": true,
+          "result": "L",
+          "score": "93-110"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "ATL",
+          "home": false,
+          "result": "L",
+          "score": "98-107"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "DEN",
+          "home": true,
+          "result": "W",
+          "score": "119-103"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "previous_rank": 7,
+      "alias": "MEM",
+      "name": "Memphis Grizzlies",
+      "wins": 18,
+      "losses": 9,
+      "last_five": "LWLWW",
+      "leaders": {
+        "points": "tyjerome",
+        "rebounds": "cameronboozer",
+        "assists": "camspencer"
+      },
+      "availability": "Cameron Boozer (ankle sprain), Ty Jerome (hamstring strain), GG Jackson (foot fracture) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "GSW",
+          "home": true,
+          "result": "W",
+          "score": "135-129"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "MIL",
+          "home": true,
+          "result": "W",
+          "score": "136-103"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "SAS",
+          "home": true,
+          "result": "L",
+          "score": "91-109"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "POR",
+          "home": false,
+          "result": "W",
+          "score": "102-88"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "DET",
+          "home": false,
+          "result": "L",
+          "score": "89-97"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "previous_rank": 11,
+      "alias": "DET",
+      "name": "Detroit Pistons",
+      "wins": 15,
+      "losses": 10,
+      "last_five": "WLWLL",
+      "leaders": {
+        "points": "cadecunningham",
+        "rebounds": "ausarthompson",
+        "assists": "cadecunningham"
+      },
+      "availability": "Cade Cunningham (knee tendinopathy), Jalen Duren (hamstring and ankle), Paul Reed (ankle) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "BKN",
+          "home": true,
+          "result": "L",
+          "score": "106-108"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "IND",
+          "home": false,
+          "result": "L",
+          "score": "108-122"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "PHI",
+          "home": false,
+          "result": "W",
+          "score": "110-93"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "BOS",
+          "home": true,
+          "result": "L",
+          "score": "103-117"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "MEM",
+          "home": true,
+          "result": "W",
+          "score": "97-89"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "previous_rank": 9,
+      "alias": "ATL",
+      "name": "Atlanta Hawks",
+      "wins": 15,
+      "losses": 10,
+      "last_five": "LWLWL",
+      "leaders": {
+        "points": "nickeilalexanderwalker",
+        "rebounds": "jalenjohnson",
+        "assists": "jalenjohnson"
+      },
+      "availability": "Jalen Johnson (ankle), CJ McCollum (calf) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "PHX",
+          "home": false,
+          "result": "L",
+          "score": "106-124"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "POR",
+          "home": false,
+          "result": "W",
+          "score": "121-114"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "BOS",
+          "home": true,
+          "result": "L",
+          "score": "97-111"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "PHI",
+          "home": true,
+          "result": "W",
+          "score": "107-98"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "IND",
+          "home": true,
+          "result": "L",
+          "score": "119-127"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "previous_rank": 13,
+      "alias": "GSW",
+      "name": "Golden State Warriors",
+      "wins": 14,
+      "losses": 11,
+      "last_five": "LWWWL",
+      "leaders": {
+        "points": "stephencurry",
+        "rebounds": "yaxellendeborg",
+        "assists": "draymondgreen"
+      },
+      "availability": "Jimmy Butler (ACL repair), Moses Moody (patellar tendon repair) out; Green available Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "MEM",
+          "home": false,
+          "result": "L",
+          "score": "129-135"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "CLE",
+          "home": false,
+          "result": "W",
+          "score": "116-106"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "DEN",
+          "home": true,
+          "result": "W",
+          "score": "142-117"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "NOP",
+          "home": false,
+          "result": "W",
+          "score": "120-119"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "UTA",
+          "home": true,
+          "result": "L",
+          "score": "110-114"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "previous_rank": 12,
+      "alias": "DEN",
+      "name": "Denver Nuggets",
+      "wins": 13,
+      "losses": 10,
+      "last_five": "LLWLW",
+      "leaders": {
+        "points": "jamalmurray",
+        "rebounds": "nikolajokic",
+        "assists": "nikolajokic"
+      },
+      "availability": "Spencer Jones out (thumb sprain) on Dec. 15 report.",
+      "last_five_games": [
+        {
+          "date": "2026-12-12",
+          "opponent": "UTA",
+          "home": false,
+          "result": "W",
+          "score": "137-123"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "GSW",
+          "home": false,
+          "result": "L",
+          "score": "117-142"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "SAC",
+          "home": true,
+          "result": "W",
+          "score": "115-102"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "PHI",
+          "home": false,
+          "result": "L",
+          "score": "103-119"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "DET",
+          "result": "L",
+          "score": "99-112",
+          "home": false
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "previous_rank": 14,
+      "alias": "DAL",
+      "name": "Dallas Mavericks",
+      "wins": 14,
+      "losses": 10,
+      "last_five": "LLLWW",
+      "leaders": {
+        "points": "cooperflagg",
+        "rebounds": "pjwashington",
+        "assists": "cooperflagg"
+      },
+      "availability": "Kyrie Irving out (thumb splint), Dereck Lively II out (foot surgery) Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "MIL",
+          "home": true,
+          "result": "W",
+          "score": "119-104"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "POR",
+          "home": true,
+          "result": "W",
+          "score": "129-95"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "SAS",
+          "home": true,
+          "result": "L",
+          "score": "122-129"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "ORL",
+          "home": true,
+          "result": "L",
+          "score": "96-104"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "BOS",
+          "result": "L",
+          "score": "101-125",
+          "home": true
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "previous_rank": 15,
+      "alias": "ORL",
+      "name": "Orlando Magic",
+      "wins": 13,
+      "losses": 11,
+      "last_five": "WWLWW",
+      "leaders": {
+        "points": "franzwagner",
+        "rebounds": "wendellcarterjr",
+        "assists": "franzwagner"
+      },
+      "availability": "Franz Wagner (ankle), Paolo Banchero (high ankle sprain), Jonathan Isaac (knee management) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "PHI",
+          "home": true,
+          "result": "W",
+          "score": "133-101"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "PHI",
+          "home": false,
+          "result": "W",
+          "score": "118-100"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "CHI",
+          "home": true,
+          "result": "L",
+          "score": "101-106"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "CLE",
+          "home": false,
+          "result": "W",
+          "score": "118-105"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "DAL",
+          "home": false,
+          "result": "W",
+          "score": "104-96"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "previous_rank": 8,
+      "alias": "POR",
+      "name": "Portland Trail Blazers",
+      "wins": 15,
+      "losses": 10,
+      "last_five": "LWLLL",
+      "leaders": {
+        "points": "deniavdija",
+        "rebounds": "donovanclingan",
+        "assists": "deniavdija"
+      },
+      "availability": "Jrue Holiday (shoulder), Shaedon Sharpe (meniscus), Hansen Yang (ankle) out; Damian Lillard doubtful (calf) Dec. 15.",
+      "last_five_games": [
+        {
+          "date": "2026-12-12",
+          "opponent": "ATL",
+          "home": true,
+          "result": "L",
+          "score": "114-121"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "DAL",
+          "home": false,
+          "result": "L",
+          "score": "95-129"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "MEM",
+          "home": true,
+          "result": "L",
+          "score": "88-102"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "UTA",
+          "home": true,
+          "result": "W",
+          "score": "118-109"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "MIN",
+          "home": true,
+          "result": "L",
+          "score": "104-113"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "previous_rank": 16,
+      "alias": "NYK",
+      "name": "New York Knicks",
+      "wins": 14,
+      "losses": 12,
+      "last_five": "LLWLW",
+      "leaders": {
+        "points": "jalenbrunson",
+        "rebounds": "karlanthonytowns",
+        "assists": "jalenbrunson"
+      },
+      "availability": "Brunson available (wrist soreness); Miles McBride out (athletic pubalgia), Jordan Clarkson out (foot) Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "HOU",
+          "home": false,
+          "result": "W",
+          "score": "113-107"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "MIA",
+          "home": false,
+          "result": "L",
+          "score": "98-104"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "CHA",
+          "home": false,
+          "result": "W",
+          "score": "114-103"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "WAS",
+          "home": true,
+          "result": "L",
+          "score": "112-115"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "MIL",
+          "home": false,
+          "result": "L",
+          "score": "103-114"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "previous_rank": 17,
+      "alias": "OKC",
+      "name": "Oklahoma City Thunder",
+      "wins": 13,
+      "losses": 12,
+      "last_five": "WLLWW",
+      "leaders": {
+        "points": "shaigilgeousalexander",
+        "rebounds": "isaiahhartenstein",
+        "assists": "shaigilgeousalexander"
+      },
+      "availability": "Hartenstein (back), Chet Holmgren (knee recovery), Cason Wallace (shoulder surgery), Jalen Williams (ankle surgery) out Dec. 13.",
+      "last_five_games": [
+        {
+          "date": "2026-12-13",
+          "opponent": "TOR",
+          "home": true,
+          "result": "W",
+          "score": "116-110"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "PHX",
+          "home": false,
+          "result": "W",
+          "score": "123-104"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "LAL",
+          "home": true,
+          "result": "L",
+          "score": "113-117"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "BKN",
+          "home": true,
+          "result": "L",
+          "score": "111-119"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "BKN",
+          "result": "W",
+          "score": "109-101",
+          "home": false
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "previous_rank": 18,
+      "alias": "TOR",
+      "name": "Toronto Raptors",
+      "wins": 10,
+      "losses": 15,
+      "last_five": "LWWLL",
+      "leaders": {
+        "points": "scottiebarnes",
+        "rebounds": "jakobpoeltl",
+        "assists": "immanuelquickley"
+      },
+      "availability": "RJ Barrett (hamstring), Collin Murray-Boyles (shin), Trayce Jackson-Davis (ankle) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "CHA",
+          "home": false,
+          "result": "L",
+          "score": "99-110"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "OKC",
+          "home": false,
+          "result": "L",
+          "score": "110-116"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "MIL",
+          "home": false,
+          "result": "W",
+          "score": "130-119"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "CHA",
+          "home": true,
+          "result": "W",
+          "score": "117-111"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "SAS",
+          "home": false,
+          "result": "L",
+          "score": "109-120"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "previous_rank": 21,
+      "alias": "IND",
+      "name": "Indiana Pacers",
+      "wins": 10,
+      "losses": 15,
+      "last_five": "WWWLW",
+      "leaders": {
+        "points": "pascalsiakam",
+        "rebounds": "ivicazubac",
+        "assists": "andrewnembhard"
+      },
+      "availability": "Haliburton out Dec. 13 (calf tightness); Ben Sheppard out (meniscus surgery).",
+      "last_five_games": [
+        {
+          "date": "2026-12-13",
+          "opponent": "DET",
+          "home": true,
+          "result": "W",
+          "score": "122-108"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "WAS",
+          "home": false,
+          "result": "L",
+          "score": "105-106"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "MIA",
+          "home": true,
+          "result": "W",
+          "score": "138-110"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "ATL",
+          "home": false,
+          "result": "W",
+          "score": "127-119"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "CLE",
+          "home": false,
+          "result": "W",
+          "score": "124-107"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "previous_rank": 23,
+      "alias": "CHI",
+      "name": "Chicago Bulls",
+      "wins": 10,
+      "losses": 15,
+      "last_five": "LLWWL",
+      "leaders": {
+        "points": "normanpowell",
+        "rebounds": "jalensmith",
+        "assists": "joshgiddey"
+      },
+      "availability": "Caleb Wilson out (right hand fracture); Leonard Miller out (illness) Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "MIA",
+          "home": true,
+          "result": "L",
+          "score": "120-125"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "HOU",
+          "home": true,
+          "result": "W",
+          "score": "115-107"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "ORL",
+          "home": false,
+          "result": "W",
+          "score": "106-101"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "BKN",
+          "home": true,
+          "result": "L",
+          "score": "91-118"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "CLE",
+          "home": true,
+          "result": "L",
+          "score": "104-116"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "previous_rank": 19,
+      "alias": "CLE",
+      "name": "Cleveland Cavaliers",
+      "wins": 10,
+      "losses": 15,
+      "last_five": "LWLLL",
+      "leaders": {
+        "points": "donovanmitchell",
+        "rebounds": "jarrettallen",
+        "assists": "jamesharden"
+      },
+      "availability": "Nae’Qwan Tomlin out (back stress reaction) on Dec. 15 report.",
+      "last_five_games": [
+        {
+          "date": "2026-12-12",
+          "opponent": "GSW",
+          "home": true,
+          "result": "L",
+          "score": "106-116"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "MIA",
+          "home": false,
+          "result": "L",
+          "score": "89-139"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "ORL",
+          "home": true,
+          "result": "L",
+          "score": "105-118"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "CHI",
+          "home": false,
+          "result": "W",
+          "score": "116-104"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "IND",
+          "home": true,
+          "result": "L",
+          "score": "107-124"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "previous_rank": 20,
+      "alias": "PHX",
+      "name": "Phoenix Suns",
+      "wins": 11,
+      "losses": 14,
+      "last_five": "WLLLW",
+      "leaders": {
+        "points": "devinbooker",
+        "rebounds": "milesbridges",
+        "assists": "devinbooker"
+      },
+      "availability": "Mark Williams out (shoulder surgery), Luke Kennard out (neck/upper-back sprain) Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "ATL",
+          "home": true,
+          "result": "W",
+          "score": "124-106"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "MIN",
+          "home": true,
+          "result": "L",
+          "score": "119-131"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "OKC",
+          "home": true,
+          "result": "L",
+          "score": "104-123"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "HOU",
+          "home": false,
+          "result": "L",
+          "score": "110-121"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "SAC",
+          "home": true,
+          "result": "W",
+          "score": "116-101"
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "previous_rank": 25,
+      "alias": "BKN",
+      "name": "Brooklyn Nets",
+      "wins": 9,
+      "losses": 16,
+      "last_five": "WWWLW",
+      "leaders": {
+        "points": "juliusrandle",
+        "rebounds": "dayronsharpe",
+        "assists": "juliusrandle"
+      },
+      "availability": "Trey Murphy III (knee management), Nolan Traore (hamstring), Moritz Wagner (knee management) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "DET",
+          "home": false,
+          "result": "W",
+          "score": "108-106"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "BOS",
+          "home": true,
+          "result": "L",
+          "score": "105-115"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "NOP",
+          "home": true,
+          "result": "W",
+          "score": "121-116"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "CHI",
+          "home": false,
+          "result": "W",
+          "score": "118-91"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "OKC",
+          "home": false,
+          "result": "W",
+          "score": "119-111"
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "previous_rank": 22,
+      "alias": "WAS",
+      "name": "Washington Wizards",
+      "wins": 9,
+      "losses": 17,
+      "last_five": "LWWLL",
+      "leaders": {
+        "points": "anthonydavis",
+        "rebounds": "anthonydavis",
+        "assists": "traeyoung"
+      },
+      "availability": "Justin Champagnie (foot surgery), Tristan Vukcevic (hip), Jamir Watkins (ACL surgery) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "BOS",
+          "home": false,
+          "result": "L",
+          "score": "103-134"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "CHA",
+          "home": true,
+          "result": "L",
+          "score": "90-96"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "IND",
+          "home": true,
+          "result": "W",
+          "score": "106-105"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "NYK",
+          "home": false,
+          "result": "W",
+          "score": "115-112"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "MIA",
+          "home": false,
+          "result": "L",
+          "score": "121-125"
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "previous_rank": 24,
+      "alias": "NOP",
+      "name": "New Orleans Pelicans",
+      "wins": 8,
+      "losses": 19,
+      "last_five": "LLLWL",
+      "leaders": {
+        "points": "zionwilliamson",
+        "rebounds": "yvesmissi",
+        "assists": "jeremiahfears"
+      },
+      "availability": "Bennedict Mathurin (plantar fasciitis), Karlo Matkovic (Achilles tendinitis) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "LAL",
+          "home": false,
+          "result": "L",
+          "score": "103-111"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "SAC",
+          "home": false,
+          "result": "W",
+          "score": "122-110"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "BKN",
+          "home": false,
+          "result": "L",
+          "score": "116-121"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "GSW",
+          "home": true,
+          "result": "L",
+          "score": "119-120"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "LAL",
+          "home": true,
+          "result": "L",
+          "score": "123-129"
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "previous_rank": 26,
+      "alias": "UTA",
+      "name": "Utah Jazz",
+      "wins": 7,
+      "losses": 20,
+      "last_five": "LWWLL",
+      "leaders": {
+        "points": "keyontegeorge",
+        "rebounds": "jaxsonhayes",
+        "assists": "keyontegeorge"
+      },
+      "availability": "Josh Green out (ankle); Jaren Jackson Jr. available (MCL injury) Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "MIN",
+          "home": true,
+          "result": "L",
+          "score": "115-119"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "DEN",
+          "home": true,
+          "result": "L",
+          "score": "123-137"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "LAL",
+          "home": false,
+          "result": "W",
+          "score": "120-119"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "MIL",
+          "home": true,
+          "result": "W",
+          "score": "136-109"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "POR",
+          "home": false,
+          "result": "L",
+          "score": "109-118"
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "previous_rank": 27,
+      "alias": "MIL",
+      "name": "Milwaukee Bucks",
+      "wins": 5,
+      "losses": 22,
+      "last_five": "WLLLL",
+      "leaders": {
+        "points": "tylerherro",
+        "rebounds": "kelelware",
+        "assists": "tylerherro"
+      },
+      "availability": "Myles Turner (MCL sprain), Jaime Jaquez Jr. (ankle), Kyle Kuzma (adductor) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "DAL",
+          "home": false,
+          "result": "L",
+          "score": "104-119"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "MEM",
+          "home": false,
+          "result": "L",
+          "score": "103-136"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "TOR",
+          "home": true,
+          "result": "L",
+          "score": "119-130"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "UTA",
+          "home": false,
+          "result": "L",
+          "score": "109-136"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "NYK",
+          "home": true,
+          "result": "W",
+          "score": "114-103"
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "previous_rank": 28,
+      "alias": "CHA",
+      "name": "Charlotte Hornets",
+      "wins": 7,
+      "losses": 17,
+      "last_five": "LLLWW",
+      "leaders": {
+        "points": "brandonmiller",
+        "rebounds": "moussadiabate",
+        "assists": "cobywhite"
+      },
+      "availability": "Kon Knueppel out (hamstring strain) Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "TOR",
+          "home": true,
+          "result": "W",
+          "score": "110-99"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "WAS",
+          "home": false,
+          "result": "W",
+          "score": "96-90"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "NYK",
+          "home": true,
+          "result": "L",
+          "score": "103-114"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "TOR",
+          "home": false,
+          "result": "L",
+          "score": "111-117"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "BOS",
+          "home": false,
+          "result": "L",
+          "score": "99-105"
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "previous_rank": 29,
+      "alias": "LAC",
+      "name": "LA Clippers",
+      "wins": 5,
+      "losses": 19,
+      "last_five": "WLLLL",
+      "leaders": {
+        "points": "dariusgarland",
+        "rebounds": "ruihachimura",
+        "assists": "dariusgarland"
+      },
+      "availability": "Bradley Beal (knee management), Jordan Miller (rotator cuff surgery) out Dec. 13.",
+      "last_five_games": [
+        {
+          "date": "2026-12-13",
+          "opponent": "SAS",
+          "home": false,
+          "result": "L",
+          "score": "106-111"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "HOU",
+          "home": true,
+          "result": "L",
+          "score": "113-127"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "MIN",
+          "home": false,
+          "result": "L",
+          "score": "104-105"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "MIN",
+          "home": true,
+          "result": "L",
+          "score": "122-124"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "PHX",
+          "home": false,
+          "result": "W",
+          "score": "104-94"
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "previous_rank": 30,
+      "alias": "SAC",
+      "name": "Sacramento Kings",
+      "wins": 3,
+      "losses": 21,
+      "last_five": "LLLWL",
+      "leaders": {
+        "points": "dariusacuffjr",
+        "rebounds": "domantassabonis",
+        "assists": "dariusacuffjr"
+      },
+      "availability": "Keegan Murray (ankle management), Ben Simmons (Achilles repair) out Dec. 13.",
+      "last_five_games": [
+        {
+          "date": "2026-12-13",
+          "opponent": "NOP",
+          "home": true,
+          "result": "L",
+          "score": "110-122"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "MIN",
+          "home": true,
+          "result": "W",
+          "score": "109-106"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "DEN",
+          "home": false,
+          "result": "L",
+          "score": "102-115"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "PHX",
+          "home": false,
+          "result": "L",
+          "score": "101-116"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "NOP",
+          "result": "L",
+          "score": "105-113",
+          "home": true
+        }
+      ]
+    }
+  ],
+  "players": {
+    "victorwembanyama": {
+      "name": "Victor Wembanyama",
+      "athlete_id": "5104157",
+      "games": 24,
+      "ppg": 32.2,
+      "rpg": 12.4,
+      "apg": 3.3,
+      "spg": 1.5,
+      "bpg": 3.7,
+      "fg_pct": 53.6,
+      "fg3_pct": 33.8,
+      "ft_pct": 78.6,
+      "three_pm": 2.2,
+      "fga": 530,
+      "three_pa": 157,
+      "fta": 192
+    },
+    "stephoncastle": {
+      "name": "Stephon Castle",
+      "athlete_id": "4845367",
+      "games": 25,
+      "ppg": 17.6,
+      "rpg": 5.6,
+      "apg": 6.4,
+      "spg": 1.1,
+      "bpg": 0.4,
+      "fg_pct": 43.7,
+      "fg3_pct": 39.1,
+      "ft_pct": 78.2,
+      "three_pm": 2.4,
+      "fga": 355,
+      "three_pa": 156,
+      "fta": 87
+    },
+    "giannisantetokounmpo": {
+      "name": "Giannis Antetokounmpo",
+      "athlete_id": "3032977",
+      "games": 23,
+      "ppg": 27.9,
+      "rpg": 12.7,
+      "apg": 5.4,
+      "spg": 1,
+      "bpg": 1.2,
+      "fg_pct": 60.4,
+      "fg3_pct": 25.5,
+      "ft_pct": 61.5,
+      "three_pm": 0.5,
+      "fga": 412,
+      "three_pa": 47,
+      "fta": 213
+    },
+    "davionmitchell": {
+      "name": "Davion Mitchell",
+      "athlete_id": "4278053",
+      "games": 25,
+      "ppg": 15.7,
+      "rpg": 2.4,
+      "apg": 8.8,
+      "spg": 1.2,
+      "bpg": 0.5,
+      "fg_pct": 49.7,
+      "fg3_pct": 41.9,
+      "ft_pct": 72.1,
+      "three_pm": 2.2,
+      "fga": 292,
+      "three_pa": 129,
+      "fta": 68
+    },
+    "ayodosunmu": {
+      "name": "Ayo Dosunmu",
+      "athlete_id": "4397002",
+      "games": 27,
+      "ppg": 18.2,
+      "rpg": 4.1,
+      "apg": 3.6,
+      "spg": 1.3,
+      "bpg": 0.3,
+      "fg_pct": 50.3,
+      "fg3_pct": 43.2,
+      "ft_pct": 86.7,
+      "three_pm": 2.2,
+      "fga": 378,
+      "three_pa": 139,
+      "fta": 60
+    },
+    "rudygobert": {
+      "name": "Rudy Gobert",
+      "athlete_id": "3032976",
+      "games": 25,
+      "ppg": 8.8,
+      "rpg": 10.2,
+      "apg": 2,
+      "spg": 0.6,
+      "bpg": 1.1,
+      "fg_pct": 51.6,
+      "fg3_pct": 0,
+      "ft_pct": 44.3,
+      "three_pm": 0,
+      "fga": 157,
+      "three_pa": 4,
+      "fta": 131
+    },
+    "lameloball": {
+      "name": "LaMelo Ball",
+      "athlete_id": "4432816",
+      "games": 20,
+      "ppg": 17.9,
+      "rpg": 4.4,
+      "apg": 5.8,
+      "spg": 1.6,
+      "bpg": 0.2,
+      "fg_pct": 41.6,
+      "fg3_pct": 37.4,
+      "ft_pct": 78,
+      "three_pm": 3.5,
+      "fga": 308,
+      "three_pa": 187,
+      "fta": 41
+    },
+    "jaysontatum": {
+      "name": "Jayson Tatum",
+      "athlete_id": "4065648",
+      "games": 23,
+      "ppg": 26.7,
+      "rpg": 7.2,
+      "apg": 6.9,
+      "spg": 1,
+      "bpg": 0.7,
+      "fg_pct": 42.9,
+      "fg3_pct": 34.5,
+      "ft_pct": 83.7,
+      "three_pm": 2.9,
+      "fga": 459,
+      "three_pa": 194,
+      "fta": 184
+    },
+    "neemiasqueta": {
+      "name": "Neemias Queta",
+      "athlete_id": "4397424",
+      "games": 24,
+      "ppg": 10.8,
+      "rpg": 7.3,
+      "apg": 2,
+      "spg": 0.3,
+      "bpg": 1,
+      "fg_pct": 62.4,
+      "fg3_pct": 66.7,
+      "ft_pct": 62.5,
+      "three_pm": 0.3,
+      "fga": 165,
+      "three_pa": 12,
+      "fta": 72
+    },
+    "lukadoncic": {
+      "name": "Luka Doncic",
+      "athlete_id": "3945274",
+      "games": 21,
+      "ppg": 35.9,
+      "rpg": 6.8,
+      "apg": 7.9,
+      "spg": 1.9,
+      "bpg": 0.6,
+      "fg_pct": 45.4,
+      "fg3_pct": 35.2,
+      "ft_pct": 86.2,
+      "three_pm": 4.6,
+      "fga": 531,
+      "three_pa": 273,
+      "fta": 203
+    },
+    "walkerkessler": {
+      "name": "Walker Kessler",
+      "athlete_id": "4433136",
+      "games": 24,
+      "ppg": 12.8,
+      "rpg": 11.1,
+      "apg": 2,
+      "spg": 1.1,
+      "bpg": 2.1,
+      "fg_pct": 66.5,
+      "fg3_pct": 50,
+      "ft_pct": 54.4,
+      "three_pm": 0,
+      "fga": 194,
+      "three_pa": 2,
+      "fta": 90
+    },
+    "alperensengun": {
+      "name": "Alperen Sengun",
+      "athlete_id": "4871144",
+      "games": 23,
+      "ppg": 22.4,
+      "rpg": 9,
+      "apg": 7.5,
+      "spg": 0.8,
+      "bpg": 0.8,
+      "fg_pct": 56.3,
+      "fg3_pct": 41.2,
+      "ft_pct": 72.5,
+      "three_pm": 0.9,
+      "fga": 350,
+      "three_pa": 51,
+      "fta": 138
+    },
+    "tyresemaxey": {
+      "name": "Tyrese Maxey",
+      "athlete_id": "4431678",
+      "games": 26,
+      "ppg": 24.3,
+      "rpg": 3.3,
+      "apg": 5.3,
+      "spg": 1.2,
+      "bpg": 0.5,
+      "fg_pct": 46.3,
+      "fg3_pct": 31,
+      "ft_pct": 89.3,
+      "three_pm": 2,
+      "fga": 445,
+      "three_pa": 168,
+      "fta": 187
+    },
+    "joelembiid": {
+      "name": "Joel Embiid",
+      "athlete_id": "3059318",
+      "games": 20,
+      "ppg": 19.6,
+      "rpg": 9.1,
+      "apg": 4.5,
+      "spg": 1,
+      "bpg": 1.1,
+      "fg_pct": 40.1,
+      "fg3_pct": 16.4,
+      "ft_pct": 88.4,
+      "three_pm": 0.5,
+      "fga": 297,
+      "three_pa": 55,
+      "fta": 164
+    },
+    "lebronjames": {
+      "name": "LeBron James",
+      "athlete_id": "1966",
+      "games": 21,
+      "ppg": 17.5,
+      "rpg": 6.4,
+      "apg": 6.4,
+      "spg": 1,
+      "bpg": 0.6,
+      "fg_pct": 50.7,
+      "fg3_pct": 38.6,
+      "ft_pct": 73,
+      "three_pm": 1.6,
+      "fga": 276,
+      "three_pa": 88,
+      "fta": 74
+    },
+    "tyjerome": {
+      "name": "Ty Jerome",
+      "athlete_id": "4065733",
+      "games": 19,
+      "ppg": 21.9,
+      "rpg": 3.4,
+      "apg": 4.8,
+      "spg": 1.1,
+      "bpg": 0.2,
+      "fg_pct": 45.5,
+      "fg3_pct": 33.1,
+      "ft_pct": 90.7,
+      "three_pm": 2.3,
+      "fga": 334,
+      "three_pa": 133,
+      "fta": 75
+    },
+    "cameronboozer": {
+      "name": "Cameron Boozer",
+      "athlete_id": "5041935",
+      "games": 16,
+      "ppg": 16.6,
+      "rpg": 9.2,
+      "apg": 5.3,
+      "spg": 0.8,
+      "bpg": 0.8,
+      "fg_pct": 41.7,
+      "fg3_pct": 32.2,
+      "ft_pct": 89.6,
+      "three_pm": 1.8,
+      "fga": 211,
+      "three_pa": 90,
+      "fta": 67
+    },
+    "camspencer": {
+      "name": "Cam Spencer",
+      "athlete_id": "4433083",
+      "games": 27,
+      "ppg": 13.3,
+      "rpg": 3.2,
+      "apg": 5.8,
+      "spg": 0.9,
+      "bpg": 0.1,
+      "fg_pct": 51.9,
+      "fg3_pct": 49.6,
+      "ft_pct": 94.3,
+      "three_pm": 2.1,
+      "fga": 241,
+      "three_pa": 117,
+      "fta": 53
+    },
+    "cadecunningham": {
+      "name": "Cade Cunningham",
+      "athlete_id": "4432166",
+      "games": 15,
+      "ppg": 24.2,
+      "rpg": 5.1,
+      "apg": 8.3,
+      "spg": 1.3,
+      "bpg": 0.9,
+      "fg_pct": 46.7,
+      "fg3_pct": 31.5,
+      "ft_pct": 83,
+      "three_pm": 1.9,
+      "fga": 274,
+      "three_pa": 92,
+      "fta": 94
+    },
+    "ausarthompson": {
+      "name": "Ausar Thompson",
+      "athlete_id": "4684742",
+      "games": 24,
+      "ppg": 11.1,
+      "rpg": 8.3,
+      "apg": 5.6,
+      "spg": 1.5,
+      "bpg": 1.3,
+      "fg_pct": 54.6,
+      "fg3_pct": 0,
+      "ft_pct": 71.9,
+      "three_pm": 0,
+      "fga": 207,
+      "three_pa": 6,
+      "fta": 57
+    },
+    "nickeilalexanderwalker": {
+      "name": "Nickeil Alexander-Walker",
+      "athlete_id": "4278039",
+      "games": 25,
+      "ppg": 20.3,
+      "rpg": 3.3,
+      "apg": 2.8,
+      "spg": 1.2,
+      "bpg": 0.4,
+      "fg_pct": 40.1,
+      "fg3_pct": 33.3,
+      "ft_pct": 90.8,
+      "three_pm": 3.1,
+      "fga": 411,
+      "three_pa": 234,
+      "fta": 109
+    },
+    "jalenjohnson": {
+      "name": "Jalen Johnson",
+      "athlete_id": "4701230",
+      "games": 21,
+      "ppg": 19.7,
+      "rpg": 8.9,
+      "apg": 6.2,
+      "spg": 0.8,
+      "bpg": 0.5,
+      "fg_pct": 47.4,
+      "fg3_pct": 23.2,
+      "ft_pct": 78.6,
+      "three_pm": 0.9,
+      "fga": 323,
+      "three_pa": 82,
+      "fta": 112
+    },
+    "stephencurry": {
+      "name": "Stephen Curry",
+      "athlete_id": "3975",
+      "games": 14,
+      "ppg": 29.4,
+      "rpg": 3.4,
+      "apg": 3.8,
+      "spg": 0.8,
+      "bpg": 0.2,
+      "fg_pct": 52.3,
+      "fg3_pct": 48.9,
+      "ft_pct": 98,
+      "three_pm": 4.9,
+      "fga": 235,
+      "three_pa": 141,
+      "fta": 99
+    },
+    "yaxellendeborg": {
+      "name": "Yaxel Lendeborg",
+      "athlete_id": "5175737",
+      "games": 25,
+      "ppg": 19.2,
+      "rpg": 7.6,
+      "apg": 4,
+      "spg": 1,
+      "bpg": 0.7,
+      "fg_pct": 46.8,
+      "fg3_pct": 35.4,
+      "ft_pct": 75.2,
+      "three_pm": 1.8,
+      "fga": 363,
+      "three_pa": 130,
+      "fta": 125
+    },
+    "draymondgreen": {
+      "name": "Draymond Green",
+      "athlete_id": "6589",
+      "games": 20,
+      "ppg": 4.4,
+      "rpg": 4.8,
+      "apg": 6,
+      "spg": 0.9,
+      "bpg": 0.7,
+      "fg_pct": 40.5,
+      "fg3_pct": 33.3,
+      "ft_pct": 55.6,
+      "three_pm": 0.7,
+      "fga": 79,
+      "three_pa": 39,
+      "fta": 18
+    },
+    "jamalmurray": {
+      "name": "Jamal Murray",
+      "athlete_id": "3936299",
+      "games": 22,
+      "ppg": 25.9,
+      "rpg": 4.5,
+      "apg": 5.3,
+      "spg": 1.3,
+      "bpg": 1,
+      "fg_pct": 50.7,
+      "fg3_pct": 44.5,
+      "ft_pct": 89.2,
+      "three_pm": 3.1,
+      "fga": 379,
+      "three_pa": 155,
+      "fta": 130
+    },
+    "nikolajokic": {
+      "name": "Nikola Jokic",
+      "athlete_id": "3112335",
+      "games": 23,
+      "ppg": 23.8,
+      "rpg": 10.7,
+      "apg": 8.9,
+      "spg": 1.5,
+      "bpg": 0.8,
+      "fg_pct": 53.1,
+      "fg3_pct": 31.9,
+      "ft_pct": 89.5,
+      "three_pm": 1.3,
+      "fga": 399,
+      "three_pa": 94,
+      "fta": 105
+    },
+    "cooperflagg": {
+      "name": "Cooper Flagg",
+      "athlete_id": "5041939",
+      "games": 23,
+      "ppg": 25.7,
+      "rpg": 6.6,
+      "apg": 7.2,
+      "spg": 2.1,
+      "bpg": 0.9,
+      "fg_pct": 47.8,
+      "fg3_pct": 29.9,
+      "ft_pct": 87.6,
+      "three_pm": 1.5,
+      "fga": 418,
+      "three_pa": 117,
+      "fta": 177
+    },
+    "pjwashington": {
+      "name": "P.J. Washington",
+      "athlete_id": "4278078",
+      "games": 22,
+      "ppg": 14,
+      "rpg": 6.7,
+      "apg": 1.2,
+      "spg": 0.8,
+      "bpg": 0.9,
+      "fg_pct": 44.3,
+      "fg3_pct": 36.2,
+      "ft_pct": 76.2,
+      "three_pm": 2.3,
+      "fga": 237,
+      "three_pa": 138,
+      "fta": 63
+    },
+    "franzwagner": {
+      "name": "Franz Wagner",
+      "athlete_id": "4566434",
+      "games": 23,
+      "ppg": 24.7,
+      "rpg": 6.7,
+      "apg": 7.7,
+      "spg": 1.1,
+      "bpg": 0.4,
+      "fg_pct": 47.6,
+      "fg3_pct": 24.3,
+      "ft_pct": 85.6,
+      "three_pm": 1.1,
+      "fga": 445,
+      "three_pa": 103,
+      "fta": 139
+    },
+    "wendellcarterjr": {
+      "name": "Wendell Carter Jr.",
+      "athlete_id": "4277847",
+      "games": 24,
+      "ppg": 12.2,
+      "rpg": 8.8,
+      "apg": 1.5,
+      "spg": 0.9,
+      "bpg": 0.8,
+      "fg_pct": 55.6,
+      "fg3_pct": 34.4,
+      "ft_pct": 73.5,
+      "three_pm": 0.9,
+      "fga": 189,
+      "three_pa": 61,
+      "fta": 83
+    },
+    "deniavdija": {
+      "name": "Deni Avdija",
+      "athlete_id": "4683021",
+      "games": 23,
+      "ppg": 24,
+      "rpg": 7.3,
+      "apg": 6.2,
+      "spg": 1.1,
+      "bpg": 0.5,
+      "fg_pct": 49.5,
+      "fg3_pct": 38.8,
+      "ft_pct": 70,
+      "three_pm": 2.3,
+      "fga": 372,
+      "three_pa": 134,
+      "fta": 190
+    },
+    "donovanclingan": {
+      "name": "Donovan Clingan",
+      "athlete_id": "5105565",
+      "games": 25,
+      "ppg": 11.3,
+      "rpg": 11.2,
+      "apg": 2.2,
+      "spg": 0.5,
+      "bpg": 2.1,
+      "fg_pct": 55.8,
+      "fg3_pct": 34.9,
+      "ft_pct": 58.3,
+      "three_pm": 0.9,
+      "fga": 208,
+      "three_pa": 63,
+      "fta": 48
+    },
+    "jalenbrunson": {
+      "name": "Jalen Brunson",
+      "athlete_id": "3934672",
+      "games": 26,
+      "ppg": 25.3,
+      "rpg": 3,
+      "apg": 5.9,
+      "spg": 0.8,
+      "bpg": 0.3,
+      "fg_pct": 42.5,
+      "fg3_pct": 35.9,
+      "ft_pct": 80.5,
+      "three_pm": 2.5,
+      "fga": 551,
+      "three_pa": 181,
+      "fta": 154
+    },
+    "karlanthonytowns": {
+      "name": "Karl-Anthony Towns",
+      "athlete_id": "3136195",
+      "games": 24,
+      "ppg": 21.5,
+      "rpg": 13.2,
+      "apg": 4,
+      "spg": 0.9,
+      "bpg": 0.8,
+      "fg_pct": 54.5,
+      "fg3_pct": 38.3,
+      "ft_pct": 77.3,
+      "three_pm": 1.8,
+      "fga": 341,
+      "three_pa": 115,
+      "fta": 128
+    },
+    "shaigilgeousalexander": {
+      "name": "Shai Gilgeous-Alexander",
+      "athlete_id": "4278073",
+      "games": 24,
+      "ppg": 31.3,
+      "rpg": 4.2,
+      "apg": 5.2,
+      "spg": 0.8,
+      "bpg": 0.8,
+      "fg_pct": 47.4,
+      "fg3_pct": 36.9,
+      "ft_pct": 83.8,
+      "three_pm": 2.3,
+      "fga": 572,
+      "three_pa": 149,
+      "fta": 185
+    },
+    "isaiahhartenstein": {
+      "name": "Isaiah Hartenstein",
+      "athlete_id": "4222252",
+      "games": 24,
+      "ppg": 7.8,
+      "rpg": 11.1,
+      "apg": 3.5,
+      "spg": 1,
+      "bpg": 0.5,
+      "fg_pct": 52.6,
+      "fg3_pct": 0,
+      "ft_pct": 74.2,
+      "three_pm": 0,
+      "fga": 156,
+      "three_pa": 4,
+      "fta": 31
+    },
+    "scottiebarnes": {
+      "name": "Scottie Barnes",
+      "athlete_id": "4433134",
+      "games": 19,
+      "ppg": 28.7,
+      "rpg": 6.9,
+      "apg": 5.7,
+      "spg": 1.6,
+      "bpg": 1.2,
+      "fg_pct": 50.8,
+      "fg3_pct": 28.6,
+      "ft_pct": 73.8,
+      "three_pm": 0.9,
+      "fga": 431,
+      "three_pa": 63,
+      "fta": 122
+    },
+    "jakobpoeltl": {
+      "name": "Jakob Poeltl",
+      "athlete_id": "3134908",
+      "games": 23,
+      "ppg": 10.1,
+      "rpg": 7.5,
+      "apg": 1.8,
+      "spg": 1,
+      "bpg": 0.9,
+      "fg_pct": 58.8,
+      "fg3_pct": null,
+      "ft_pct": 68.1,
+      "three_pm": 0,
+      "fga": 170,
+      "three_pa": 0,
+      "fta": 47
+    },
+    "immanuelquickley": {
+      "name": "Immanuel Quickley",
+      "athlete_id": "4395724",
+      "games": 22,
+      "ppg": 16.9,
+      "rpg": 4,
+      "apg": 7.3,
+      "spg": 0.8,
+      "bpg": 0,
+      "fg_pct": 40.3,
+      "fg3_pct": 33.1,
+      "ft_pct": 82.9,
+      "three_pm": 2.5,
+      "fga": 310,
+      "three_pa": 163,
+      "fta": 82
+    },
+    "pascalsiakam": {
+      "name": "Pascal Siakam",
+      "athlete_id": "3149673",
+      "games": 24,
+      "ppg": 22.4,
+      "rpg": 5.6,
+      "apg": 3.5,
+      "spg": 0.9,
+      "bpg": 0.3,
+      "fg_pct": 50.2,
+      "fg3_pct": 38.7,
+      "ft_pct": 75,
+      "three_pm": 1.9,
+      "fga": 400,
+      "three_pa": 119,
+      "fta": 120
+    },
+    "ivicazubac": {
+      "name": "Ivica Zubac",
+      "athlete_id": "4017837",
+      "games": 20,
+      "ppg": 11.9,
+      "rpg": 10.3,
+      "apg": 2,
+      "spg": 0.1,
+      "bpg": 0.6,
+      "fg_pct": 56.8,
+      "fg3_pct": null,
+      "ft_pct": 77.6,
+      "three_pm": 0,
+      "fga": 169,
+      "three_pa": 0,
+      "fta": 58
+    },
+    "andrewnembhard": {
+      "name": "Andrew Nembhard",
+      "athlete_id": "4395712",
+      "games": 21,
+      "ppg": 13.5,
+      "rpg": 2.4,
+      "apg": 7.4,
+      "spg": 0.8,
+      "bpg": 0.2,
+      "fg_pct": 39.8,
+      "fg3_pct": 36.9,
+      "ft_pct": 80.3,
+      "three_pm": 2,
+      "fga": 244,
+      "three_pa": 111,
+      "fta": 61
+    },
+    "normanpowell": {
+      "name": "Norman Powell",
+      "athlete_id": "2595516",
+      "games": 15,
+      "ppg": 21.3,
+      "rpg": 2.7,
+      "apg": 2.3,
+      "spg": 1.2,
+      "bpg": 0.1,
+      "fg_pct": 45.7,
+      "fg3_pct": 35,
+      "ft_pct": 76.8,
+      "three_pm": 2.4,
+      "fga": 230,
+      "three_pa": 103,
+      "fta": 95
+    },
+    "jalensmith": {
+      "name": "Jalen Smith",
+      "athlete_id": "4397189",
+      "games": 22,
+      "ppg": 12.9,
+      "rpg": 7.6,
+      "apg": 2.4,
+      "spg": 0.7,
+      "bpg": 0.9,
+      "fg_pct": 50,
+      "fg3_pct": 37.2,
+      "ft_pct": 74.3,
+      "three_pm": 2,
+      "fga": 212,
+      "three_pa": 121,
+      "fta": 35
+    },
+    "joshgiddey": {
+      "name": "Josh Giddey",
+      "athlete_id": "4871145",
+      "games": 23,
+      "ppg": 10.7,
+      "rpg": 6.3,
+      "apg": 8.9,
+      "spg": 0.4,
+      "bpg": 0.6,
+      "fg_pct": 41.6,
+      "fg3_pct": 29,
+      "ft_pct": 68.3,
+      "three_pm": 1.2,
+      "fga": 231,
+      "three_pa": 93,
+      "fta": 41
+    },
+    "donovanmitchell": {
+      "name": "Donovan Mitchell",
+      "athlete_id": "3908809",
+      "games": 24,
+      "ppg": 25.6,
+      "rpg": 4.5,
+      "apg": 5.1,
+      "spg": 1.5,
+      "bpg": 0.5,
+      "fg_pct": 49.4,
+      "fg3_pct": 35.6,
+      "ft_pct": 79.5,
+      "three_pm": 2.6,
+      "fga": 453,
+      "three_pa": 174,
+      "fta": 132
+    },
+    "jarrettallen": {
+      "name": "Jarrett Allen",
+      "athlete_id": "4066328",
+      "games": 22,
+      "ppg": 12.7,
+      "rpg": 8.3,
+      "apg": 1.7,
+      "spg": 0.7,
+      "bpg": 1.2,
+      "fg_pct": 64.1,
+      "fg3_pct": 60,
+      "ft_pct": 71.6,
+      "three_pm": 0.1,
+      "fga": 170,
+      "three_pa": 5,
+      "fta": 81
+    },
+    "jamesharden": {
+      "name": "James Harden",
+      "athlete_id": "3992",
+      "games": 23,
+      "ppg": 18.7,
+      "rpg": 4.6,
+      "apg": 6.3,
+      "spg": 0.9,
+      "bpg": 0.4,
+      "fg_pct": 40.5,
+      "fg3_pct": 39.2,
+      "ft_pct": 88.8,
+      "three_pm": 2.8,
+      "fga": 304,
+      "three_pa": 166,
+      "fta": 134
+    },
+    "devinbooker": {
+      "name": "Devin Booker",
+      "athlete_id": "3136193",
+      "games": 25,
+      "ppg": 24.8,
+      "rpg": 2.6,
+      "apg": 5,
+      "spg": 1,
+      "bpg": 0.2,
+      "fg_pct": 46.2,
+      "fg3_pct": 33.3,
+      "ft_pct": 89.6,
+      "three_pm": 2,
+      "fga": 448,
+      "three_pa": 153,
+      "fta": 173
+    },
+    "milesbridges": {
+      "name": "Miles Bridges",
+      "athlete_id": "4066383",
+      "games": 25,
+      "ppg": 14.6,
+      "rpg": 6.9,
+      "apg": 3,
+      "spg": 1,
+      "bpg": 0.5,
+      "fg_pct": 49.3,
+      "fg3_pct": 33.3,
+      "ft_pct": 81.5,
+      "three_pm": 1.6,
+      "fga": 284,
+      "three_pa": 123,
+      "fta": 54
+    },
+    "juliusrandle": {
+      "name": "Julius Randle",
+      "athlete_id": "3064514",
+      "games": 25,
+      "ppg": 22.7,
+      "rpg": 6.3,
+      "apg": 4.4,
+      "spg": 1,
+      "bpg": 0.1,
+      "fg_pct": 48.5,
+      "fg3_pct": 33.6,
+      "ft_pct": 82.4,
+      "three_pm": 1.7,
+      "fga": 396,
+      "three_pa": 128,
+      "fta": 170
+    },
+    "dayronsharpe": {
+      "name": "Day'Ron Sharpe",
+      "athlete_id": "4432194",
+      "games": 25,
+      "ppg": 9,
+      "rpg": 7.8,
+      "apg": 3.9,
+      "spg": 1.2,
+      "bpg": 1.3,
+      "fg_pct": 55,
+      "fg3_pct": 34.8,
+      "ft_pct": 75.9,
+      "three_pm": 0.3,
+      "fga": 160,
+      "three_pa": 23,
+      "fta": 54
+    },
+    "anthonydavis": {
+      "name": "Anthony Davis",
+      "athlete_id": "6583",
+      "games": 23,
+      "ppg": 24.5,
+      "rpg": 10.9,
+      "apg": 2.5,
+      "spg": 1.2,
+      "bpg": 1.5,
+      "fg_pct": 52.5,
+      "fg3_pct": 31.1,
+      "ft_pct": 82.3,
+      "three_pm": 0.6,
+      "fga": 408,
+      "three_pa": 45,
+      "fta": 147
+    },
+    "traeyoung": {
+      "name": "Trae Young",
+      "athlete_id": "4277905",
+      "games": 26,
+      "ppg": 17.5,
+      "rpg": 2.6,
+      "apg": 8.8,
+      "spg": 1.1,
+      "bpg": 0.2,
+      "fg_pct": 40.2,
+      "fg3_pct": 36.9,
+      "ft_pct": 85.4,
+      "three_pm": 2.4,
+      "fga": 321,
+      "three_pa": 168,
+      "fta": 158
+    },
+    "zionwilliamson": {
+      "name": "Zion Williamson",
+      "athlete_id": "4395628",
+      "games": 24,
+      "ppg": 23.2,
+      "rpg": 5.7,
+      "apg": 3.1,
+      "spg": 1.6,
+      "bpg": 0.9,
+      "fg_pct": 59.9,
+      "fg3_pct": 46.4,
+      "ft_pct": 73.2,
+      "three_pm": 0.5,
+      "fga": 344,
+      "three_pa": 28,
+      "fta": 179
+    },
+    "yvesmissi": {
+      "name": "Yves Missi",
+      "athlete_id": "5061589",
+      "games": 15,
+      "ppg": 5.2,
+      "rpg": 8.4,
+      "apg": 1.2,
+      "spg": 0.5,
+      "bpg": 1.1,
+      "fg_pct": 44,
+      "fg3_pct": null,
+      "ft_pct": 46.2,
+      "three_pm": 0,
+      "fga": 75,
+      "three_pa": 0,
+      "fta": 26
+    },
+    "jeremiahfears": {
+      "name": "Jeremiah Fears",
+      "athlete_id": "5144091",
+      "games": 27,
+      "ppg": 15.3,
+      "rpg": 4.5,
+      "apg": 5.4,
+      "spg": 1.2,
+      "bpg": 0.6,
+      "fg_pct": 40.6,
+      "fg3_pct": 27.3,
+      "ft_pct": 82.5,
+      "three_pm": 1.1,
+      "fga": 374,
+      "three_pa": 110,
+      "fta": 97
+    },
+    "keyontegeorge": {
+      "name": "Keyonte George",
+      "athlete_id": "4433627",
+      "games": 26,
+      "ppg": 21,
+      "rpg": 3.8,
+      "apg": 6.7,
+      "spg": 1,
+      "bpg": 0.2,
+      "fg_pct": 45.3,
+      "fg3_pct": 35.3,
+      "ft_pct": 84.3,
+      "three_pm": 2.3,
+      "fga": 393,
+      "three_pa": 173,
+      "fta": 153
+    },
+    "jaxsonhayes": {
+      "name": "Jaxson Hayes",
+      "athlete_id": "4397077",
+      "games": 23,
+      "ppg": 10,
+      "rpg": 6.5,
+      "apg": 1.7,
+      "spg": 0.8,
+      "bpg": 1.1,
+      "fg_pct": 68,
+      "fg3_pct": 0,
+      "ft_pct": 73.1,
+      "three_pm": 0,
+      "fga": 128,
+      "three_pa": 1,
+      "fta": 78
+    },
+    "tylerherro": {
+      "name": "Tyler Herro",
+      "athlete_id": "4395725",
+      "games": 25,
+      "ppg": 21.2,
+      "rpg": 4.1,
+      "apg": 4.7,
+      "spg": 0.9,
+      "bpg": 0.2,
+      "fg_pct": 45.2,
+      "fg3_pct": 40.7,
+      "ft_pct": 85.6,
+      "three_pm": 3,
+      "fga": 405,
+      "three_pa": 182,
+      "fta": 104
+    },
+    "kelelware": {
+      "name": "Kel'el Ware",
+      "athlete_id": "5105623",
+      "games": 27,
+      "ppg": 10.6,
+      "rpg": 7.7,
+      "apg": 1.2,
+      "spg": 0.8,
+      "bpg": 1.2,
+      "fg_pct": 47.7,
+      "fg3_pct": 32.5,
+      "ft_pct": 77.6,
+      "three_pm": 0.9,
+      "fga": 235,
+      "three_pa": 77,
+      "fta": 49
+    },
+    "brandonmiller": {
+      "name": "Brandon Miller",
+      "athlete_id": "4433287",
+      "games": 22,
+      "ppg": 19.5,
+      "rpg": 4.4,
+      "apg": 2.8,
+      "spg": 1,
+      "bpg": 0.7,
+      "fg_pct": 37.1,
+      "fg3_pct": 28.6,
+      "ft_pct": 86.7,
+      "three_pm": 2.8,
+      "fga": 410,
+      "three_pa": 213,
+      "fta": 75
+    },
+    "moussadiabate": {
+      "name": "Moussa Diabate",
+      "athlete_id": "4433249",
+      "games": 21,
+      "ppg": 10.5,
+      "rpg": 10.7,
+      "apg": 2.3,
+      "spg": 1.2,
+      "bpg": 1,
+      "fg_pct": 64.2,
+      "fg3_pct": null,
+      "ft_pct": 76.6,
+      "three_pm": 0,
+      "fga": 134,
+      "three_pa": 0,
+      "fta": 64
+    },
+    "cobywhite": {
+      "name": "Coby White",
+      "athlete_id": "4395651",
+      "games": 17,
+      "ppg": 17.9,
+      "rpg": 2.6,
+      "apg": 4.5,
+      "spg": 0.8,
+      "bpg": 0.4,
+      "fg_pct": 39.8,
+      "fg3_pct": 33.1,
+      "ft_pct": 92.8,
+      "three_pm": 2.4,
+      "fga": 251,
+      "three_pa": 121,
+      "fta": 69
+    },
+    "dariusgarland": {
+      "name": "Darius Garland",
+      "athlete_id": "4396907",
+      "games": 24,
+      "ppg": 20.1,
+      "rpg": 2.1,
+      "apg": 6.8,
+      "spg": 0.6,
+      "bpg": 0.2,
+      "fg_pct": 47.4,
+      "fg3_pct": 37.7,
+      "ft_pct": 84.9,
+      "three_pm": 2.4,
+      "fga": 365,
+      "three_pa": 154,
+      "fta": 93
+    },
+    "ruihachimura": {
+      "name": "Rui Hachimura",
+      "athlete_id": "4066648",
+      "games": 21,
+      "ppg": 14.4,
+      "rpg": 6.3,
+      "apg": 1.7,
+      "spg": 0.9,
+      "bpg": 0.3,
+      "fg_pct": 44.9,
+      "fg3_pct": 41.4,
+      "ft_pct": 68.1,
+      "three_pm": 2.3,
+      "fga": 247,
+      "three_pa": 116,
+      "fta": 47
+    },
+    "dariusacuffjr": {
+      "name": "Darius Acuff Jr.",
+      "athlete_id": "5142620",
+      "games": 24,
+      "ppg": 25.5,
+      "rpg": 3.7,
+      "apg": 6.8,
+      "spg": 0.8,
+      "bpg": 0.3,
+      "fg_pct": 40.9,
+      "fg3_pct": 33.8,
+      "ft_pct": 85.8,
+      "three_pm": 3.1,
+      "fga": 548,
+      "three_pa": 219,
+      "fta": 106
+    },
+    "domantassabonis": {
+      "name": "Domantas Sabonis",
+      "athlete_id": "3155942",
+      "games": 23,
+      "ppg": 13.9,
+      "rpg": 12.9,
+      "apg": 4.8,
+      "spg": 0.5,
+      "bpg": 0.2,
+      "fg_pct": 59.8,
+      "fg3_pct": 33.3,
+      "ft_pct": 74.5,
+      "three_pm": 0.2,
+      "fga": 204,
+      "three_pa": 15,
+      "fta": 94
+    },
+    "ajdybantsa": {
+      "name": "AJ Dybantsa",
+      "athlete_id": "5142718",
+      "games": 22,
+      "ppg": 17,
+      "rpg": 7.5,
+      "apg": 3,
+      "spg": 1,
+      "bpg": 0.5,
+      "fg_pct": 41.9,
+      "fg3_pct": 27.9,
+      "ft_pct": 75.2,
+      "three_pm": 1.1,
+      "fga": 327,
+      "three_pa": 86,
+      "fta": 101
+    },
+    "darrynpeterson": {
+      "name": "Darryn Peterson",
+      "athlete_id": "5041955",
+      "games": 27,
+      "ppg": 15.6,
+      "rpg": 4,
+      "apg": 3.9,
+      "spg": 1.2,
+      "bpg": 0.9,
+      "fg_pct": 41,
+      "fg3_pct": 30.6,
+      "ft_pct": 79.6,
+      "three_pm": 1.6,
+      "fga": 356,
+      "three_pa": 144,
+      "fta": 108
+    },
+    "adaymara": {
+      "name": "Aday Mara",
+      "athlete_id": "5174983",
+      "games": 20,
+      "ppg": 10.7,
+      "rpg": 8,
+      "apg": 2,
+      "spg": 0.2,
+      "bpg": 1.7,
+      "fg_pct": 61.9,
+      "fg3_pct": 100,
+      "ft_pct": 54.5,
+      "three_pm": 0.1,
+      "fga": 147,
+      "three_pa": 1,
+      "fta": 55
+    },
+    "mikelbrownjr": {
+      "name": "Mikel Brown Jr.",
+      "athlete_id": "5101761",
+      "games": 21,
+      "ppg": 14.2,
+      "rpg": 2.1,
+      "apg": 4,
+      "spg": 0.7,
+      "bpg": 0.1,
+      "fg_pct": 41,
+      "fg3_pct": 38.3,
+      "ft_pct": 81.4,
+      "three_pm": 2.4,
+      "fga": 244,
+      "three_pa": 133,
+      "fta": 59
+    },
+    "meleekthomas": {
+      "name": "Meleek Thomas",
+      "athlete_id": "5041951",
+      "games": 20,
+      "ppg": 12,
+      "rpg": 2.6,
+      "apg": 1.8,
+      "spg": 1.3,
+      "bpg": 0.2,
+      "fg_pct": 47.2,
+      "fg3_pct": 42.7,
+      "ft_pct": 70,
+      "three_pm": 2.2,
+      "fga": 199,
+      "three_pa": 103,
+      "fta": 10
+    },
+    "braydenburries": {
+      "name": "Brayden Burries",
+      "athlete_id": "5082206",
+      "games": 27,
+      "ppg": 12,
+      "rpg": 5.6,
+      "apg": 2.7,
+      "spg": 1,
+      "bpg": 0.1,
+      "fg_pct": 45.1,
+      "fg3_pct": 32.7,
+      "ft_pct": 76.2,
+      "three_pm": 1.2,
+      "fga": 253,
+      "three_pa": 98,
+      "fta": 84
+    },
+    "calebwilson": {
+      "name": "Caleb Wilson",
+      "athlete_id": "5095151",
+      "games": 10,
+      "ppg": 18.9,
+      "rpg": 6.2,
+      "apg": 1.9,
+      "spg": 1.8,
+      "bpg": 0.9,
+      "fg_pct": 42,
+      "fg3_pct": 32.4,
+      "ft_pct": 73.2,
+      "three_pm": 2.3,
+      "fga": 162,
+      "three_pa": 71,
+      "fta": 41
+    }
+  }
+}
