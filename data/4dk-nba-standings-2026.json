@@ -1,7 +1,7 @@
 {
   "league": "NBA",
   "season": "2026-27",
-  "updated_utc": "2026-12-17 15:15 UTC",
+  "updated_utc": "2026-12-18 15:11 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
   "status": "verified",
   "teams": [
@@ -75,10 +75,10 @@
       "id": "20",
       "name": "Philadelphia 76ers",
       "abbreviation": "PHI",
-      "wins": 18,
+      "wins": 19,
       "losses": 9,
       "ties": null,
-      "pct": 0.667,
+      "pct": 0.679,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
       "group": "overall"
     },
@@ -97,11 +97,22 @@
       "id": "1",
       "name": "Atlanta Hawks",
       "abbreviation": "ATL",
-      "wins": 15,
+      "wins": 16,
       "losses": 10,
       "ties": null,
-      "pct": 0.6,
+      "pct": 0.615,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+      "group": "overall"
+    },
+    {
+      "id": "22",
+      "name": "Portland Trail Blazers",
+      "abbreviation": "POR",
+      "wins": 16,
+      "losses": 11,
+      "ties": null,
+      "pct": 0.593,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
       "group": "overall"
     },
     {
@@ -109,21 +120,10 @@
       "name": "Dallas Mavericks",
       "abbreviation": "DAL",
       "wins": 15,
-      "losses": 10,
+      "losses": 11,
       "ties": null,
-      "pct": 0.6,
+      "pct": 0.577,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-      "group": "overall"
-    },
-    {
-      "id": "7",
-      "name": "Denver Nuggets",
-      "abbreviation": "DEN",
-      "wins": 14,
-      "losses": 10,
-      "ties": null,
-      "pct": 0.583,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
       "group": "overall"
     },
     {
@@ -138,14 +138,14 @@
       "group": "overall"
     },
     {
-      "id": "22",
-      "name": "Portland Trail Blazers",
-      "abbreviation": "POR",
-      "wins": 15,
+      "id": "7",
+      "name": "Denver Nuggets",
+      "abbreviation": "DEN",
+      "wins": 14,
       "losses": 11,
       "ties": null,
-      "pct": 0.577,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+      "pct": 0.56,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
       "group": "overall"
     },
     {
@@ -215,17 +215,6 @@
       "group": "overall"
     },
     {
-      "id": "11",
-      "name": "Indiana Pacers",
-      "abbreviation": "IND",
-      "wins": 11,
-      "losses": 15,
-      "ties": null,
-      "pct": 0.423,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-      "group": "overall"
-    },
-    {
       "id": "5",
       "name": "Cleveland Cavaliers",
       "abbreviation": "CLE",
@@ -234,6 +223,17 @@
       "ties": null,
       "pct": 0.407,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+      "group": "overall"
+    },
+    {
+      "id": "11",
+      "name": "Indiana Pacers",
+      "abbreviation": "IND",
+      "wins": 11,
+      "losses": 16,
+      "ties": null,
+      "pct": 0.407,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
       "group": "overall"
     },
     {
