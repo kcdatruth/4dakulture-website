@@ -2,7 +2,7 @@
   "season": "2026-27",
   "status": "verified",
   "scope": "full-league",
-  "checked_utc": "2026-12-20 11:04 UTC",
+  "checked_utc": "2026-12-20 17:54 UTC",
   "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
   "matched": 499,
   "players": {
@@ -489,7 +489,7 @@
     "Austin Reaves": {
       "games": 22,
       "ppg": 25.9,
-      "rpg": 4.2,
+      "rpg": 4.1,
       "apg": 5.2,
       "spg": 1.1,
       "bpg": 0.3,
@@ -2397,7 +2397,7 @@
       "rpg": 2.2,
       "apg": 0.9,
       "spg": 0.8,
-      "bpg": 0.2,
+      "bpg": 0.1,
       "fg_pct": 50.5,
       "fg3_pct": 24.4,
       "ft_pct": 100.0,
