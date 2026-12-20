@@ -98,7 +98,11 @@
       {name:'The Documentary',artist:'The Game',href:'album-files-the-documentary.html',vol:'four',cover:'',rating:'9.1'},
       {name:'Savage Life',artist:'Webbie',href:'album-files-savage-life.html',vol:'four',cover:'https://coverartarchive.org/release/56b371b5-28f6-4b9c-a1e5-a6c9970425c3/front-500',rating:'9.2'},
       {name:'Victory Lap',artist:'Nipsey Hussle',href:'album-files-victory-lap.html',vol:'four',cover:'https://coverartarchive.org/release/f3e04338-fc3a-4904-b7f2-4ddcdf119df7/front-500',rating:'9.33'},
-      {name:'Blank Face LP',artist:'ScHoolboy Q',href:'album-files-blank-face-lp.html',vol:'five',cover:'blank-face-lp-original.webp',rating:'9.26'}
+      {name:'Blank Face LP',artist:'ScHoolboy Q',href:'album-files-blank-face-lp.html',vol:'five',cover:'blank-face-lp-original.webp',rating:'9.26'},
+      {name:'My Krazy Life',artist:'YG',href:'album-files-my-krazy-life.html',vol:'five',cover:'my-krazy-life-original.jpeg',rating:'9.26'},
+      {name:'Street Gospel',artist:'Suga Free',href:'album-files-street-gospel.html',vol:'five',cover:'street-gospel.jpg',rating:'9.30'},
+      {name:'Hard Core',artist:"Lil' Kim",href:'album-files-hard-core.html',vol:'five',cover:'hard-core-original.webp',rating:'9.05'},
+      {name:'Me Against the World',artist:'2Pac',href:'album-files-me-against-the-world.html',vol:'five',cover:'me-against-the-world-original.webp',rating:'9.44'}
     ];
     let volume='all',q='',covers={}; const volLabel={one:'I',two:'II',three:'III',four:'IV',five:'V'};
     const output=$('#fx-album-results'),detail=$('#fx-album-detail');
