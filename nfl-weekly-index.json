@@ -2,8 +2,20 @@
   "version": 1,
   "season": 2026,
   "current_week": 15,
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "articles": [
+    {
+      "type": "SUNDAY",
+      "week": 15,
+      "date": "2026-12-20",
+      "title": "THE PLAYOFF RACE HAS NO MERCY.",
+      "url": "nfl-sunday-recap-week15-2026.html",
+      "summary": "Bryce Young throws four touchdowns as Carolina clinches the NFC South; Jacksonville wins the AFC South without Trevor Lawrence, Detroit sweeps Minnesota and Denver survives Las Vegas. All 12 Sunday finals, with Monday night still ahead.",
+      "snf_spotlight": {
+        "fragment": "snf",
+        "title": "Detroit 27, Minnesota 24 · Gibbs returns, defense closes"
+      }
+    },
     {
       "type": "TNF",
       "week": 15,
