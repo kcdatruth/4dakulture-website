@@ -103,7 +103,8 @@
       {name:'Street Gospel',artist:'Suga Free',href:'album-files-street-gospel.html',vol:'five',cover:'street-gospel.jpg',rating:'9.30'},
       {name:'Hard Core',artist:"Lil' Kim",href:'album-files-hard-core.html',vol:'five',cover:'hard-core-original.webp',rating:'9.05'},
       {name:'Me Against the World',artist:'2Pac',href:'album-files-me-against-the-world.html',vol:'five',cover:'me-against-the-world-original.webp',rating:'9.44'},
-      {name:'Soul Food',artist:'Goodie Mob',href:'album-files-soul-food.html',vol:'six',cover:'https://townsquare.media/site/812/files/2016/11/goodie-mob-soul-food1.jpg',rating:'9.05'}
+      {name:'Soul Food',artist:'Goodie Mob',href:'album-files-soul-food.html',vol:'six',cover:'https://townsquare.media/site/812/files/2016/11/goodie-mob-soul-food1.jpg',rating:'9.05'},
+      {name:"Lord Willin'",artist:'Clipse',href:'album-files-lord-willin.html',vol:'six',cover:'lord-willin-original.webp',rating:'9.19'}
     ];
     let volume='all',q='',covers={}; const volLabel={one:'I',two:'II',three:'III',four:'IV',five:'V',six:'VI'};
     const output=$('#fx-album-results'),detail=$('#fx-album-detail');
