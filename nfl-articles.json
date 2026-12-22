@@ -1,17 +1,38 @@
 {
   "version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "articles": [
+    {
+      "type": "PLAYOFF",
+      "week": 15,
+      "date": "2026-12-22",
+      "title": "THE ROAD TO JANUARY IS GETTING NARROWER.",
+      "url": "nfl-playoff-hq-week15-2026.html",
+      "summary": "Four division champions, the current AFC and NFC brackets, every team's playoff outlook, the bubble and the Week 16 pressure points after every Week 15 game is final."
+    },
+    {
+      "type": "MNF",
+      "week": 15,
+      "date": "2026-12-21",
+      "title": "NEW ENGLAND JUST CHANGED THE AFC.",
+      "url": "nfl-mnf-patriots-chiefs-week15-2026.html",
+      "summary": "Tommy DeVito delivers a late touchdown to Hunter Henry as New England wins 23–20 at Arrowhead and moves into the seventh seed.",
+      "score": "NE 23–20 KC"
+    },
     {
       "type": "SUNDAY",
       "week": 15,
       "date": "2026-12-20",
       "title": "THE PLAYOFF RACE HAS NO MERCY.",
       "url": "nfl-sunday-recap-week15-2026.html",
-      "summary": "Bryce Young throws four touchdowns as Carolina clinches the NFC South; Jacksonville wins the AFC South without Trevor Lawrence, Detroit sweeps Minnesota and Denver survives Las Vegas. All 12 Sunday finals, with Monday night still ahead.",
+      "summary": "Bryce Young throws four touchdowns as Carolina clinches the NFC South; Jacksonville wins the AFC South without Trevor Lawrence, Detroit sweeps Minnesota and Denver survives Las Vegas. All 12 Sunday finals, plus a Monday final update linking the complete Week 15 coverage.",
       "snf_spotlight": {
         "fragment": "snf",
         "title": "Detroit 27, Minnesota 24 · Gibbs returns, defense closes"
+      },
+      "mnf_spotlight": {
+        "fragment": "monday",
+        "title": "New England 23, Kansas City 20 · final update"
       }
     },
     {
