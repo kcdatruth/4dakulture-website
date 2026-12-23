@@ -1,7 +1,7 @@
 {
   "league": "NBA",
   "season": "2026-27",
-  "updated_utc": "2026-12-22 16:00 UTC",
+  "updated_utc": "2026-12-23 15:54 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
   "status": "verified",
   "teams": [
@@ -108,11 +108,22 @@
       "id": "6",
       "name": "Dallas Mavericks",
       "abbreviation": "DAL",
-      "wins": 16,
+      "wins": 17,
       "losses": 11,
       "ties": null,
-      "pct": 0.593,
+      "pct": 0.607,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+      "group": "overall"
+    },
+    {
+      "id": "8",
+      "name": "Detroit Pistons",
+      "abbreviation": "DET",
+      "wins": 17,
+      "losses": 12,
+      "ties": null,
+      "pct": 0.586,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
       "group": "overall"
     },
     {
@@ -127,17 +138,6 @@
       "group": "overall"
     },
     {
-      "id": "8",
-      "name": "Detroit Pistons",
-      "abbreviation": "DET",
-      "wins": 16,
-      "losses": 12,
-      "ties": null,
-      "pct": 0.571,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-      "group": "overall"
-    },
-    {
       "id": "7",
       "name": "Denver Nuggets",
       "abbreviation": "DEN",
@@ -146,28 +146,6 @@
       "ties": null,
       "pct": 0.556,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-      "group": "overall"
-    },
-    {
-      "id": "9",
-      "name": "Golden State Warriors",
-      "abbreviation": "GS",
-      "wins": 15,
-      "losses": 13,
-      "ties": null,
-      "pct": 0.536,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-      "group": "overall"
-    },
-    {
-      "id": "25",
-      "name": "Oklahoma City Thunder",
-      "abbreviation": "OKC",
-      "wins": 15,
-      "losses": 13,
-      "ties": null,
-      "pct": 0.536,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
       "group": "overall"
     },
     {
@@ -182,6 +160,17 @@
       "group": "overall"
     },
     {
+      "id": "9",
+      "name": "Golden State Warriors",
+      "abbreviation": "GS",
+      "wins": 15,
+      "losses": 14,
+      "ties": null,
+      "pct": 0.517,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+      "group": "overall"
+    },
+    {
       "id": "18",
       "name": "New York Knicks",
       "abbreviation": "NY",
@@ -190,6 +179,17 @@
       "ties": null,
       "pct": 0.517,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+      "group": "overall"
+    },
+    {
+      "id": "25",
+      "name": "Oklahoma City Thunder",
+      "abbreviation": "OKC",
+      "wins": 15,
+      "losses": 14,
+      "ties": null,
+      "pct": 0.517,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
       "group": "overall"
     },
     {
@@ -215,17 +215,6 @@
       "group": "overall"
     },
     {
-      "id": "28",
-      "name": "Toronto Raptors",
-      "abbreviation": "TOR",
-      "wins": 12,
-      "losses": 16,
-      "ties": null,
-      "pct": 0.429,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-      "group": "overall"
-    },
-    {
       "id": "4",
       "name": "Chicago Bulls",
       "abbreviation": "CHI",
@@ -248,6 +237,17 @@
       "group": "overall"
     },
     {
+      "id": "28",
+      "name": "Toronto Raptors",
+      "abbreviation": "TOR",
+      "wins": 12,
+      "losses": 17,
+      "ties": null,
+      "pct": 0.414,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+      "group": "overall"
+    },
+    {
       "id": "17",
       "name": "Brooklyn Nets",
       "abbreviation": "BKN",
@@ -259,6 +259,17 @@
       "group": "overall"
     },
     {
+      "id": "27",
+      "name": "Washington Wizards",
+      "abbreviation": "WSH",
+      "wins": 11,
+      "losses": 19,
+      "ties": null,
+      "pct": 0.367,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+      "group": "overall"
+    },
+    {
       "id": "30",
       "name": "Charlotte Hornets",
       "abbreviation": "CHA",
@@ -267,17 +278,6 @@
       "ties": null,
       "pct": 0.357,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-      "group": "overall"
-    },
-    {
-      "id": "27",
-      "name": "Washington Wizards",
-      "abbreviation": "WSH",
-      "wins": 10,
-      "losses": 19,
-      "ties": null,
-      "pct": 0.345,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
       "group": "overall"
     },
     {
