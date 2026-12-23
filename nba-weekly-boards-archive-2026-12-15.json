@@ -1,0 +1,4230 @@
+{
+  "schema_version": "4dk.nba.weekly.v2",
+  "edition": "2026-12-15",
+  "week_label": "December 15, 2026",
+  "cutoff": "2026-12-14 23:59 ET (last completed regular-season slate)",
+  "is_live": false,
+  "rankings_type": "4DK editorial power rankings, not official NBA standings",
+  "baseline": "2026-12-08 published 4DK boards",
+  "teams": [
+    {
+      "rank": 1,
+      "previous_rank": 1,
+      "name": "San Antonio Spurs",
+      "alias": "SAS",
+      "record": "21-5",
+      "movement": 0,
+      "conference": "West",
+      "division": "Southwest",
+      "wins": 21,
+      "losses": 5,
+      "last_five": [
+        {
+          "date": "2026-12-13",
+          "opponent": "LAC",
+          "home": true,
+          "result": "W",
+          "score": "111-106"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "MEM",
+          "home": false,
+          "result": "W",
+          "score": "109-91"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "DAL",
+          "home": false,
+          "result": "W",
+          "score": "129-122"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "TOR",
+          "home": true,
+          "result": "W",
+          "score": "120-109"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "MIL",
+          "result": "L",
+          "score": "125-132",
+          "home": false
+        }
+      ],
+      "last_five_record": "4-1",
+      "key_players": [
+        "Victor Wembanyama",
+        "Stephon Castle"
+      ],
+      "stat_note": "Victor Wembanyama 32.2 PPG · Victor Wembanyama 12.4 RPG · Stephon Castle 6.4 APG",
+      "injury_watch": "Fox and Keldon Johnson out (hamstrings); Harper questionable (ankle) for Dec. 15.",
+      "image": "4dk-power-03-spurs.jpeg",
+      "headline": "The Cup loss is a warning, not a demotion.",
+      "analysis": "The Cup loss is a warning, not a demotion. San Antonio beat Memphis 109–91 in the semifinal, then needed overtime to beat the Clippers 111–106. Wembanyama's 46-point, 15-rebound, eight-assist performance in that game makes the case for leaving the Spurs first even after Boston took the trophy. What stands out to us is the difference between a defense that merely contests shots and one that has to change which shots an opponent even attempts. Wemby does the latter. Castle's ability to organize the next action, rather than simply attack an already-crowded lane, is increasingly important while Fox is sidelined. Harper and Fox need to give San Antonio distinct options rather than competing for the same driving angles. We want to see the Spurs punish the kind of compact, physical coverage Boston used without surrendering their own defensive structure. The regular-season record still warrants the top spot; the Cup showed what a potential Finals opponent could exploit.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-3",
+      "point_diff": null,
+      "leaders": {
+        "points": "victorwembanyama",
+        "rebounds": "victorwembanyama",
+        "assists": "stephoncastle"
+      },
+      "availability": "Fox and Keldon Johnson out (hamstrings); Harper questionable (ankle) for Dec. 15.",
+      "last_five_games": [
+        {
+          "date": "2026-12-13",
+          "opponent": "LAC",
+          "home": true,
+          "result": "W",
+          "score": "111-106"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "MEM",
+          "home": false,
+          "result": "W",
+          "score": "109-91"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "DAL",
+          "home": false,
+          "result": "W",
+          "score": "129-122"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "TOR",
+          "home": true,
+          "result": "W",
+          "score": "120-109"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "MIL",
+          "result": "L",
+          "score": "125-132",
+          "home": false
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "previous_rank": 6,
+      "name": "Miami Heat",
+      "alias": "MIA",
+      "record": "17-8",
+      "movement": 4,
+      "conference": "East",
+      "division": "Southeast",
+      "wins": 17,
+      "losses": 8,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "CHI",
+          "home": false,
+          "result": "W",
+          "score": "125-120"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "NYK",
+          "home": true,
+          "result": "W",
+          "score": "104-98"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "CLE",
+          "home": true,
+          "result": "W",
+          "score": "139-89"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "IND",
+          "home": false,
+          "result": "L",
+          "score": "110-138"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "WAS",
+          "home": true,
+          "result": "W",
+          "score": "125-121"
+        }
+      ],
+      "last_five_record": "4-1",
+      "key_players": [
+        "Giannis Antetokounmpo",
+        "Davion Mitchell"
+      ],
+      "stat_note": "Giannis Antetokounmpo 27.9 PPG · Giannis Antetokounmpo 12.7 RPG · Davion Mitchell 8.8 APG",
+      "injury_watch": "Giannis available with toe soreness; Pelle Larsson available with an ankle sprain Dec. 14.",
+      "image": "4dk-power-06-heat.jpeg",
+      "headline": "Miami's jump is about more than Giannis' dominance.",
+      "analysis": "Miami's jump is about more than Giannis' dominance. A 139–89 win over Cleveland was followed by a much tighter 104–98 result against New York and a 125–120 road win over Chicago. Those are three distinct tests: runaway offense, a slow fight and a shootout. Antetokounmpo is the pressure point but Davion Mitchell's distribution and Bam Adebayo's presence give the Heat a way to create useful possessions without asking Giannis to beat two bodies every trip. We think the next step is making the defense reliable when the offense is running hot, because exchanging baskets with a desperate opponent is not a sustainable postseason plan. Miami can decide whether to bring its bigs toward the ball or have one occupy the baseline and make the low defender choose. That flexibility, and the ability to win at different speeds, is why we have them second despite Boston's superior record. We are treating Miami as a real Eastern title threat, not merely a good December story.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-6",
+      "point_diff": null,
+      "leaders": {
+        "points": "giannisantetokounmpo",
+        "rebounds": "giannisantetokounmpo",
+        "assists": "davionmitchell"
+      },
+      "availability": "Giannis available with toe soreness; Pelle Larsson available with an ankle sprain Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "CHI",
+          "home": false,
+          "result": "W",
+          "score": "125-120"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "NYK",
+          "home": true,
+          "result": "W",
+          "score": "104-98"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "CLE",
+          "home": true,
+          "result": "W",
+          "score": "139-89"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "IND",
+          "home": false,
+          "result": "L",
+          "score": "110-138"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "WAS",
+          "home": true,
+          "result": "W",
+          "score": "125-121"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "previous_rank": 4,
+      "name": "Minnesota Timberwolves",
+      "alias": "MIN",
+      "record": "20-7",
+      "movement": 1,
+      "conference": "West",
+      "division": "Northwest",
+      "wins": 20,
+      "losses": 7,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "UTA",
+          "home": false,
+          "result": "W",
+          "score": "119-115"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "PHX",
+          "home": false,
+          "result": "W",
+          "score": "131-119"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "SAC",
+          "home": false,
+          "result": "L",
+          "score": "106-109"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "LAC",
+          "home": true,
+          "result": "W",
+          "score": "105-104"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "LAC",
+          "home": false,
+          "result": "W",
+          "score": "124-122"
+        }
+      ],
+      "last_five_record": "4-1",
+      "key_players": [
+        "Ayo Dosunmu",
+        "Rudy Gobert",
+        "LaMelo Ball"
+      ],
+      "stat_note": "Ayo Dosunmu 18.2 PPG · Rudy Gobert 10.2 RPG · LaMelo Ball 5.8 APG",
+      "injury_watch": "Anthony Edwards out (knee arthroscopy), Donte DiVincenzo out (Achilles surgery); LaMelo Ball available Dec. 14.",
+      "image": "4dk-power-05-timberwolves.jpeg",
+      "headline": "Minnesota's 131–119 win at Phoenix and 119–115 win at Utah show why one bad evening in Sacramento has not shaken our confidence.",
+      "analysis": "Minnesota's 131–119 win at Phoenix and 119–115 win at Utah show why one bad evening in Sacramento has not shaken our confidence. The Wolves' depth has moved from a preseason selling point to their practical solution with Anthony Edwards unavailable. Ayo Dosunmu can turn a closeout into a second attack, LaMelo Ball gives them a different passing rhythm and Gobert remains a structural advantage around the rim. We are particularly interested in whether McDaniels can take more ownership of possessions without losing the defensive energy that makes him indispensable. Minnesota does not need every replacement scorer to imitate Edwards; it needs its lineups to create shots that suit each player's strengths. The Sacramento loss is a reminder that attention can wander against the bottom of the league. A championship contender converts defensive rebounds into controlled opportunities and doesn't invite those games to become one-possession affairs. The next benchmark is the Lakers matchup: can Minnesota disrupt elite creators without conceding clean looks to their outlets?",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-5",
+      "point_diff": null,
+      "leaders": {
+        "points": "ayodosunmu",
+        "rebounds": "rudygobert",
+        "assists": "lameloball"
+      },
+      "availability": "Anthony Edwards out (knee arthroscopy), Donte DiVincenzo out (Achilles surgery); LaMelo Ball available Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "UTA",
+          "home": false,
+          "result": "W",
+          "score": "119-115"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "PHX",
+          "home": false,
+          "result": "W",
+          "score": "131-119"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "SAC",
+          "home": false,
+          "result": "L",
+          "score": "106-109"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "LAC",
+          "home": true,
+          "result": "W",
+          "score": "105-104"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "LAC",
+          "home": false,
+          "result": "W",
+          "score": "124-122"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "previous_rank": 10,
+      "name": "Boston Celtics",
+      "alias": "BOS",
+      "record": "18-8",
+      "movement": 6,
+      "conference": "East",
+      "division": "Atlantic",
+      "wins": 18,
+      "losses": 8,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "WAS",
+          "home": true,
+          "result": "W",
+          "score": "134-103"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "BKN",
+          "home": false,
+          "result": "W",
+          "score": "115-105"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "ATL",
+          "home": false,
+          "result": "W",
+          "score": "111-97"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "DET",
+          "home": false,
+          "result": "W",
+          "score": "117-103"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "CHA",
+          "home": true,
+          "result": "W",
+          "score": "105-99"
+        }
+      ],
+      "last_five_record": "5-0",
+      "key_players": [
+        "Jayson Tatum",
+        "Neemias Queta"
+      ],
+      "stat_note": "Jayson Tatum 26.7 PPG · Neemias Queta 7.3 RPG · Jayson Tatum 6.9 APG",
+      "injury_watch": "Tatum and Mitchell Robinson rested Dec. 14; Payton Pritchard out for personal reasons.",
+      "image": "4dk-power-13-celtics.jpeg",
+      "headline": "Our Team of the Week earned the biggest jump.",
+      "analysis": "Our Team of the Week earned the biggest jump. Boston took out Atlanta in the semifinal and San Antonio in the Cup final, then defeated Brooklyn and Washington in regular-season play. Tatum's Cup MVP is a reminder that controlling a game is not synonymous with a huge scoring total. Against the Spurs he had 18 rebounds; Paul George's late scoring helped finish the job. Boston's advantage is the possibility of defending an initial action without sending a third defender into the play, creating a cleaner route to the next possession. We want the Celtics to sustain that level of communication on ordinary nights rather than reserve it for the trophy game. The 134–103 win over Washington with Tatum resting is a meaningful depth signal, even if the opponent was weaker. Boston is now a serious East favorite in our estimation. We place them fourth because a title-game win is evidence of matchup strength, not a substitute for the entire regular-season sample. Keep this quality of execution going and the next board could look different.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-13",
+      "point_diff": null,
+      "leaders": {
+        "points": "jaysontatum",
+        "rebounds": "neemiasqueta",
+        "assists": "jaysontatum"
+      },
+      "availability": "Tatum and Mitchell Robinson rested Dec. 14; Payton Pritchard out for personal reasons.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "WAS",
+          "home": true,
+          "result": "W",
+          "score": "134-103"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "BKN",
+          "home": false,
+          "result": "W",
+          "score": "115-105"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "ATL",
+          "home": false,
+          "result": "W",
+          "score": "111-97"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "DET",
+          "home": false,
+          "result": "W",
+          "score": "117-103"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "CHA",
+          "home": true,
+          "result": "W",
+          "score": "105-99"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "previous_rank": 3,
+      "name": "Los Angeles Lakers",
+      "alias": "LAL",
+      "record": "19-6",
+      "movement": -2,
+      "conference": "West",
+      "division": "Pacific",
+      "wins": 19,
+      "losses": 6,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "NOP",
+          "home": true,
+          "result": "W",
+          "score": "111-103"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "UTA",
+          "home": true,
+          "result": "L",
+          "score": "119-120"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "OKC",
+          "home": false,
+          "result": "W",
+          "score": "117-113"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "NOP",
+          "home": false,
+          "result": "W",
+          "score": "129-123"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "HOU",
+          "result": "L",
+          "score": "105-110",
+          "home": false
+        }
+      ],
+      "last_five_record": "3-2",
+      "key_players": [
+        "Luka Doncic",
+        "Walker Kessler"
+      ],
+      "stat_note": "Luka Doncic 35.9 PPG · Walker Kessler 11.1 RPG · Luka Doncic 7.9 APG",
+      "injury_watch": "Dončić out Dec. 14 (right calf contusion); Grimes available (finger splint).",
+      "image": "4dk-power-11-lakers.jpeg",
+      "headline": "The Lakers remain in our top five because their best offensive possessions still put the opponent in impossible situations.",
+      "analysis": "The Lakers remain in our top five because their best offensive possessions still put the opponent in impossible situations. Dončić can manipulate the screen defender and then decide whether to finish, find the roller or move the ball across the weak side. Austin Reaves' availability gives Los Angeles a second creator who makes that first pass more dangerous. However, the 120–119 defeat to Utah showed why the Lakers cannot assume their offense will cover all the defensive mistakes. The 111–103 win against New Orleans without Luka is encouraging as a test of the team's capacity to function when he sits. We want to see Walker Kessler anchor the backline without the guards overhelping into open corner shots. Reaves should not be relegated to watching Luka work; the best use of their partnership is staggered creation, quick exchanges and a credible threat on either side of the floor. The title ceiling is there; availability and defensive discipline will determine how consistently the Lakers approach it.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-11",
+      "point_diff": null,
+      "leaders": {
+        "points": "lukadoncic",
+        "rebounds": "walkerkessler",
+        "assists": "lukadoncic"
+      },
+      "availability": "Dončić out Dec. 14 (right calf contusion); Grimes available (finger splint).",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "NOP",
+          "home": true,
+          "result": "W",
+          "score": "111-103"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "UTA",
+          "home": true,
+          "result": "L",
+          "score": "119-120"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "OKC",
+          "home": false,
+          "result": "W",
+          "score": "117-113"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "NOP",
+          "home": false,
+          "result": "W",
+          "score": "129-123"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "HOU",
+          "result": "L",
+          "score": "105-110",
+          "home": false
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "previous_rank": 2,
+      "name": "Houston Rockets",
+      "alias": "HOU",
+      "record": "19-7",
+      "movement": -4,
+      "conference": "West",
+      "division": "Southwest",
+      "wins": 19,
+      "losses": 7,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "NYK",
+          "home": true,
+          "result": "L",
+          "score": "107-113"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "CHI",
+          "home": false,
+          "result": "L",
+          "score": "107-115"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "LAC",
+          "home": false,
+          "result": "W",
+          "score": "127-113"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "PHX",
+          "home": true,
+          "result": "W",
+          "score": "121-110"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "TOR",
+          "home": true,
+          "result": "W",
+          "score": "119-114"
+        }
+      ],
+      "last_five_record": "3-2",
+      "key_players": [
+        "Alperen Sengun"
+      ],
+      "stat_note": "Alperen Sengun 22.4 PPG · Alperen Sengun 9 RPG · Alperen Sengun 7.5 APG",
+      "injury_watch": "Şengün out Dec. 14 (illness); Fred VanVleet out (knee management).",
+      "image": "4dk-power-07-rockets.jpeg",
+      "headline": "Houston's drop from second to sixth is not us abandoning the contender conversation.",
+      "analysis": "Houston's drop from second to sixth is not us abandoning the contender conversation. The losses to Chicago and New York exposed the value of possessions that are usually organized through Şengün, particularly with him absent against the Knicks. His passing at the elbow gives the Rockets a way to set up movement without resorting to a dribble-heavy approach, and Kevin Durant offers a release valve when the first play stalls. Amen Thompson's 26 points and 17 rebounds against New York demonstrate how much athletic production remains in this lineup. But we want Houston to avoid confusing physical superiority with control: second chances are helpful, while repeated trips that start from a stagnant half court eventually leave a defense comfortable. The next test is whether they can establish a productive non-Şengün offensive identity, then fold him back in when available. The record still backs a contender; the last two defeats justify asking for cleaner answers before restoring a top-three ranking.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-7",
+      "point_diff": null,
+      "leaders": {
+        "points": "alperensengun",
+        "rebounds": "alperensengun",
+        "assists": "alperensengun"
+      },
+      "availability": "Şengün out Dec. 14 (illness); Fred VanVleet out (knee management).",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "NYK",
+          "home": true,
+          "result": "L",
+          "score": "107-113"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "CHI",
+          "home": false,
+          "result": "L",
+          "score": "107-115"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "LAC",
+          "home": false,
+          "result": "W",
+          "score": "127-113"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "PHX",
+          "home": true,
+          "result": "W",
+          "score": "121-110"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "TOR",
+          "home": true,
+          "result": "W",
+          "score": "119-114"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "previous_rank": 5,
+      "name": "Philadelphia 76ers",
+      "alias": "PHI",
+      "record": "18-9",
+      "movement": -2,
+      "conference": "East",
+      "division": "Atlantic",
+      "wins": 18,
+      "losses": 9,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "ORL",
+          "home": false,
+          "result": "L",
+          "score": "101-133"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "ORL",
+          "home": true,
+          "result": "L",
+          "score": "100-118"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "DET",
+          "home": true,
+          "result": "L",
+          "score": "93-110"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "ATL",
+          "home": false,
+          "result": "L",
+          "score": "98-107"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "DEN",
+          "home": true,
+          "result": "W",
+          "score": "119-103"
+        }
+      ],
+      "last_five_record": "1-4",
+      "key_players": [
+        "Tyrese Maxey",
+        "Joel Embiid",
+        "LeBron James"
+      ],
+      "stat_note": "Tyrese Maxey 24.3 PPG · Joel Embiid 9.1 RPG · LeBron James 6.4 APG",
+      "injury_watch": "Jaylen Brown out (hamstring management); Embiid available despite hip soreness Dec. 14.",
+      "image": "4dk-power-04-sixers.jpeg",
+      "headline": "Philadelphia's four straight losses, capped by two defeats to Orlando, demand more than a shrug about December basketball.",
+      "analysis": "Philadelphia's four straight losses, capped by two defeats to Orlando, demand more than a shrug about December basketball. A team with Maxey's pace, Embiid's interior gravity and LeBron James' decision-making should be able to identify an early advantage before settling into late-clock possessions. Jaylen Brown's absence complicates that objective because he is another source of scoring and physical pressure on the wing. Our concern with the 133–101 loss is not simply the missed shots. It is how quickly a game can get away from this roster if the first offensive plan fails and transition defense is compromised. Philadelphia has banked eighteen wins, so we are not dismissing its ceiling on the basis of one difficult stretch. But the veteran stars need to build a shared rhythm that survives lineup changes. Maxey's award candidacy depends on that collective response as much as any additional scoring burst. A sound defensive week would do more for this team's ranking than one isolated offensive explosion.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-4",
+      "point_diff": null,
+      "leaders": {
+        "points": "tyresemaxey",
+        "rebounds": "joelembiid",
+        "assists": "lebronjames"
+      },
+      "availability": "Jaylen Brown out (hamstring management); Embiid available despite hip soreness Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "ORL",
+          "home": false,
+          "result": "L",
+          "score": "101-133"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "ORL",
+          "home": true,
+          "result": "L",
+          "score": "100-118"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "DET",
+          "home": true,
+          "result": "L",
+          "score": "93-110"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "ATL",
+          "home": false,
+          "result": "L",
+          "score": "98-107"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "DEN",
+          "home": true,
+          "result": "W",
+          "score": "119-103"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "previous_rank": 7,
+      "name": "Memphis Grizzlies",
+      "alias": "MEM",
+      "record": "18-9",
+      "movement": -1,
+      "conference": "West",
+      "division": "Southwest",
+      "wins": 18,
+      "losses": 9,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "GSW",
+          "home": true,
+          "result": "W",
+          "score": "135-129"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "MIL",
+          "home": true,
+          "result": "W",
+          "score": "136-103"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "SAS",
+          "home": true,
+          "result": "L",
+          "score": "91-109"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "POR",
+          "home": false,
+          "result": "W",
+          "score": "102-88"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "DET",
+          "home": false,
+          "result": "L",
+          "score": "89-97"
+        }
+      ],
+      "last_five_record": "3-2",
+      "key_players": [
+        "Ty Jerome",
+        "Cameron Boozer",
+        "Cam Spencer"
+      ],
+      "stat_note": "Ty Jerome 21.9 PPG · Cameron Boozer 9.2 RPG · Cam Spencer 5.8 APG",
+      "injury_watch": "Cameron Boozer (ankle sprain), Ty Jerome (hamstring strain), GG Jackson (foot fracture) out Dec. 14.",
+      "image": "4dk-power-27-grizzlies.jpeg",
+      "headline": "Memphis stays ahead of Detroit in our board after bouncing back from the Cup semifinal defeat with two wins.",
+      "analysis": "Memphis stays ahead of Detroit in our board after bouncing back from the Cup semifinal defeat with two wins. The 135–129 victory over Golden State featured Cedric Coward's 44-point performance, a powerful reminder that the Grizzlies have multiple sources of scoring. The real question is how that depth works when the roster is missing Boozer and Jerome. Coward's production is meaningful because a wing who can generate an advantage and still make the next pass gives Memphis another path to an organized possession. Cam Spencer's playmaking is part of that picture. We want the defensive coverage to remain dependable even when Memphis gets comfortable putting points on the board. San Antonio's semifinal showed that against a defense with elite rim protection, a first drive isn't always the answer. Memphis must move the big defender before trying to score inside. The Grizzlies' résumé remains strong; they can climb again if those adjustments become routine and the injured contributors return without disrupting the rhythm.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-27",
+      "point_diff": null,
+      "leaders": {
+        "points": "tyjerome",
+        "rebounds": "cameronboozer",
+        "assists": "camspencer"
+      },
+      "availability": "Cameron Boozer (ankle sprain), Ty Jerome (hamstring strain), GG Jackson (foot fracture) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "GSW",
+          "home": true,
+          "result": "W",
+          "score": "135-129"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "MIL",
+          "home": true,
+          "result": "W",
+          "score": "136-103"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "SAS",
+          "home": true,
+          "result": "L",
+          "score": "91-109"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "POR",
+          "home": false,
+          "result": "W",
+          "score": "102-88"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "DET",
+          "home": false,
+          "result": "L",
+          "score": "89-97"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "previous_rank": 11,
+      "name": "Detroit Pistons",
+      "alias": "DET",
+      "record": "15-10",
+      "movement": 2,
+      "conference": "East",
+      "division": "Central",
+      "wins": 15,
+      "losses": 10,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "BKN",
+          "home": true,
+          "result": "L",
+          "score": "106-108"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "IND",
+          "home": false,
+          "result": "L",
+          "score": "108-122"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "PHI",
+          "home": false,
+          "result": "W",
+          "score": "110-93"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "BOS",
+          "home": true,
+          "result": "L",
+          "score": "103-117"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "MEM",
+          "home": true,
+          "result": "W",
+          "score": "97-89"
+        }
+      ],
+      "last_five_record": "2-3",
+      "key_players": [
+        "Cade Cunningham",
+        "Ausar Thompson"
+      ],
+      "stat_note": "Cade Cunningham 24.2 PPG · Ausar Thompson 8.3 RPG · Cade Cunningham 8.3 APG",
+      "injury_watch": "Cade Cunningham (knee tendinopathy), Jalen Duren (hamstring and ankle), Paul Reed (ankle) out Dec. 14.",
+      "image": "4dk-power-10-pistons.jpeg",
+      "headline": "Detroit's win at Philadelphia followed by losses to Indiana and Brooklyn tells the story of a team whose defense can keep it in a game but whose offensive hierarchy is unsettled without Cunningham.",
+      "analysis": "Detroit's win at Philadelphia followed by losses to Indiana and Brooklyn tells the story of a team whose defense can keep it in a game but whose offensive hierarchy is unsettled without Cunningham. Losing Duren makes that harder because an interior finisher and offensive rebounder can turn a poor first shot into a useful second opportunity. Ausar Thompson's rebounding and connective play remain valuable, but asking him to manufacture everything is a different proposition from asking him to capitalize on a Cade-created advantage. The two-point loss to Brooklyn is exactly the sort of game a team hoping for home-court positioning needs to find a way to win. We have Detroit ninth, ahead of Atlanta on the editorial board, without treating the tie in the East as settled. We want the Pistons to defend their floor balance after misses, then see how the offense changes once its lead creator is available. Cade's MVP case can reopen, but the availability question comes first.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-10",
+      "point_diff": null,
+      "leaders": {
+        "points": "cadecunningham",
+        "rebounds": "ausarthompson",
+        "assists": "cadecunningham"
+      },
+      "availability": "Cade Cunningham (knee tendinopathy), Jalen Duren (hamstring and ankle), Paul Reed (ankle) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "BKN",
+          "home": true,
+          "result": "L",
+          "score": "106-108"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "IND",
+          "home": false,
+          "result": "L",
+          "score": "108-122"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "PHI",
+          "home": false,
+          "result": "W",
+          "score": "110-93"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "BOS",
+          "home": true,
+          "result": "L",
+          "score": "103-117"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "MEM",
+          "home": true,
+          "result": "W",
+          "score": "97-89"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "previous_rank": 9,
+      "name": "Atlanta Hawks",
+      "alias": "ATL",
+      "record": "15-10",
+      "movement": -1,
+      "conference": "East",
+      "division": "Southeast",
+      "wins": 15,
+      "losses": 10,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "PHX",
+          "home": false,
+          "result": "L",
+          "score": "106-124"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "POR",
+          "home": false,
+          "result": "W",
+          "score": "121-114"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "BOS",
+          "home": true,
+          "result": "L",
+          "score": "97-111"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "PHI",
+          "home": true,
+          "result": "W",
+          "score": "107-98"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "IND",
+          "home": true,
+          "result": "L",
+          "score": "119-127"
+        }
+      ],
+      "last_five_record": "2-3",
+      "key_players": [
+        "Nickeil Alexander-Walker",
+        "Jalen Johnson"
+      ],
+      "stat_note": "Nickeil Alexander-Walker 20.3 PPG · Jalen Johnson 8.9 RPG · Jalen Johnson 6.2 APG",
+      "injury_watch": "Jalen Johnson (ankle), CJ McCollum (calf) out Dec. 14.",
+      "image": "4dk-power-16-hawks.jpeg",
+      "headline": "Atlanta is still a dangerous Eastern matchup, but the Cup semifinal loss to Boston and the 124–106 defeat at Phoenix showed the distance between threat and proven favorite.",
+      "analysis": "Atlanta is still a dangerous Eastern matchup, but the Cup semifinal loss to Boston and the 124–106 defeat at Phoenix showed the distance between threat and proven favorite. The Hawks can look especially difficult when Johnson pushes off a rebound and the wings make an early decision before the defense has found its assignments. Nickeil Alexander-Walker gives the offense a legitimate alternate scorer, while Dyson Daniels' ability to impact different phases of the game helps connect lineups. Without Johnson, we want to see Atlanta manufacture an advantage through movement rather than wait for a guard to beat a set defense. The Portland win is useful evidence that they're capable of responding. What matters next is consistency against teams that don't allow the game to open up in transition. Our projection is a genuine direct-playoff contender with upside beyond this ranking; it is not a guarantee that the Hawks will finish ahead of the other teams tied in their part of the East.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-16",
+      "point_diff": null,
+      "leaders": {
+        "points": "nickeilalexanderwalker",
+        "rebounds": "jalenjohnson",
+        "assists": "jalenjohnson"
+      },
+      "availability": "Jalen Johnson (ankle), CJ McCollum (calf) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "PHX",
+          "home": false,
+          "result": "L",
+          "score": "106-124"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "POR",
+          "home": false,
+          "result": "W",
+          "score": "121-114"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "BOS",
+          "home": true,
+          "result": "L",
+          "score": "97-111"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "PHI",
+          "home": true,
+          "result": "W",
+          "score": "107-98"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "IND",
+          "home": true,
+          "result": "L",
+          "score": "119-127"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "previous_rank": 13,
+      "name": "Golden State Warriors",
+      "alias": "GSW",
+      "record": "14-11",
+      "movement": 2,
+      "conference": "West",
+      "division": "Pacific",
+      "wins": 14,
+      "losses": 11,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "MEM",
+          "home": false,
+          "result": "L",
+          "score": "129-135"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "CLE",
+          "home": false,
+          "result": "W",
+          "score": "116-106"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "DEN",
+          "home": true,
+          "result": "W",
+          "score": "142-117"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "NOP",
+          "home": false,
+          "result": "W",
+          "score": "120-119"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "UTA",
+          "home": true,
+          "result": "L",
+          "score": "110-114"
+        }
+      ],
+      "last_five_record": "3-2",
+      "key_players": [
+        "Stephen Curry",
+        "Yaxel Lendeborg",
+        "Draymond Green"
+      ],
+      "stat_note": "Stephen Curry 29.4 PPG · Yaxel Lendeborg 7.6 RPG · Draymond Green 6 APG",
+      "injury_watch": "Jimmy Butler (ACL repair), Moses Moody (patellar tendon repair) out; Green available Dec. 14.",
+      "image": "4dk-power-17-warriors.jpeg",
+      "headline": "Golden State put together wins over New Orleans, Denver and Cleveland before losing a high-scoring game at Memphis.",
+      "analysis": "Golden State put together wins over New Orleans, Denver and Cleveland before losing a high-scoring game at Memphis. Curry is still the player who makes an otherwise ordinary action feel like a crisis for the defense, and Lendeborg's emergence means the Warriors can be less dependent on the normal outcome of a Curry screen. His rebounding and passing make him more than a target in the corner. The 142 points against Denver are a tantalizing glimpse of their ceiling, but allowing 135 at Memphis is a caution against equating offensive fireworks with playoff readiness. We want to see defensive stops after a made basket, especially when opponents have the personnel to attack the paint without overcommitting to chasing Curry. Draymond Green's organizing role is central to that adjustment. Golden State's upward movement reflects confidence in the offense's adaptability; the next step is showing that the team can hold an advantage when it can't simply outscore the opponent.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-17",
+      "point_diff": null,
+      "leaders": {
+        "points": "stephencurry",
+        "rebounds": "yaxellendeborg",
+        "assists": "draymondgreen"
+      },
+      "availability": "Jimmy Butler (ACL repair), Moses Moody (patellar tendon repair) out; Green available Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "MEM",
+          "home": false,
+          "result": "L",
+          "score": "129-135"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "CLE",
+          "home": false,
+          "result": "W",
+          "score": "116-106"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "DEN",
+          "home": true,
+          "result": "W",
+          "score": "142-117"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "NOP",
+          "home": false,
+          "result": "W",
+          "score": "120-119"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "UTA",
+          "home": true,
+          "result": "L",
+          "score": "110-114"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "previous_rank": 12,
+      "name": "Denver Nuggets",
+      "alias": "DEN",
+      "record": "13-10",
+      "movement": 0,
+      "conference": "West",
+      "division": "Northwest",
+      "wins": 13,
+      "losses": 10,
+      "last_five": [
+        {
+          "date": "2026-12-12",
+          "opponent": "UTA",
+          "home": false,
+          "result": "W",
+          "score": "137-123"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "GSW",
+          "home": false,
+          "result": "L",
+          "score": "117-142"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "SAC",
+          "home": true,
+          "result": "W",
+          "score": "115-102"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "PHI",
+          "home": false,
+          "result": "L",
+          "score": "103-119"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "DET",
+          "result": "L",
+          "score": "99-112",
+          "home": false
+        }
+      ],
+      "last_five_record": "2-3",
+      "key_players": [
+        "Jamal Murray",
+        "Nikola Jokic"
+      ],
+      "stat_note": "Jamal Murray 25.9 PPG · Nikola Jokic 10.7 RPG · Nikola Jokic 8.9 APG",
+      "injury_watch": "Spencer Jones out (thumb sprain) on Dec. 15 report.",
+      "image": "4dk-power-09-nuggets.jpeg",
+      "headline": "Denver's 137–123 win in Utah was the right offensive response to surrendering 142 to Golden State.",
+      "analysis": "Denver's 137–123 win in Utah was the right offensive response to surrendering 142 to Golden State. Jokić and Murray remain the core of an offense that can produce against different schemes, but those two games show the limits of analyzing Denver exclusively through the scoring column. Our biggest question is whether a lineup can stay stable defensively after forcing an opponent to make its second or third decision. If the Nuggets overhelp, opponents can cycle the ball until the next closeout is late; if they stay home, the first defender has to hold up. Jokić can rescue a poor offensive possession with his vision, but no one should expect him to solve every defensive mistake. We want Denver's complementary players to provide clean spacing and decisive closeouts so the stars are not always repairing the possession. No change at No. 12 is a statement that we're waiting for a fuller week of two-way execution, not a judgment against Jokić's individual excellence.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-9",
+      "point_diff": null,
+      "leaders": {
+        "points": "jamalmurray",
+        "rebounds": "nikolajokic",
+        "assists": "nikolajokic"
+      },
+      "availability": "Spencer Jones out (thumb sprain) on Dec. 15 report.",
+      "last_five_games": [
+        {
+          "date": "2026-12-12",
+          "opponent": "UTA",
+          "home": false,
+          "result": "W",
+          "score": "137-123"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "GSW",
+          "home": false,
+          "result": "L",
+          "score": "117-142"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "SAC",
+          "home": true,
+          "result": "W",
+          "score": "115-102"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "PHI",
+          "home": false,
+          "result": "L",
+          "score": "103-119"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "DET",
+          "result": "L",
+          "score": "99-112",
+          "home": false
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "previous_rank": 14,
+      "name": "Dallas Mavericks",
+      "alias": "DAL",
+      "record": "14-10",
+      "movement": 1,
+      "conference": "West",
+      "division": "Southwest",
+      "wins": 14,
+      "losses": 10,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "MIL",
+          "home": true,
+          "result": "W",
+          "score": "119-104"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "POR",
+          "home": true,
+          "result": "W",
+          "score": "129-95"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "SAS",
+          "home": true,
+          "result": "L",
+          "score": "122-129"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "ORL",
+          "home": true,
+          "result": "L",
+          "score": "96-104"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "BOS",
+          "result": "L",
+          "score": "101-125",
+          "home": true
+        }
+      ],
+      "last_five_record": "2-3",
+      "key_players": [
+        "Cooper Flagg",
+        "P.J. Washington"
+      ],
+      "stat_note": "Cooper Flagg 25.7 PPG · P.J. Washington 6.7 RPG · Cooper Flagg 7.2 APG",
+      "injury_watch": "Kyrie Irving out (thumb splint), Dereck Lively II out (foot surgery) Dec. 14.",
+      "image": "4dk-power-19-mavericks.jpeg",
+      "headline": "Dallas answered three losses with a 129–95 win against Portland and a 119–104 win over Milwaukee.",
+      "analysis": "Dallas answered three losses with a 129–95 win against Portland and a 119–104 win over Milwaukee. Flagg's 35 points, seven rebounds and 11 assists against the Bucks are the clearest expression of why we moved him into our MVP board. He is becoming a player who can tell his teammates where the next advantage is, rather than only finish the one supplied to him. That matters with Irving and Lively unavailable. P.J. Washington's rebounding gives Dallas another way to complete possessions, and the team's young players can grow by making decisions within a recognizable system. We would like to see Flagg dictate tempo when the game is close instead of relying on open-floor chaos. The opponents in those recent wins were not the league's strongest, so Dallas needs to demonstrate that its new offensive balance travels against an organized defense. We like the direction and believe a direct playoff position is realistic if the progress continues.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-19",
+      "point_diff": null,
+      "leaders": {
+        "points": "cooperflagg",
+        "rebounds": "pjwashington",
+        "assists": "cooperflagg"
+      },
+      "availability": "Kyrie Irving out (thumb splint), Dereck Lively II out (foot surgery) Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "MIL",
+          "home": true,
+          "result": "W",
+          "score": "119-104"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "POR",
+          "home": true,
+          "result": "W",
+          "score": "129-95"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "SAS",
+          "home": true,
+          "result": "L",
+          "score": "122-129"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "ORL",
+          "home": true,
+          "result": "L",
+          "score": "96-104"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "BOS",
+          "result": "L",
+          "score": "101-125",
+          "home": true
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "previous_rank": 15,
+      "name": "Orlando Magic",
+      "alias": "ORL",
+      "record": "13-11",
+      "movement": 1,
+      "conference": "East",
+      "division": "Southeast",
+      "wins": 13,
+      "losses": 11,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "PHI",
+          "home": true,
+          "result": "W",
+          "score": "133-101"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "PHI",
+          "home": false,
+          "result": "W",
+          "score": "118-100"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "CHI",
+          "home": true,
+          "result": "L",
+          "score": "101-106"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "CLE",
+          "home": false,
+          "result": "W",
+          "score": "118-105"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "DAL",
+          "home": false,
+          "result": "W",
+          "score": "104-96"
+        }
+      ],
+      "last_five_record": "4-1",
+      "key_players": [
+        "Franz Wagner",
+        "Wendell Carter Jr."
+      ],
+      "stat_note": "Franz Wagner 24.7 PPG · Wendell Carter Jr. 8.8 RPG · Franz Wagner 7.7 APG",
+      "injury_watch": "Franz Wagner (ankle), Paolo Banchero (high ankle sprain), Jonathan Isaac (knee management) out Dec. 14.",
+      "image": "4dk-power-14-magic.jpeg",
+      "headline": "Orlando's paired victories over Philadelphia, 118–100 and 133–101, are particularly impressive because the Magic were without both Wagner and Banchero for the latter game.",
+      "analysis": "Orlando's paired victories over Philadelphia, 118–100 and 133–101, are particularly impressive because the Magic were without both Wagner and Banchero for the latter game. That is the type of collective result we want to reward when discussing a team whose offensive identity normally depends on its big creators. Desmond Bane's scoring and Anthony Black's ability to organize possessions increase the number of routes Orlando has into a good shot. The defense matters just as much: if the Magic can force a miss without giving away the offensive rebound, they do not need a spectacular individual possession every time down. Wagner's season-level playmaking remains one of the best reasons to take the group seriously, but his ankle status makes it premature to forecast a particular returning lineup. We want Orlando to keep this competitive structure during the absences; when the creators return, the team should add options rather than discard what worked. No. 14 acknowledges that momentum without calling two wins a finished product.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-14",
+      "point_diff": null,
+      "leaders": {
+        "points": "franzwagner",
+        "rebounds": "wendellcarterjr",
+        "assists": "franzwagner"
+      },
+      "availability": "Franz Wagner (ankle), Paolo Banchero (high ankle sprain), Jonathan Isaac (knee management) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "PHI",
+          "home": true,
+          "result": "W",
+          "score": "133-101"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "PHI",
+          "home": false,
+          "result": "W",
+          "score": "118-100"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "CHI",
+          "home": true,
+          "result": "L",
+          "score": "101-106"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "CLE",
+          "home": false,
+          "result": "W",
+          "score": "118-105"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "DAL",
+          "home": false,
+          "result": "W",
+          "score": "104-96"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "previous_rank": 8,
+      "name": "Portland Trail Blazers",
+      "alias": "POR",
+      "record": "15-10",
+      "movement": -7,
+      "conference": "West",
+      "division": "Northwest",
+      "wins": 15,
+      "losses": 10,
+      "last_five": [
+        {
+          "date": "2026-12-12",
+          "opponent": "ATL",
+          "home": true,
+          "result": "L",
+          "score": "114-121"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "DAL",
+          "home": false,
+          "result": "L",
+          "score": "95-129"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "MEM",
+          "home": true,
+          "result": "L",
+          "score": "88-102"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "UTA",
+          "home": true,
+          "result": "W",
+          "score": "118-109"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "MIN",
+          "home": true,
+          "result": "L",
+          "score": "104-113"
+        }
+      ],
+      "last_five_record": "1-4",
+      "key_players": [
+        "Deni Avdija",
+        "Donovan Clingan"
+      ],
+      "stat_note": "Deni Avdija 24 PPG · Donovan Clingan 11.2 RPG · Deni Avdija 6.2 APG",
+      "injury_watch": "Jrue Holiday (shoulder), Shaedon Sharpe (meniscus), Hansen Yang (ankle) out; Damian Lillard doubtful (calf) Dec. 15.",
+      "image": "4dk-power-18-blazers.jpeg",
+      "headline": "Portland is our biggest faller because three consecutive losses have exposed how much the Blazers' offensive balance depends on availability.",
+      "analysis": "Portland is our biggest faller because three consecutive losses have exposed how much the Blazers' offensive balance depends on availability. The 129–95 loss to Dallas was particularly rough, followed by a 121–114 defeat against Atlanta. Avdija creates a foundation with his ability to advance the ball, find the next pass and attack a mismatch, yet he is not supposed to carry every difficult possession. Under Micah Nori, the challenge is to link his creation to Lillard's shooting and the rest of the guards without asking the bigs to screen in crowded space. With Lillard doubtful and Holiday out on the December 15 report, we won't project a full-strength lineup as if it exists now. Clingan remains a meaningful rebounding presence. Portland has enough wins to stay in the direct playoff range at this cutoff, but the margin has tightened. We want an offense that maintains its spacing during the non-Avdija minutes and a defense that reduces the opponent's second-chance opportunities.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-18",
+      "point_diff": null,
+      "leaders": {
+        "points": "deniavdija",
+        "rebounds": "donovanclingan",
+        "assists": "deniavdija"
+      },
+      "availability": "Jrue Holiday (shoulder), Shaedon Sharpe (meniscus), Hansen Yang (ankle) out; Damian Lillard doubtful (calf) Dec. 15.",
+      "last_five_games": [
+        {
+          "date": "2026-12-12",
+          "opponent": "ATL",
+          "home": true,
+          "result": "L",
+          "score": "114-121"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "DAL",
+          "home": false,
+          "result": "L",
+          "score": "95-129"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "MEM",
+          "home": true,
+          "result": "L",
+          "score": "88-102"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "UTA",
+          "home": true,
+          "result": "W",
+          "score": "118-109"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "MIN",
+          "home": true,
+          "result": "L",
+          "score": "104-113"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "previous_rank": 16,
+      "name": "New York Knicks",
+      "alias": "NYK",
+      "record": "14-12",
+      "movement": 0,
+      "conference": "East",
+      "division": "Atlantic",
+      "wins": 14,
+      "losses": 12,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "HOU",
+          "home": false,
+          "result": "W",
+          "score": "113-107"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "MIA",
+          "home": false,
+          "result": "L",
+          "score": "98-104"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "CHA",
+          "home": false,
+          "result": "W",
+          "score": "114-103"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "WAS",
+          "home": true,
+          "result": "L",
+          "score": "112-115"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "MIL",
+          "home": false,
+          "result": "L",
+          "score": "103-114"
+        }
+      ],
+      "last_five_record": "2-3",
+      "key_players": [
+        "Jalen Brunson",
+        "Karl-Anthony Towns"
+      ],
+      "stat_note": "Jalen Brunson 25.3 PPG · Karl-Anthony Towns 13.2 RPG · Jalen Brunson 5.9 APG",
+      "injury_watch": "Brunson available (wrist soreness); Miles McBride out (athletic pubalgia), Jordan Clarkson out (foot) Dec. 14.",
+      "image": "4dk-power-02-knicks.jpeg",
+      "headline": "New York's win in Houston is a necessary response to an uneven stretch that featured losses to Washington and Miami.",
+      "analysis": "New York's win in Houston is a necessary response to an uneven stretch that featured losses to Washington and Miami. Karl-Anthony Towns supplied 33 points, 10 rebounds and six assists against the Rockets, and that is the sort of diversified offensive contribution the Knicks need next to Brunson. The best version of New York doesn't make Brunson dribble into a double team and hope someone can rescue the possession. It puts Towns in positions where the defense has to make a difficult choice before the guard reaches the paint. We would like to see the Knicks vary their entry points and use quick ball reversals to stop opponents from loading up. Their record and defensive capacity still support a postseason argument, but consistency is the separating factor between the middle of this board and the top tier. For now we hold New York at sixteen: the Houston win shows the ceiling, not yet the reliable week-to-week floor.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-2",
+      "point_diff": null,
+      "leaders": {
+        "points": "jalenbrunson",
+        "rebounds": "karlanthonytowns",
+        "assists": "jalenbrunson"
+      },
+      "availability": "Brunson available (wrist soreness); Miles McBride out (athletic pubalgia), Jordan Clarkson out (foot) Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "HOU",
+          "home": false,
+          "result": "W",
+          "score": "113-107"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "MIA",
+          "home": false,
+          "result": "L",
+          "score": "98-104"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "CHA",
+          "home": false,
+          "result": "W",
+          "score": "114-103"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "WAS",
+          "home": true,
+          "result": "L",
+          "score": "112-115"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "MIL",
+          "home": false,
+          "result": "L",
+          "score": "103-114"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "previous_rank": 17,
+      "name": "Oklahoma City Thunder",
+      "alias": "OKC",
+      "record": "13-12",
+      "movement": 0,
+      "conference": "West",
+      "division": "Northwest",
+      "wins": 13,
+      "losses": 12,
+      "last_five": [
+        {
+          "date": "2026-12-13",
+          "opponent": "TOR",
+          "home": true,
+          "result": "W",
+          "score": "116-110"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "PHX",
+          "home": false,
+          "result": "W",
+          "score": "123-104"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "LAL",
+          "home": true,
+          "result": "L",
+          "score": "113-117"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "BKN",
+          "home": true,
+          "result": "L",
+          "score": "111-119"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "BKN",
+          "result": "W",
+          "score": "109-101",
+          "home": false
+        }
+      ],
+      "last_five_record": "3-2",
+      "key_players": [
+        "Shai Gilgeous-Alexander",
+        "Isaiah Hartenstein"
+      ],
+      "stat_note": "Shai Gilgeous-Alexander 31.3 PPG · Isaiah Hartenstein 11.1 RPG · Shai Gilgeous-Alexander 5.2 APG",
+      "injury_watch": "Hartenstein (back), Chet Holmgren (knee recovery), Cason Wallace (shoulder surgery), Jalen Williams (ankle surgery) out Dec. 13.",
+      "image": "4dk-power-01-okc.jpeg",
+      "headline": "Oklahoma City's two wins over Phoenix and Toronto are the beginning of a response, not proof that the problems have disappeared.",
+      "analysis": "Oklahoma City's two wins over Phoenix and Toronto are the beginning of a response, not proof that the problems have disappeared. SGA still produces at an elite level, but with four major rotation pieces out, the team has fewer ways to punish an opponent for loading its defense toward him. Aday Mara is an encouraging frontcourt option, particularly as a finisher and rebounder, and Ajay Mitchell offers another creator. We want Oklahoma City to find stable defensive pairings that can protect the rim without conceding the perimeter when a help defender steps in. On offense, quick passes before Shai receives the ball can make the consequent attack more valuable than a series of isolated possessions. The current record keeps the Thunder in the play-in range; our assessment of their ceiling is substantially higher if their roster becomes healthier. We are not assigning return dates to any injured player. At No. 17, this is a ranking of present evidence, not of the full roster in theory.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-1",
+      "point_diff": null,
+      "leaders": {
+        "points": "shaigilgeousalexander",
+        "rebounds": "isaiahhartenstein",
+        "assists": "shaigilgeousalexander"
+      },
+      "availability": "Hartenstein (back), Chet Holmgren (knee recovery), Cason Wallace (shoulder surgery), Jalen Williams (ankle surgery) out Dec. 13.",
+      "last_five_games": [
+        {
+          "date": "2026-12-13",
+          "opponent": "TOR",
+          "home": true,
+          "result": "W",
+          "score": "116-110"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "PHX",
+          "home": false,
+          "result": "W",
+          "score": "123-104"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "LAL",
+          "home": true,
+          "result": "L",
+          "score": "113-117"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "BKN",
+          "home": true,
+          "result": "L",
+          "score": "111-119"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "BKN",
+          "result": "W",
+          "score": "109-101",
+          "home": false
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "previous_rank": 18,
+      "name": "Toronto Raptors",
+      "alias": "TOR",
+      "record": "10-15",
+      "movement": 0,
+      "conference": "East",
+      "division": "Atlantic",
+      "wins": 10,
+      "losses": 15,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "CHA",
+          "home": false,
+          "result": "L",
+          "score": "99-110"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "OKC",
+          "home": false,
+          "result": "L",
+          "score": "110-116"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "MIL",
+          "home": false,
+          "result": "W",
+          "score": "130-119"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "CHA",
+          "home": true,
+          "result": "W",
+          "score": "117-111"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "SAS",
+          "home": false,
+          "result": "L",
+          "score": "109-120"
+        }
+      ],
+      "last_five_record": "2-3",
+      "key_players": [
+        "Scottie Barnes",
+        "Jakob Poeltl",
+        "Immanuel Quickley"
+      ],
+      "stat_note": "Scottie Barnes 28.7 PPG · Jakob Poeltl 7.5 RPG · Immanuel Quickley 7.3 APG",
+      "injury_watch": "RJ Barrett (hamstring), Collin Murray-Boyles (shin), Trayce Jackson-Davis (ankle) out Dec. 14.",
+      "image": "4dk-power-12-raptors.jpeg",
+      "headline": "Toronto's two losses to Oklahoma City and Charlotte interrupt a stretch in which Barnes' leap had become one of our favorite stories.",
+      "analysis": "Toronto's two losses to Oklahoma City and Charlotte interrupt a stretch in which Barnes' leap had become one of our favorite stories. His scoring and all-around contributions mean defenses have to prepare for him in several locations, rather than simply designate one wing defender. Yet the Raptors still need to turn his pressure into shots for players beyond the first outlet. Quickley's distribution and Poeltl's screening and work on the glass should help Toronto make that second action more dangerous. We especially want to see better shot quality on possessions when Barnes begins away from the ball. Two useful creators should mean a defense cannot protect one side of the floor and relax on the other. The 99-point outing in Charlotte showed why total team control is not yet on the level of Barnes' individual production. Toronto remains in the open middle of the East, and we will assess its playoff chances by the quality of the non-Barnes minutes.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-12",
+      "point_diff": null,
+      "leaders": {
+        "points": "scottiebarnes",
+        "rebounds": "jakobpoeltl",
+        "assists": "immanuelquickley"
+      },
+      "availability": "RJ Barrett (hamstring), Collin Murray-Boyles (shin), Trayce Jackson-Davis (ankle) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "CHA",
+          "home": false,
+          "result": "L",
+          "score": "99-110"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "OKC",
+          "home": false,
+          "result": "L",
+          "score": "110-116"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "MIL",
+          "home": false,
+          "result": "W",
+          "score": "130-119"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "CHA",
+          "home": true,
+          "result": "W",
+          "score": "117-111"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "SAS",
+          "home": false,
+          "result": "L",
+          "score": "109-120"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "previous_rank": 21,
+      "name": "Indiana Pacers",
+      "alias": "IND",
+      "record": "10-15",
+      "movement": 2,
+      "conference": "East",
+      "division": "Central",
+      "wins": 10,
+      "losses": 15,
+      "last_five": [
+        {
+          "date": "2026-12-13",
+          "opponent": "DET",
+          "home": true,
+          "result": "W",
+          "score": "122-108"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "WAS",
+          "home": false,
+          "result": "L",
+          "score": "105-106"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "MIA",
+          "home": true,
+          "result": "W",
+          "score": "138-110"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "ATL",
+          "home": false,
+          "result": "W",
+          "score": "127-119"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "CLE",
+          "home": false,
+          "result": "W",
+          "score": "124-107"
+        }
+      ],
+      "last_five_record": "4-1",
+      "key_players": [
+        "Pascal Siakam",
+        "Ivica Zubac",
+        "Andrew Nembhard"
+      ],
+      "stat_note": "Pascal Siakam 22.4 PPG · Ivica Zubac 10.3 RPG · Andrew Nembhard 7.4 APG",
+      "injury_watch": "Haliburton out Dec. 13 (calf tightness); Ben Sheppard out (meniscus surgery).",
+      "image": "4dk-power-15-pacers.jpeg",
+      "headline": "Indiana is rising because the 122–108 win against Detroit followed an encouraging recent stretch, even with Haliburton again sidelined.",
+      "analysis": "Indiana is rising because the 122–108 win against Detroit followed an encouraging recent stretch, even with Haliburton again sidelined. The Pacers have to be careful not to make their recovery dependent on an exact return timetable for one player. Siakam can create at his own pace, Nembhard can organize a possession and Zubac can give both guards a dependable screen-and-roll target. We think those pieces are useful precisely because they can establish a floor before Haliburton's passing and pace are available again. The one-point loss in Washington is a reminder that Indiana cannot simply write off close games against lower-ranked teams. Our next test is the quality of defensive possessions after the Pacers play fast: early offense is valuable only if the group gets back and protects its own basket. At nineteen, there is real momentum, and a healthy Haliburton would create upside. Until he's cleared, we'll keep his projected impact separate from the established record.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-15",
+      "point_diff": null,
+      "leaders": {
+        "points": "pascalsiakam",
+        "rebounds": "ivicazubac",
+        "assists": "andrewnembhard"
+      },
+      "availability": "Haliburton out Dec. 13 (calf tightness); Ben Sheppard out (meniscus surgery).",
+      "last_five_games": [
+        {
+          "date": "2026-12-13",
+          "opponent": "DET",
+          "home": true,
+          "result": "W",
+          "score": "122-108"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "WAS",
+          "home": false,
+          "result": "L",
+          "score": "105-106"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "MIA",
+          "home": true,
+          "result": "W",
+          "score": "138-110"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "ATL",
+          "home": false,
+          "result": "W",
+          "score": "127-119"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "CLE",
+          "home": false,
+          "result": "W",
+          "score": "124-107"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "previous_rank": 23,
+      "name": "Chicago Bulls",
+      "alias": "CHI",
+      "record": "10-15",
+      "movement": 3,
+      "conference": "East",
+      "division": "Central",
+      "wins": 10,
+      "losses": 15,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "MIA",
+          "home": true,
+          "result": "L",
+          "score": "120-125"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "HOU",
+          "home": true,
+          "result": "W",
+          "score": "115-107"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "ORL",
+          "home": false,
+          "result": "W",
+          "score": "106-101"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "BKN",
+          "home": true,
+          "result": "L",
+          "score": "91-118"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "CLE",
+          "home": true,
+          "result": "L",
+          "score": "104-116"
+        }
+      ],
+      "last_five_record": "2-3",
+      "key_players": [
+        "Norman Powell",
+        "Jalen Smith",
+        "Josh Giddey"
+      ],
+      "stat_note": "Norman Powell 21.3 PPG · Jalen Smith 7.6 RPG · Josh Giddey 8.9 APG",
+      "injury_watch": "Caleb Wilson out (right hand fracture); Leonard Miller out (illness) Dec. 14.",
+      "image": "4dk-power-22-bulls.jpeg",
+      "headline": "Chicago earned a move upward by beating Orlando and Houston and then making Miami work for its 125–120 win.",
+      "analysis": "Chicago earned a move upward by beating Orlando and Houston and then making Miami work for its 125–120 win. The Bulls have shown they can generate offense through Giddey's passing and Powell's scoring, and Jalen Smith's rebounding offers a way to keep the defense from turning every missed shot into a transition opportunity. But their defensive numbers remain the great obstacle. We want Chicago to make the initial ball handler work without requiring somebody else to abandon a dangerous shooter. Wilson's absence deprives the team of a young two-way option, so this is also a chance to evaluate which combinations can function without him. The 118–91 loss to Brooklyn remains relevant evidence that the offense is not immune to stagnation. Chicago has a plausible route to play-in contention because of the crowded East, but we do not think a handful of wins resolves the structural mistakes. The target this week is making routine stops against an opponent that has time to run its half-court offense.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-22",
+      "point_diff": null,
+      "leaders": {
+        "points": "normanpowell",
+        "rebounds": "jalensmith",
+        "assists": "joshgiddey"
+      },
+      "availability": "Caleb Wilson out (right hand fracture); Leonard Miller out (illness) Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "MIA",
+          "home": true,
+          "result": "L",
+          "score": "120-125"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "HOU",
+          "home": true,
+          "result": "W",
+          "score": "115-107"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "ORL",
+          "home": false,
+          "result": "W",
+          "score": "106-101"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "BKN",
+          "home": true,
+          "result": "L",
+          "score": "91-118"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "CLE",
+          "home": true,
+          "result": "L",
+          "score": "104-116"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "previous_rank": 19,
+      "name": "Cleveland Cavaliers",
+      "alias": "CLE",
+      "record": "10-15",
+      "movement": -2,
+      "conference": "East",
+      "division": "Central",
+      "wins": 10,
+      "losses": 15,
+      "last_five": [
+        {
+          "date": "2026-12-12",
+          "opponent": "GSW",
+          "home": true,
+          "result": "L",
+          "score": "106-116"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "MIA",
+          "home": false,
+          "result": "L",
+          "score": "89-139"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "ORL",
+          "home": true,
+          "result": "L",
+          "score": "105-118"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "CHI",
+          "home": false,
+          "result": "W",
+          "score": "116-104"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "IND",
+          "home": true,
+          "result": "L",
+          "score": "107-124"
+        }
+      ],
+      "last_five_record": "1-4",
+      "key_players": [
+        "Donovan Mitchell",
+        "Jarrett Allen",
+        "James Harden"
+      ],
+      "stat_note": "Donovan Mitchell 25.6 PPG · Jarrett Allen 8.3 RPG · James Harden 6.3 APG",
+      "injury_watch": "Nae’Qwan Tomlin out (back stress reaction) on Dec. 15 report.",
+      "image": "4dk-power-08-cavaliers.jpeg",
+      "headline": "Cleveland's 50-point loss at Miami was a red flag for a team with an established collection of creators and interior defenders.",
+      "analysis": "Cleveland's 50-point loss at Miami was a red flag for a team with an established collection of creators and interior defenders. The subsequent 116–106 loss to Golden State showed that one bad day had not immediately become the start of a turnaround. Mitchell and Harden are capable of organizing scoring possessions; Allen and Mobley supply the size to make the defensive plan work. We want the Cavaliers to get more coordinated about when the second defender commits to the ball and who covers the vacated space. That is more urgent than simply asking Mitchell to increase his scoring load. Rookie Meleek Thomas offers a useful shooting and defensive wrinkle, but young contributors should be reinforcing a coherent team plan rather than providing emergency repairs for it. Cleveland is grouped with several teams fighting for the bottom of the play-in range. We see a path back, but it requires consistent effort and a recognizable system on both ends, not just a reputation built on talented names.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-8",
+      "point_diff": null,
+      "leaders": {
+        "points": "donovanmitchell",
+        "rebounds": "jarrettallen",
+        "assists": "jamesharden"
+      },
+      "availability": "Nae’Qwan Tomlin out (back stress reaction) on Dec. 15 report.",
+      "last_five_games": [
+        {
+          "date": "2026-12-12",
+          "opponent": "GSW",
+          "home": true,
+          "result": "L",
+          "score": "106-116"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "MIA",
+          "home": false,
+          "result": "L",
+          "score": "89-139"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "ORL",
+          "home": true,
+          "result": "L",
+          "score": "105-118"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "CHI",
+          "home": false,
+          "result": "W",
+          "score": "116-104"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "IND",
+          "home": true,
+          "result": "L",
+          "score": "107-124"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "previous_rank": 20,
+      "name": "Phoenix Suns",
+      "alias": "PHX",
+      "record": "11-14",
+      "movement": -2,
+      "conference": "West",
+      "division": "Pacific",
+      "wins": 11,
+      "losses": 14,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "ATL",
+          "home": true,
+          "result": "W",
+          "score": "124-106"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "MIN",
+          "home": true,
+          "result": "L",
+          "score": "119-131"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "OKC",
+          "home": true,
+          "result": "L",
+          "score": "104-123"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "HOU",
+          "home": false,
+          "result": "L",
+          "score": "110-121"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "SAC",
+          "home": true,
+          "result": "W",
+          "score": "116-101"
+        }
+      ],
+      "last_five_record": "2-3",
+      "key_players": [
+        "Devin Booker",
+        "Miles Bridges"
+      ],
+      "stat_note": "Devin Booker 24.8 PPG · Miles Bridges 6.9 RPG · Devin Booker 5 APG",
+      "injury_watch": "Mark Williams out (shoulder surgery), Luke Kennard out (neck/upper-back sprain) Dec. 14.",
+      "image": "4dk-power-20-suns.jpeg",
+      "headline": "Phoenix responded to three consecutive losses by beating Atlanta 124–106.",
+      "analysis": "Phoenix responded to three consecutive losses by beating Atlanta 124–106. Booker is still the primary reason this team can enter a half court and expect to manufacture a good look, but the recent games against Houston, Oklahoma City and Minnesota are a warning about relying on that ability across an entire schedule. Dejounte Murray's acquisition gives the Suns another potential organizer; the challenge is to turn multiple handlers into more purposeful early actions instead of longer possessions with the same ending. Miles Bridges' rebounding and the frontcourt's ability to finish at the rim matter to the balance of those lineups while Williams sits. We want the Suns to sustain their defensive intensity when the offense stalls rather than spend each quarter trying to erase an avoidable deficit. A return to play-in range is possible, but the gap to Oklahoma City makes every run of losses expensive. We move Phoenix down because this week's overall evidence still trails the more encouraging individual win over Atlanta.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-20",
+      "point_diff": null,
+      "leaders": {
+        "points": "devinbooker",
+        "rebounds": "milesbridges",
+        "assists": "devinbooker"
+      },
+      "availability": "Mark Williams out (shoulder surgery), Luke Kennard out (neck/upper-back sprain) Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "ATL",
+          "home": true,
+          "result": "W",
+          "score": "124-106"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "MIN",
+          "home": true,
+          "result": "L",
+          "score": "119-131"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "OKC",
+          "home": true,
+          "result": "L",
+          "score": "104-123"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "HOU",
+          "home": false,
+          "result": "L",
+          "score": "110-121"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "SAC",
+          "home": true,
+          "result": "W",
+          "score": "116-101"
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "previous_rank": 25,
+      "name": "Brooklyn Nets",
+      "alias": "BKN",
+      "record": "9-16",
+      "movement": 2,
+      "conference": "East",
+      "division": "Atlantic",
+      "wins": 9,
+      "losses": 16,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "DET",
+          "home": false,
+          "result": "W",
+          "score": "108-106"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "BOS",
+          "home": true,
+          "result": "L",
+          "score": "105-115"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "NOP",
+          "home": true,
+          "result": "W",
+          "score": "121-116"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "CHI",
+          "home": false,
+          "result": "W",
+          "score": "118-91"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "OKC",
+          "home": false,
+          "result": "W",
+          "score": "119-111"
+        }
+      ],
+      "last_five_record": "4-1",
+      "key_players": [
+        "Julius Randle",
+        "Day'Ron Sharpe"
+      ],
+      "stat_note": "Julius Randle 22.7 PPG · Day'Ron Sharpe 7.8 RPG · Julius Randle 4.4 APG",
+      "injury_watch": "Trey Murphy III (knee management), Nolan Traore (hamstring), Moritz Wagner (knee management) out Dec. 14.",
+      "image": "4dk-power-30-nets.jpeg",
+      "headline": "Brooklyn's 108–106 win at Detroit is part of a four-win last-five stretch, and now the roster itself has changed.",
+      "analysis": "Brooklyn's 108–106 win at Detroit is part of a four-win last-five stretch, and now the roster itself has changed. The Nets acquired Trey Murphy III and Jordan Poole from New Orleans in the Michael Porter Jr. trade. That creates a meaningful question about how the new perimeter pieces fit around Julius Randle and the developing Mikel Brown Jr. We want Brown to retain genuine decision-making opportunities rather than become an observer every time a veteran initiates the offense. Murphy can stretch the weak side when available; Poole brings another source of pull-up threat; Randle can direct traffic from a different spot on the floor. The balance of those actions will matter much more than how many recognizable scorers Brooklyn accumulated. Sharpe's rebounding can support that experimentation. Brooklyn has not earned a playoff projection yet, but its 4–1 segment and new options justify a modest rise. We will judge the transaction through lineup functionality, not the immediate excitement of new names.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-30",
+      "point_diff": null,
+      "leaders": {
+        "points": "juliusrandle",
+        "rebounds": "dayronsharpe",
+        "assists": "juliusrandle"
+      },
+      "availability": "Trey Murphy III (knee management), Nolan Traore (hamstring), Moritz Wagner (knee management) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "DET",
+          "home": false,
+          "result": "W",
+          "score": "108-106"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "BOS",
+          "home": true,
+          "result": "L",
+          "score": "105-115"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "NOP",
+          "home": true,
+          "result": "W",
+          "score": "121-116"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "CHI",
+          "home": false,
+          "result": "W",
+          "score": "118-91"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "OKC",
+          "home": false,
+          "result": "W",
+          "score": "119-111"
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "previous_rank": 22,
+      "name": "Washington Wizards",
+      "alias": "WAS",
+      "record": "9-17",
+      "movement": -2,
+      "conference": "East",
+      "division": "Southeast",
+      "wins": 9,
+      "losses": 17,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "BOS",
+          "home": false,
+          "result": "L",
+          "score": "103-134"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "CHA",
+          "home": true,
+          "result": "L",
+          "score": "90-96"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "IND",
+          "home": true,
+          "result": "W",
+          "score": "106-105"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "NYK",
+          "home": false,
+          "result": "W",
+          "score": "115-112"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "MIA",
+          "home": false,
+          "result": "L",
+          "score": "121-125"
+        }
+      ],
+      "last_five_record": "2-3",
+      "key_players": [
+        "Anthony Davis",
+        "Trae Young"
+      ],
+      "stat_note": "Anthony Davis 24.5 PPG · Anthony Davis 10.9 RPG · Trae Young 8.8 APG",
+      "injury_watch": "Justin Champagnie (foot surgery), Tristan Vukcevic (hip), Jamir Watkins (ACL surgery) out Dec. 14.",
+      "image": "4dk-power-21-wizards.jpeg",
+      "headline": "Washington's one-point win against Indiana and loss to Charlotte were followed by a 31-point defeat to Boston.",
+      "analysis": "Washington's one-point win against Indiana and loss to Charlotte were followed by a 31-point defeat to Boston. That is exactly why we are not ready to draw big conclusions from one dramatic victory by a roster trying to establish a fresh direction. Anthony Davis is the best reason for the Wizards to expect reliable defensive possessions, while Trae Young can create open looks before opponents have settled into their preferred coverage. But Washington must connect that veteran timeline to Dybantsa's development. If every difficult possession ends with one of the established stars making the decision, the young wing has fewer chances to build the skills that might eventually change the franchise's ceiling. If the team forces development at the expense of all competitive structure, that does Davis no favors either. We are watching the coaching transition through that tension; we will not invent a trade or return timetable. A credible plan must improve the defense while giving the young players increasingly consequential offensive responsibilities.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-21",
+      "point_diff": null,
+      "leaders": {
+        "points": "anthonydavis",
+        "rebounds": "anthonydavis",
+        "assists": "traeyoung"
+      },
+      "availability": "Justin Champagnie (foot surgery), Tristan Vukcevic (hip), Jamir Watkins (ACL surgery) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "BOS",
+          "home": false,
+          "result": "L",
+          "score": "103-134"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "CHA",
+          "home": true,
+          "result": "L",
+          "score": "90-96"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "IND",
+          "home": true,
+          "result": "W",
+          "score": "106-105"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "NYK",
+          "home": false,
+          "result": "W",
+          "score": "115-112"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "MIA",
+          "home": false,
+          "result": "L",
+          "score": "121-125"
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "previous_rank": 24,
+      "name": "New Orleans Pelicans",
+      "alias": "NOP",
+      "record": "8-19",
+      "movement": -1,
+      "conference": "West",
+      "division": "Southwest",
+      "wins": 8,
+      "losses": 19,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "LAL",
+          "home": false,
+          "result": "L",
+          "score": "103-111"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "SAC",
+          "home": false,
+          "result": "W",
+          "score": "122-110"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "BKN",
+          "home": false,
+          "result": "L",
+          "score": "116-121"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "GSW",
+          "home": true,
+          "result": "L",
+          "score": "119-120"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "LAL",
+          "home": true,
+          "result": "L",
+          "score": "123-129"
+        }
+      ],
+      "last_five_record": "1-4",
+      "key_players": [
+        "Zion Williamson",
+        "Yves Missi",
+        "Jeremiah Fears"
+      ],
+      "stat_note": "Zion Williamson 23.2 PPG · Yves Missi 8.4 RPG · Jeremiah Fears 5.4 APG",
+      "injury_watch": "Bennedict Mathurin (plantar fasciitis), Karlo Matkovic (Achilles tendinitis) out Dec. 14.",
+      "image": "4dk-power-26-pelicans.jpeg",
+      "headline": "New Orleans' win in Sacramento was followed by a loss to a Luka-less Lakers team, an illustration of why a productive Zion Williamson season is not automatically translating into wins.",
+      "analysis": "New Orleans' win in Sacramento was followed by a loss to a Luka-less Lakers team, an illustration of why a productive Zion Williamson season is not automatically translating into wins. The recent deals bringing Michael Porter Jr., Terance Mann and Jalen Green into the organization alter the offensive calculus. We want the Pelicans to give Zion room to initiate without crowding the short rolls and cuts that could punish an early double team. Porter offers spacing, while Fears can help steer the possession before the defense is comfortable. Missi's rebounding and the young frontcourt will be essential because New Orleans has to end defensive possessions rather than immediately ask Zion to solve another one. We see a coherent theoretical offensive identity here, but the defense still needs substantial improvement. At twenty-five, our concern is the team's week-to-week performance; the trades can change that over time, not retroactively. The next test is whether the new group can establish disciplined spacing and floor balance together.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-26",
+      "point_diff": null,
+      "leaders": {
+        "points": "zionwilliamson",
+        "rebounds": "yvesmissi",
+        "assists": "jeremiahfears"
+      },
+      "availability": "Bennedict Mathurin (plantar fasciitis), Karlo Matkovic (Achilles tendinitis) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "LAL",
+          "home": false,
+          "result": "L",
+          "score": "103-111"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "SAC",
+          "home": false,
+          "result": "W",
+          "score": "122-110"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "BKN",
+          "home": false,
+          "result": "L",
+          "score": "116-121"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "GSW",
+          "home": true,
+          "result": "L",
+          "score": "119-120"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "LAL",
+          "home": true,
+          "result": "L",
+          "score": "123-129"
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "previous_rank": 26,
+      "name": "Utah Jazz",
+      "alias": "UTA",
+      "record": "7-20",
+      "movement": 0,
+      "conference": "West",
+      "division": "Northwest",
+      "wins": 7,
+      "losses": 20,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "MIN",
+          "home": true,
+          "result": "L",
+          "score": "115-119"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "DEN",
+          "home": true,
+          "result": "L",
+          "score": "123-137"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "LAL",
+          "home": false,
+          "result": "W",
+          "score": "120-119"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "MIL",
+          "home": true,
+          "result": "W",
+          "score": "136-109"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "POR",
+          "home": false,
+          "result": "L",
+          "score": "109-118"
+        }
+      ],
+      "last_five_record": "2-3",
+      "key_players": [
+        "Keyonte George",
+        "Jaxson Hayes"
+      ],
+      "stat_note": "Keyonte George 21 PPG · Jaxson Hayes 6.5 RPG · Keyonte George 6.7 APG",
+      "injury_watch": "Josh Green out (ankle); Jaren Jackson Jr. available (MCL injury) Dec. 14.",
+      "image": "4dk-power-23-jazz.jpeg",
+      "headline": "Utah's narrow win against the Lakers and losses to Denver and Minnesota put its progress in context.",
+      "analysis": "Utah's narrow win against the Lakers and losses to Denver and Minnesota put its progress in context. George and Peterson are developing the kinds of scoring and initiation skills that the Jazz need from their young backcourt. The possibility of using Nurkić as a passing hub is attractive because the offense can ask those guards to move into an advantage instead of always creating it themselves from a standing start. We want to see the passes come quickly enough that an opponent can't recover to the next shooter. That still leaves the other half of the game: conceding 137 to Denver and 119 to Minnesota is an illustration of how little a promising offensive stretch means without defensive stops. Hayes' rebounding and Jackson's availability offer ingredients, but the collective coverage needs to be consistent. Utah holds No. 26 because the experimentation is interesting and the results remain insufficient. Development should be measured in better decisions, not simply larger scoring totals.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-23",
+      "point_diff": null,
+      "leaders": {
+        "points": "keyontegeorge",
+        "rebounds": "jaxsonhayes",
+        "assists": "keyontegeorge"
+      },
+      "availability": "Josh Green out (ankle); Jaren Jackson Jr. available (MCL injury) Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "MIN",
+          "home": true,
+          "result": "L",
+          "score": "115-119"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "DEN",
+          "home": true,
+          "result": "L",
+          "score": "123-137"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "LAL",
+          "home": false,
+          "result": "W",
+          "score": "120-119"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "MIL",
+          "home": true,
+          "result": "W",
+          "score": "136-109"
+        },
+        {
+          "date": "2026-12-03",
+          "opponent": "POR",
+          "home": false,
+          "result": "L",
+          "score": "109-118"
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "previous_rank": 27,
+      "name": "Milwaukee Bucks",
+      "alias": "MIL",
+      "record": "5-22",
+      "movement": 0,
+      "conference": "East",
+      "division": "Central",
+      "wins": 5,
+      "losses": 22,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "DAL",
+          "home": false,
+          "result": "L",
+          "score": "104-119"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "MEM",
+          "home": false,
+          "result": "L",
+          "score": "103-136"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "TOR",
+          "home": true,
+          "result": "L",
+          "score": "119-130"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "UTA",
+          "home": false,
+          "result": "L",
+          "score": "109-136"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "NYK",
+          "home": true,
+          "result": "W",
+          "score": "114-103"
+        }
+      ],
+      "last_five_record": "1-4",
+      "key_players": [
+        "Tyler Herro",
+        "Kel'el Ware"
+      ],
+      "stat_note": "Tyler Herro 21.2 PPG · Kel'el Ware 7.7 RPG · Tyler Herro 4.7 APG",
+      "injury_watch": "Myles Turner (MCL sprain), Jaime Jaquez Jr. (ankle), Kyle Kuzma (adductor) out Dec. 14.",
+      "image": "4dk-power-29-bucks.jpeg",
+      "headline": "Four straight defeats leave Milwaukee in the East's basement.",
+      "analysis": "Four straight defeats leave Milwaukee in the East's basement. The loss to Memphis was particularly one-sided, and Dallas followed with another comfortable win. Herro provides the offense with scoring and a source of creation, but the Bucks need to develop a reliable way to get into their sets before a pressured guard has to force a look. Ware's rebounding and Burries' versatility are potential building blocks for a group that is increasingly about identifying its long-term roles. We want the young players to earn minutes through repeatable defensive habits while the offense gives them a chance to make meaningful reads. They should not be judged solely by the score of a game already out of reach. With Turner and other contributors sidelined, narrow lineup evaluation is more useful than pretending this team is near a postseason charge. Until Milwaukee stops giving away easy points, its offensive talent will be chasing deficits rather than dictating the terms of the game.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-29",
+      "point_diff": null,
+      "leaders": {
+        "points": "tylerherro",
+        "rebounds": "kelelware",
+        "assists": "tylerherro"
+      },
+      "availability": "Myles Turner (MCL sprain), Jaime Jaquez Jr. (ankle), Kyle Kuzma (adductor) out Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "DAL",
+          "home": false,
+          "result": "L",
+          "score": "104-119"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "MEM",
+          "home": false,
+          "result": "L",
+          "score": "103-136"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "TOR",
+          "home": true,
+          "result": "L",
+          "score": "119-130"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "UTA",
+          "home": false,
+          "result": "L",
+          "score": "109-136"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "NYK",
+          "home": true,
+          "result": "W",
+          "score": "114-103"
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "previous_rank": 28,
+      "name": "Charlotte Hornets",
+      "alias": "CHA",
+      "record": "7-17",
+      "movement": 0,
+      "conference": "East",
+      "division": "Southeast",
+      "wins": 7,
+      "losses": 17,
+      "last_five": [
+        {
+          "date": "2026-12-14",
+          "opponent": "TOR",
+          "home": true,
+          "result": "W",
+          "score": "110-99"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "WAS",
+          "home": false,
+          "result": "W",
+          "score": "96-90"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "NYK",
+          "home": true,
+          "result": "L",
+          "score": "103-114"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "TOR",
+          "home": false,
+          "result": "L",
+          "score": "111-117"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "BOS",
+          "home": false,
+          "result": "L",
+          "score": "99-105"
+        }
+      ],
+      "last_five_record": "2-3",
+      "key_players": [
+        "Brandon Miller",
+        "Moussa Diabate",
+        "Coby White"
+      ],
+      "stat_note": "Brandon Miller 19.5 PPG · Moussa Diabate 10.7 RPG · Coby White 4.5 APG",
+      "injury_watch": "Kon Knueppel out (hamstring strain) Dec. 14.",
+      "image": "4dk-power-25-hornets.jpeg",
+      "headline": "Charlotte's last two wins against Washington and Toronto gave the Hornets something to build on after three losses.",
+      "analysis": "Charlotte's last two wins against Washington and Toronto gave the Hornets something to build on after three losses. Miller and Coby White offer perimeter scoring, and Diabaté's work on the glass is especially important on a team that can't afford to waste possessions. The win against Toronto was interesting because Charlotte limited the opponent to 99 points rather than needing a spectacular offensive output just to stay close. We want to see whether that defensive intent travels against more accomplished offenses, particularly when an opponent attacks the gaps behind the first defender. Knueppel's absence removes another young shooting option; the remaining players should make the ball change sides before defenders can settle into help positions. Charlotte remains well outside the play-in picture and we are not reading two wins as a major reversal. But there is a meaningful difference between rebuilding while learning how to win games and simply giving young players heavy minutes without a plan. We are looking for the former.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-25",
+      "point_diff": null,
+      "leaders": {
+        "points": "brandonmiller",
+        "rebounds": "moussadiabate",
+        "assists": "cobywhite"
+      },
+      "availability": "Kon Knueppel out (hamstring strain) Dec. 14.",
+      "last_five_games": [
+        {
+          "date": "2026-12-14",
+          "opponent": "TOR",
+          "home": true,
+          "result": "W",
+          "score": "110-99"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "WAS",
+          "home": false,
+          "result": "W",
+          "score": "96-90"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "NYK",
+          "home": true,
+          "result": "L",
+          "score": "103-114"
+        },
+        {
+          "date": "2026-12-07",
+          "opponent": "TOR",
+          "home": false,
+          "result": "L",
+          "score": "111-117"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "BOS",
+          "home": false,
+          "result": "L",
+          "score": "99-105"
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "previous_rank": 29,
+      "name": "LA Clippers",
+      "alias": "LAC",
+      "record": "5-19",
+      "movement": 0,
+      "conference": "West",
+      "division": "Pacific",
+      "wins": 5,
+      "losses": 19,
+      "last_five": [
+        {
+          "date": "2026-12-13",
+          "opponent": "SAS",
+          "home": false,
+          "result": "L",
+          "score": "106-111"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "HOU",
+          "home": true,
+          "result": "L",
+          "score": "113-127"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "MIN",
+          "home": false,
+          "result": "L",
+          "score": "104-105"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "MIN",
+          "home": true,
+          "result": "L",
+          "score": "122-124"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "PHX",
+          "home": false,
+          "result": "W",
+          "score": "104-94"
+        }
+      ],
+      "last_five_record": "1-4",
+      "key_players": [
+        "Darius Garland",
+        "Rui Hachimura"
+      ],
+      "stat_note": "Darius Garland 20.1 PPG · Rui Hachimura 6.3 RPG · Darius Garland 6.8 APG",
+      "injury_watch": "Bradley Beal (knee management), Jordan Miller (rotator cuff surgery) out Dec. 13.",
+      "image": "4dk-power-24-clippers.jpeg",
+      "headline": "The Clippers have lost four consecutive games, yet three of those losses came by margins of five points or less.",
+      "analysis": "The Clippers have lost four consecutive games, yet three of those losses came by margins of five points or less. The overtime defeat to San Antonio showed they can compete with an elite team on a particular night. Garland's playmaking can create useful half-court offense, and Hachimura offers a forward who can capitalize when the defense commits to the ball. Our concern is the difference between being close and actually controlling the critical possessions. A team with a thin margin needs to finish defensive rebounds, avoid rushed shots immediately after getting a stop and give its lead guard more than one available passing angle. Repeated tight losses don't prove an ability to close; that ability has to appear in the results. The Clippers remain one of the West's least productive teams in wins, and they must first stabilize the ordinary stretches of games before we can talk seriously about a sustained rise. We will reward a consistent defensive week more than one heroic finish.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-24",
+      "point_diff": null,
+      "leaders": {
+        "points": "dariusgarland",
+        "rebounds": "ruihachimura",
+        "assists": "dariusgarland"
+      },
+      "availability": "Bradley Beal (knee management), Jordan Miller (rotator cuff surgery) out Dec. 13.",
+      "last_five_games": [
+        {
+          "date": "2026-12-13",
+          "opponent": "SAS",
+          "home": false,
+          "result": "L",
+          "score": "106-111"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "HOU",
+          "home": true,
+          "result": "L",
+          "score": "113-127"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "MIN",
+          "home": false,
+          "result": "L",
+          "score": "104-105"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "MIN",
+          "home": true,
+          "result": "L",
+          "score": "122-124"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "PHX",
+          "home": false,
+          "result": "W",
+          "score": "104-94"
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "previous_rank": 30,
+      "name": "Sacramento Kings",
+      "alias": "SAC",
+      "record": "3-21",
+      "movement": 0,
+      "conference": "West",
+      "division": "Pacific",
+      "wins": 3,
+      "losses": 21,
+      "last_five": [
+        {
+          "date": "2026-12-13",
+          "opponent": "NOP",
+          "home": true,
+          "result": "L",
+          "score": "110-122"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "MIN",
+          "home": true,
+          "result": "W",
+          "score": "109-106"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "DEN",
+          "home": false,
+          "result": "L",
+          "score": "102-115"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "PHX",
+          "home": false,
+          "result": "L",
+          "score": "101-116"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "NOP",
+          "result": "L",
+          "score": "105-113",
+          "home": true
+        }
+      ],
+      "last_five_record": "1-4",
+      "key_players": [
+        "Darius Acuff Jr.",
+        "Domantas Sabonis"
+      ],
+      "stat_note": "Darius Acuff Jr. 25.5 PPG · Domantas Sabonis 12.9 RPG · Darius Acuff Jr. 6.8 APG",
+      "injury_watch": "Keegan Murray (ankle management), Ben Simmons (Achilles repair) out Dec. 13.",
+      "image": "4dk-power-28-kings.jpeg",
+      "headline": "Sacramento's win over Minnesota was an overdue positive moment, but the loss to New Orleans showed how much remains unresolved.",
+      "analysis": "Sacramento's win over Minnesota was an overdue positive moment, but the loss to New Orleans showed how much remains unresolved. Acuff is still our leading rookie because of the responsibility he has handled as a scorer and passer, not because a high-volume line makes a rebuilding offense efficient. Sabonis can help by giving him a dependable outlet and creating opportunities away from the ball. We want the Kings to make future possessions easier for Acuff: screens that force a real decision, wings who fill the vacant space and a second action that does not require him to reset everything. The coaching circumstances make a consistent framework especially important. Sacramento must also stop treating an opponent's miss as the end of its defensive job; finishing the rebound and making a smart first pass are part of that job. At three wins, the near-term objective is reliable habits and meaningful development rather than an unrealistic playoff forecast. Acuff's individual progress can be real at the same time as the team's results remain unacceptable.",
+      "outlook": "",
+      "preseason_essay_url": "nba-power-rankings-2026-27.html#rank-28",
+      "point_diff": null,
+      "leaders": {
+        "points": "dariusacuffjr",
+        "rebounds": "domantassabonis",
+        "assists": "dariusacuffjr"
+      },
+      "availability": "Keegan Murray (ankle management), Ben Simmons (Achilles repair) out Dec. 13.",
+      "last_five_games": [
+        {
+          "date": "2026-12-13",
+          "opponent": "NOP",
+          "home": true,
+          "result": "L",
+          "score": "110-122"
+        },
+        {
+          "date": "2026-12-10",
+          "opponent": "MIN",
+          "home": true,
+          "result": "W",
+          "score": "109-106"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "DEN",
+          "home": false,
+          "result": "L",
+          "score": "102-115"
+        },
+        {
+          "date": "2026-12-02",
+          "opponent": "PHX",
+          "home": false,
+          "result": "L",
+          "score": "101-116"
+        },
+        {
+          "date": "2026-11-30",
+          "opponent": "NOP",
+          "result": "L",
+          "score": "105-113",
+          "home": true
+        }
+      ]
+    }
+  ],
+  "mvp_watch": [
+    {
+      "rank": 1,
+      "previous_rank": 1,
+      "movement": 0,
+      "name": "Victor Wembanyama",
+      "team": "SAS",
+      "analysis": "We keep Wembanyama first because his influence is felt at both ends before we even look at the scoring. San Antonio's offense can use him as a finisher, creator or decoy; defensively, the threat of his reach changes the path of the ball. His 46-point response against the Clippers after the Cup defeat was a timely reminder that Boston's game plan was not a verdict on his ceiling. We want to see him keep making the early read against a crowded paint instead of accepting a difficult turn as the only available option. The gap to Luka is about defensive influence and team success, not a dismissal of Luka's extraordinary scoring. Wemby's ability to make less celebrated teammates better is what separates his campaign for us. The Cup final performance is considered as competitive context, not regular-season statistical production.",
+      "games_played": 24,
+      "season_stats": {
+        "ppg": 32.2,
+        "rpg": 12.4,
+        "apg": 3.3
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "32.2 PPG · 12.4 RPG · 3.3 APG · 24 GP"
+    },
+    {
+      "rank": 2,
+      "previous_rank": 2,
+      "movement": 0,
+      "name": "Luka Doncic",
+      "team": "LAL",
+      "analysis": "Dončić has the league's leading scoring average and is doing far more than simply taking the highest volume of shots. His passing forces the help defender to reveal which of two threats the opponent is willing to concede. When Reaves is another credible creator, the opponent has to defend the second action rather than assume the possession is over once Luka passes. We would like to see the Lakers reduce the amount of energy he spends manufacturing an advantage from scratch and keep creating opportunities for him without the ball. Luka missed the New Orleans game with a calf contusion; that is an availability note, not a forecast of when he will return. The statistical foundation remains extraordinary, and a sustained run of team success alongside his elite creation could make the top of the MVP board a genuine debate.",
+      "games_played": 21,
+      "season_stats": {
+        "ppg": 35.9,
+        "rpg": 6.8,
+        "apg": 7.9
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "35.9 PPG · 6.8 RPG · 7.9 APG · 21 GP"
+    },
+    {
+      "rank": 3,
+      "previous_rank": 3,
+      "movement": 0,
+      "name": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "analysis": "Giannis' scoring on more than 60 percent shooting and his rebounding describe the most visible aspects of his campaign, but Miami's identity is what gives us confidence in his MVP case. He is the player who forces opponents to build a defensive plan around the paint before anybody else has touched the ball. Mitchell and Adebayo can extend the opportunity created by that attention. We are also interested in the late-game possessions where Giannis can screen, move and receive the ball without having to confront a fully formed wall. That is a version of the offense that could withstand difficult playoff matchups. Miami's recent wins have come in very different game environments, and his impact is a major reason we see them as more than a hot team. He stays third with a real path toward the top.",
+      "games_played": 23,
+      "season_stats": {
+        "ppg": 27.9,
+        "rpg": 12.7,
+        "apg": 5.4
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "27.9 PPG · 12.7 RPG · 5.4 APG · 23 GP"
+    },
+    {
+      "rank": 4,
+      "previous_rank": 6,
+      "movement": 2,
+      "name": "Jayson Tatum",
+      "team": "BOS",
+      "analysis": "Tatum climbs two places after leading Boston to the Cup title and receiving the tournament MVP award. His 18 rebounds in the final are a particularly useful counterpoint to the idea that an off shooting night must be an ineffective night. Tatum can organize teammates, create a mismatch and help the defense finish possessions; that combination is more important to us than whether he takes the last shot on every trip. We separate the Cup championship numbers from his regular-season averages, but we do count the tactical evidence in our editorial assessment. Boston's rise in the East makes this a stronger MVP résumé than it was a week ago. Our next test is sustained offensive efficiency and availability: the Celtics have options around him, and his best case is making those options multiply rather than simply carrying the highest usage.",
+      "games_played": 23,
+      "season_stats": {
+        "ppg": 26.7,
+        "rpg": 7.2,
+        "apg": 6.9
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "26.7 PPG · 7.2 RPG · 6.9 APG · 23 GP"
+    },
+    {
+      "rank": 5,
+      "previous_rank": 4,
+      "movement": -1,
+      "name": "Alperen Sengun",
+      "team": "HOU",
+      "analysis": "Şengün remains firmly in the MVP race despite Houston slipping on our team board. His value is the ability to turn an ordinary touch into an advantage without requiring the play to start with the lead guard beating a defender. His passing, scoring and rebounding form a complete offensive framework. The New York game, which he missed with illness, is a useful reason to ask how the Rockets operate without their fulcrum, though a single absence does not prove total dependence. Durant's scoring and Thompson's athleticism give the lineup alternatives; Şengün's gift is connecting those alternatives into the same possession. To move back toward the top four, we want Houston to show that his effect remains strong against opponents who deny the middle and bring late help rather than early doubles. We still see a serious contender with a legitimate MVP candidate.",
+      "games_played": 23,
+      "season_stats": {
+        "ppg": 22.4,
+        "rpg": 9,
+        "apg": 7.5
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "22.4 PPG · 9 RPG · 7.5 APG · 23 GP"
+    },
+    {
+      "rank": 6,
+      "previous_rank": 5,
+      "movement": -1,
+      "name": "Nikola Jokic",
+      "team": "DEN",
+      "analysis": "Jokić at six is a statement about this particular race rather than a verdict on his ability. His combination of interior production, rebounding and almost nine assists creates an offensive structure that most teams cannot reproduce. The Nuggets' uneven results mean we want to see the team translate that advantage into more dependable wins, especially when an opponent is creating easy shots at the other end. An MVP case can survive a mediocre team stretch when the player's individual influence is extraordinary, but it gets harder to move past the leading candidates if those teams are pulling away. We are watching how Jokić solves the second and third defensive adjustment after the obvious passing lane disappears. His ability to do that is still elite; Denver's response to its defensive shortcomings will determine whether the next board gives him more ground.",
+      "games_played": 23,
+      "season_stats": {
+        "ppg": 23.8,
+        "rpg": 10.7,
+        "apg": 8.9
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "23.8 PPG · 10.7 RPG · 8.9 APG · 23 GP"
+    },
+    {
+      "rank": 7,
+      "previous_rank": 7,
+      "movement": 0,
+      "name": "Shai Gilgeous-Alexander",
+      "team": "OKC",
+      "analysis": "SGA's scoring average is still that of a legitimate MVP candidate. He has not stopped being a difficult matchup just because Oklahoma City's injury list has reduced the number of reliable defensive and offensive partners around him. Missing Williams, Holmgren, Wallace and Hartenstein alters the kinds of advantages that follow his first move. We want to see Shai make the early pass and then receive the ball again before the opponent can completely reset. That could give the remaining rotation more useful offensive work while keeping him at the center of the attack. Our board places him seventh, not because his ability has changed dramatically, but because the leading candidates have more team momentum at this cutoff. If Oklahoma City stabilizes its results while he maintains this scoring rate, we expect the conversation to tighten quickly.",
+      "games_played": 24,
+      "season_stats": {
+        "ppg": 31.3,
+        "rpg": 4.2,
+        "apg": 5.2
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "31.3 PPG · 4.2 RPG · 5.2 APG · 24 GP"
+    },
+    {
+      "rank": 8,
+      "previous_rank": 8,
+      "movement": 0,
+      "name": "Franz Wagner",
+      "team": "ORL",
+      "analysis": "Wagner holds eighth on the strength of a season that has asked him to be both a scoring threat and a primary organizer. The assist average is a particularly compelling part of his résumé: a wing who can force help and consistently make the next read gives an offense flexibility that a scorer alone cannot supply. Orlando's wins over Philadelphia without him in the latter game demonstrate that the Magic have options, and those options should improve the team when Franz is available again. His left ankle sprain was listed as an absence on December 14, so we are not projecting a return date. We are watching how he integrates the secondary playmakers rather than simply resuming his previous workload. The case for climbing depends on availability and turning this versatile production into a consistent stretch of winning basketball.",
+      "games_played": 23,
+      "season_stats": {
+        "ppg": 24.7,
+        "rpg": 6.7,
+        "apg": 7.7
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "24.7 PPG · 6.7 RPG · 7.7 APG · 23 GP"
+    },
+    {
+      "rank": 9,
+      "previous_rank": null,
+      "movement": null,
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "analysis": "Flagg enters our board after a week that reinforced his growth as a complete offensive player. Against Milwaukee he delivered 35 points and 11 assists, a line that is impressive less for the combined total than for the two different jobs it represents. He can turn a mismatch into his own basket or recognize when the coverage has made a teammate the better option. Dallas' young core needs that type of leadership while Irving is sidelined. We want him to keep improving his shot selection against set defenses and carry his playmaking into games where easy transition opportunities are scarce. The Mavericks have not yet assembled the winning résumé of the leaders on this list, so ninth is an entry point, not a declaration that Flagg has overtaken the league's established stars. His next test is sustaining this influence against stronger opposition.",
+      "games_played": 23,
+      "season_stats": {
+        "ppg": 25.7,
+        "rpg": 6.6,
+        "apg": 7.2
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "25.7 PPG · 6.6 RPG · 7.2 APG · 23 GP"
+    },
+    {
+      "rank": 10,
+      "previous_rank": 9,
+      "movement": -1,
+      "name": "Scottie Barnes",
+      "team": "TOR",
+      "analysis": "Barnes' individual production continues to deserve recognition even as Toronto struggles to maintain momentum. A forward who can score in the high twenties, contribute on the glass and make plays for others gives the Raptors an unusual foundation. The defense has to respond when he starts the possession as the handler, when he cuts behind a ball-watching defender and when he establishes an advantageous position near the basket. We want Toronto to extract more from that attention rather than give the ball back to Scottie after every failed secondary action. The recent Oklahoma City and Charlotte defeats mean the team record still weighs against his case compared with the candidates ahead of him. He falls one spot while remaining on the board. If the Raptors start turning his individual advantages into a consistent winning stretch, we think the MVP discussion around him gets considerably louder.",
+      "games_played": 19,
+      "season_stats": {
+        "ppg": 28.7,
+        "rpg": 6.9,
+        "apg": 5.7
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "28.7 PPG · 6.9 RPG · 5.7 APG · 19 GP"
+    }
+  ],
+  "rookie_watch": [
+    {
+      "rank": 1,
+      "previous_rank": 1,
+      "movement": 0,
+      "name": "Darius Acuff Jr.",
+      "team": "SAC",
+      "analysis": "Acuff stays first because the most demanding rookie job in this race is also one of the most productive. Sacramento asks him to create shots for himself and others on possessions that frequently start without an obvious advantage. The scoring and assist totals speak to the extent of that responsibility; the field-goal percentage reminds us he is still learning how to manage it. We want to distinguish a difficult shot forced by a late clock from one accepted before the defense has been moved. Sabonis can be a valuable partner by providing a second decision-maker on those possessions. Acuff's next leap is to reduce the number of empty trips without diminishing his aggression. His lead is not simply a scoring leaderboard decision; we are rewarding the combination of volume, creation and the difficulty of his assignment while acknowledging Sacramento's poor results.",
+      "games_played": 24,
+      "season_stats": {
+        "ppg": 25.5,
+        "rpg": 3.7,
+        "apg": 6.8
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "25.5 PPG · 3.7 RPG · 6.8 APG · 24 GP"
+    },
+    {
+      "rank": 2,
+      "previous_rank": 2,
+      "movement": 0,
+      "name": "Yaxel Lendeborg",
+      "team": "GSW",
+      "analysis": "Lendeborg's second place reflects how well his game can fit a competitive offense without needing it built exclusively around him. His scoring, rebounding and assists give Golden State something valuable beside Curry: a player who can turn the attention sent toward Stephen into a new advantage. He can take the open look, put the ball on the floor or make the next pass. That versatility makes him especially interesting when the Warriors change their lineup combinations. We want him to recognize when to move early into the available space rather than wait for a pass to arrive and let the defense recover. The next hurdle is doing that against teams that have studied him and are ready to challenge his preferred moves. His more balanced role gives him an excellent chance to narrow Acuff's lead even without matching Acuff's scoring average.",
+      "games_played": 25,
+      "season_stats": {
+        "ppg": 19.2,
+        "rpg": 7.6,
+        "apg": 4
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "19.2 PPG · 7.6 RPG · 4 APG · 25 GP"
+    },
+    {
+      "rank": 3,
+      "previous_rank": 3,
+      "movement": 0,
+      "name": "AJ Dybantsa",
+      "team": "WAS",
+      "analysis": "Dybantsa's value is still being shaped by the unusual situation in Washington. He is producing as a scorer and rebounder while learning when to take over an action and when to make a quick connective play around Trae Young and Anthony Davis. We like the potential for a wing of his size to create a secondary advantage, especially when the initial action forces a smaller defender onto him. His shooting percentages show that shot quality and consistency remain major developmental goals. We want him taking decisions that will work on a winning team, not simply accumulating higher usage as the Wizards search for answers. Third remains a vote for his production and considerable ceiling without assuming that the franchise's coaching changes have already solved the role. The next step is making more of his possessions efficient even against organized help defense.",
+      "games_played": 22,
+      "season_stats": {
+        "ppg": 17,
+        "rpg": 7.5,
+        "apg": 3
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "17 PPG · 7.5 RPG · 3 APG · 22 GP"
+    },
+    {
+      "rank": 4,
+      "previous_rank": 4,
+      "movement": 0,
+      "name": "Darryn Peterson",
+      "team": "UTA",
+      "analysis": "Peterson stays fourth even after a quieter scoring stretch because his season still shows useful versatility as a guard asked to handle real offensive responsibility. His opportunities with Keyonte George and the Utah frontcourt should allow him to attack from different starting points instead of requiring a difficult isolation each time. We want him to use the first advantage efficiently: if the defense is closing out hard, drive decisively; if help has already arrived, give the next teammate time to act. His shooting efficiency leaves plenty of room for progress, and his assist and defensive contributions matter when his jumper does not fall. The Jazz need to establish habits that will last beyond this season's record. Peterson's ranking is based on the breadth of his rookie role and what he has actually produced, rather than a guarantee that his scoring will immediately return to an earlier pace.",
+      "games_played": 27,
+      "season_stats": {
+        "ppg": 15.6,
+        "rpg": 4,
+        "apg": 3.9
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "15.6 PPG · 4 RPG · 3.9 APG · 27 GP"
+    },
+    {
+      "rank": 5,
+      "previous_rank": 5,
+      "movement": 0,
+      "name": "Cameron Boozer",
+      "team": "MEM",
+      "analysis": "Boozer remains fifth despite the availability gap. His rebounding and passing give Memphis the kind of frontcourt connective play that can give an offense multiple credible choices from the same formation. A big who rebounds and immediately sees the next outlet can make a possession dangerous before the opposing defense gets organized. That contribution is different from Acuff's responsibility as a lead scorer, and we want this board to account for both. His ankle sprain kept him out on December 14, so his statistical sample has not grown since our last edition. We are not speculating about when he will return. Once cleared, the next evaluation will be how effectively he reintegrates with a Memphis offense that has continued finding alternate scoring sources. Sustained availability is the key to restoring a stronger top-three argument.",
+      "games_played": 16,
+      "season_stats": {
+        "ppg": 16.6,
+        "rpg": 9.2,
+        "apg": 5.3
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "16.6 PPG · 9.2 RPG · 5.3 APG · 16 GP"
+    },
+    {
+      "rank": 6,
+      "previous_rank": 6,
+      "movement": 0,
+      "name": "Aday Mara",
+      "team": "OKC",
+      "analysis": "Mara's sixth place has become more important as Oklahoma City's frontcourt injury problems have increased. His efficient scoring, rebounding and shot-blocking provide value without demanding a large number of designed touches. For a club led by SGA, that is a particularly useful profile: a big who can occupy a defender and create a real threat at the rim makes it harder for an opponent to load its coverage toward the guard. We want him to continue developing his positioning and passing when a defense takes away the obvious finish. The smaller details, screening angles and defensive positioning, will determine how useful he can be once the more established frontcourt players are back. He does not need to become a high-volume scorer to earn continued movement. He needs to make his efficient minutes work in increasingly demanding matchups.",
+      "games_played": 20,
+      "season_stats": {
+        "ppg": 10.7,
+        "rpg": 8,
+        "apg": 2
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "10.7 PPG · 8 RPG · 2 APG · 20 GP"
+    },
+    {
+      "rank": 7,
+      "previous_rank": 8,
+      "movement": 1,
+      "name": "Mikel Brown Jr.",
+      "team": "BKN",
+      "analysis": "Brown rises one position after an encouraging scoring surge and continued playmaking. The Nets' new arrivals make his role an especially interesting subject for the next edition. A rookie guard surrounded by veteran creators can learn to work away from the ball, but he also needs enough meaningful touches to practice navigating the defense. His three-point production creates an avenue to stay useful while Randle or Poole initiates a possession. We want his scoring burst to translate into better decisions about when to pull up, attack a closeout or make the next pass. Brooklyn's recent wins provide a more competitive setting to test those decisions than simply evaluating his numbers in late-game minutes. His upward movement reflects promising development, but it will take steady execution and a clear role with the new roster to threaten the top six.",
+      "games_played": 21,
+      "season_stats": {
+        "ppg": 14.2,
+        "rpg": 2.1,
+        "apg": 4
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "14.2 PPG · 2.1 RPG · 4 APG · 21 GP"
+    },
+    {
+      "rank": 8,
+      "previous_rank": 9,
+      "movement": 1,
+      "name": "Meleek Thomas",
+      "team": "CLE",
+      "analysis": "Thomas moves from ninth to eighth because his shooting and defensive activity are useful even when Cleveland's overall results have been disappointing. His challenge is different from that of a rookie on a team with no established creator. Mitchell and Harden can generate opportunities for him, and he must know how to exploit them before the defense recovers. His outside accuracy is promising; the next step is showing how much he can contribute when opponents take away the clean catch-and-shoot attempt. We want him to keep the ball moving and defend consistently enough that he can remain on the floor in demanding lineups. That is more meaningful to his long-term trajectory than simply pushing his points average higher. Cleveland's problems are not his responsibility to fix alone, but a rookie who makes the established stars' possessions more productive has a strong case for a continued role.",
+      "games_played": 20,
+      "season_stats": {
+        "ppg": 12,
+        "rpg": 2.6,
+        "apg": 1.8
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "12 PPG · 2.6 RPG · 1.8 APG · 20 GP"
+    },
+    {
+      "rank": 9,
+      "previous_rank": 10,
+      "movement": 1,
+      "name": "Brayden Burries",
+      "team": "MIL",
+      "analysis": "Burries advances one spot while Milwaukee remains near the bottom of our team board. We see value in the way he can contribute as a rebounder and secondary creator rather than relying solely on scoring. The Bucks' record makes it important to evaluate how he handles possessions before the outcome is effectively settled. His best route toward a larger role is making the small decisions that allow other players to work more efficiently: cutting at the right time, continuing an advantage with a quick pass and finishing a defensive possession with a rebound. We want him to develop alongside a clear defensive identity even if the offense is going through a difficult stretch. A stronger scoring week is welcome, but it is the versatility and repeatability of his work that have earned him this modest climb.",
+      "games_played": 27,
+      "season_stats": {
+        "ppg": 12,
+        "rpg": 5.6,
+        "apg": 2.7
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "12 PPG · 5.6 RPG · 2.7 APG · 27 GP"
+    },
+    {
+      "rank": 10,
+      "previous_rank": 7,
+      "movement": -3,
+      "name": "Caleb Wilson",
+      "team": "CHI",
+      "analysis": "Wilson falls three places for a straightforward reason: availability has limited the new evidence on his rookie season. His 18.9-point scoring average and defensive contributions in ten games remain promising, and that production is why we keep him inside the top ten despite the hand fracture. We are not treating an injury as a talent judgment or assuming an exact recovery timeline. In the meantime, other rookies are adding meaningful minutes to their résumés. When Wilson returns, the most interesting question will be how Chicago balances his scoring opportunities with the established creation from Giddey and Powell. We want him to return to a role that lets him make decisions without forcing the offense to reorganize around him on every trip. His ceiling remains high; we need a larger, healthy sample before ranking him higher again.",
+      "games_played": 10,
+      "season_stats": {
+        "ppg": 18.9,
+        "rpg": 6.2,
+        "apg": 1.9
+      },
+      "stat_scope": "Regular season through December 14",
+      "stat_line": "18.9 PPG · 6.2 RPG · 1.9 APG · 10 GP"
+    }
+  ],
+  "highlights": {
+    "team_of_week": "BOS",
+    "team_of_week_note": "Boston won the Cup and both regular-season games after the final.",
+    "headlines": [
+      "Biggest riser: Boston (+6)",
+      "Biggest faller: Portland (−7)",
+      "Cooper Flagg enters MVP Watch."
+    ]
+  },
+  "methodology": "Editorial ranks; regular-season stats through Dec. 14; NBA Cup final excluded; tied records share position, not official tiebreak claims.",
+  "verification_urls": [
+    "https://teamkeys.net/leagues/nba/",
+    "https://statsnext.com/nba/games/2026-12",
+    "https://www.nba.com/players/injury-report",
+    "data/nba-rankings-hq-2026-12-15.json"
+  ],
+  "archive_editions": [
+    "2026-10-27",
+    "2026-11-03",
+    "2026-11-10",
+    "2026-11-17",
+    "2026-11-24",
+    "2026-12-01",
+    "2026-12-08",
+    "2026-12-15"
+  ],
+  "standings": {
+    "East": [
+      {
+        "name": "Boston Celtics",
+        "alias": "BOS",
+        "w": 18,
+        "l": 8,
+        "pct": 0.6923076923076923,
+        "division": "Atlantic",
+        "l5": "5-0",
+        "point_diff": null,
+        "seed": 1,
+        "position": "direct"
+      },
+      {
+        "name": "Miami Heat",
+        "alias": "MIA",
+        "w": 17,
+        "l": 8,
+        "pct": 0.68,
+        "division": "Southeast",
+        "l5": "4-1",
+        "point_diff": null,
+        "seed": 2,
+        "position": "direct"
+      },
+      {
+        "name": "Philadelphia 76ers",
+        "alias": "PHI",
+        "w": 18,
+        "l": 9,
+        "pct": 0.6666666666666666,
+        "division": "Atlantic",
+        "l5": "1-4",
+        "point_diff": null,
+        "seed": 3,
+        "position": "direct"
+      },
+      {
+        "name": "Detroit Pistons",
+        "alias": "DET",
+        "w": 15,
+        "l": 10,
+        "pct": 0.6,
+        "division": "Central",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": "4–5",
+        "position": "direct"
+      },
+      {
+        "name": "Atlanta Hawks",
+        "alias": "ATL",
+        "w": 15,
+        "l": 10,
+        "pct": 0.6,
+        "division": "Southeast",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": "4–5",
+        "position": "direct"
+      },
+      {
+        "name": "Orlando Magic",
+        "alias": "ORL",
+        "w": 13,
+        "l": 11,
+        "pct": 0.5416666666666666,
+        "division": "Southeast",
+        "l5": "4-1",
+        "point_diff": null,
+        "seed": 6,
+        "position": "direct"
+      },
+      {
+        "name": "New York Knicks",
+        "alias": "NYK",
+        "w": 14,
+        "l": 12,
+        "pct": 0.5384615384615384,
+        "division": "Atlantic",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 7,
+        "position": "playin"
+      },
+      {
+        "name": "Toronto Raptors",
+        "alias": "TOR",
+        "w": 10,
+        "l": 15,
+        "pct": 0.4,
+        "division": "Atlantic",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": "8–11",
+        "position": "tied cutoff"
+      },
+      {
+        "name": "Indiana Pacers",
+        "alias": "IND",
+        "w": 10,
+        "l": 15,
+        "pct": 0.4,
+        "division": "Central",
+        "l5": "4-1",
+        "point_diff": null,
+        "seed": "8–11",
+        "position": "tied cutoff"
+      },
+      {
+        "name": "Chicago Bulls",
+        "alias": "CHI",
+        "w": 10,
+        "l": 15,
+        "pct": 0.4,
+        "division": "Central",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": "8–11",
+        "position": "tied cutoff"
+      },
+      {
+        "name": "Cleveland Cavaliers",
+        "alias": "CLE",
+        "w": 10,
+        "l": 15,
+        "pct": 0.4,
+        "division": "Central",
+        "l5": "1-4",
+        "point_diff": null,
+        "seed": "8–11",
+        "position": "tied cutoff"
+      },
+      {
+        "name": "Brooklyn Nets",
+        "alias": "BKN",
+        "w": 9,
+        "l": 16,
+        "pct": 0.36,
+        "division": "Atlantic",
+        "l5": "4-1",
+        "point_diff": null,
+        "seed": 12,
+        "position": "outside"
+      },
+      {
+        "name": "Washington Wizards",
+        "alias": "WAS",
+        "w": 9,
+        "l": 17,
+        "pct": 0.34615384615384615,
+        "division": "Southeast",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 13,
+        "position": "outside"
+      },
+      {
+        "name": "Charlotte Hornets",
+        "alias": "CHA",
+        "w": 7,
+        "l": 17,
+        "pct": 0.2916666666666667,
+        "division": "Southeast",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 14,
+        "position": "outside"
+      },
+      {
+        "name": "Milwaukee Bucks",
+        "alias": "MIL",
+        "w": 5,
+        "l": 22,
+        "pct": 0.18518518518518517,
+        "division": "Central",
+        "l5": "1-4",
+        "point_diff": null,
+        "seed": 15,
+        "position": "outside"
+      }
+    ],
+    "West": [
+      {
+        "name": "San Antonio Spurs",
+        "alias": "SAS",
+        "w": 21,
+        "l": 5,
+        "pct": 0.8076923076923077,
+        "division": "Southwest",
+        "l5": "4-1",
+        "point_diff": null,
+        "seed": 1,
+        "position": "direct"
+      },
+      {
+        "name": "Los Angeles Lakers",
+        "alias": "LAL",
+        "w": 19,
+        "l": 6,
+        "pct": 0.76,
+        "division": "Pacific",
+        "l5": "3-2",
+        "point_diff": null,
+        "seed": 2,
+        "position": "direct"
+      },
+      {
+        "name": "Minnesota Timberwolves",
+        "alias": "MIN",
+        "w": 20,
+        "l": 7,
+        "pct": 0.7407407407407407,
+        "division": "Northwest",
+        "l5": "4-1",
+        "point_diff": null,
+        "seed": 3,
+        "position": "direct"
+      },
+      {
+        "name": "Houston Rockets",
+        "alias": "HOU",
+        "w": 19,
+        "l": 7,
+        "pct": 0.7307692307692307,
+        "division": "Southwest",
+        "l5": "3-2",
+        "point_diff": null,
+        "seed": 4,
+        "position": "direct"
+      },
+      {
+        "name": "Memphis Grizzlies",
+        "alias": "MEM",
+        "w": 18,
+        "l": 9,
+        "pct": 0.6666666666666666,
+        "division": "Southwest",
+        "l5": "3-2",
+        "point_diff": null,
+        "seed": 5,
+        "position": "direct"
+      },
+      {
+        "name": "Portland Trail Blazers",
+        "alias": "POR",
+        "w": 15,
+        "l": 10,
+        "pct": 0.6,
+        "division": "Northwest",
+        "l5": "1-4",
+        "point_diff": null,
+        "seed": 6,
+        "position": "direct"
+      },
+      {
+        "name": "Dallas Mavericks",
+        "alias": "DAL",
+        "w": 14,
+        "l": 10,
+        "pct": 0.5833333333333334,
+        "division": "Southwest",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 7,
+        "position": "playin"
+      },
+      {
+        "name": "Denver Nuggets",
+        "alias": "DEN",
+        "w": 13,
+        "l": 10,
+        "pct": 0.5652173913043478,
+        "division": "Northwest",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 8,
+        "position": "playin"
+      },
+      {
+        "name": "Golden State Warriors",
+        "alias": "GSW",
+        "w": 14,
+        "l": 11,
+        "pct": 0.56,
+        "division": "Pacific",
+        "l5": "3-2",
+        "point_diff": null,
+        "seed": 9,
+        "position": "playin"
+      },
+      {
+        "name": "Oklahoma City Thunder",
+        "alias": "OKC",
+        "w": 13,
+        "l": 12,
+        "pct": 0.52,
+        "division": "Northwest",
+        "l5": "3-2",
+        "point_diff": null,
+        "seed": 10,
+        "position": "playin"
+      },
+      {
+        "name": "Phoenix Suns",
+        "alias": "PHX",
+        "w": 11,
+        "l": 14,
+        "pct": 0.44,
+        "division": "Pacific",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 11,
+        "position": "outside"
+      },
+      {
+        "name": "New Orleans Pelicans",
+        "alias": "NOP",
+        "w": 8,
+        "l": 19,
+        "pct": 0.2962962962962963,
+        "division": "Southwest",
+        "l5": "1-4",
+        "point_diff": null,
+        "seed": 12,
+        "position": "outside"
+      },
+      {
+        "name": "Utah Jazz",
+        "alias": "UTA",
+        "w": 7,
+        "l": 20,
+        "pct": 0.25925925925925924,
+        "division": "Northwest",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 13,
+        "position": "outside"
+      },
+      {
+        "name": "LA Clippers",
+        "alias": "LAC",
+        "w": 5,
+        "l": 19,
+        "pct": 0.20833333333333334,
+        "division": "Pacific",
+        "l5": "1-4",
+        "point_diff": null,
+        "seed": 14,
+        "position": "outside"
+      },
+      {
+        "name": "Sacramento Kings",
+        "alias": "SAC",
+        "w": 3,
+        "l": 21,
+        "pct": 0.125,
+        "division": "Pacific",
+        "l5": "1-4",
+        "point_diff": null,
+        "seed": 15,
+        "position": "outside"
+      }
+    ]
+  },
+  "divisions": {
+    "Southwest": [
+      {
+        "name": "San Antonio Spurs",
+        "alias": "SAS",
+        "w": 21,
+        "l": 5,
+        "pct": 0.8076923076923077,
+        "division": "Southwest",
+        "l5": "4-1",
+        "point_diff": null,
+        "seed": 1
+      },
+      {
+        "name": "Houston Rockets",
+        "alias": "HOU",
+        "w": 19,
+        "l": 7,
+        "pct": 0.7307692307692307,
+        "division": "Southwest",
+        "l5": "3-2",
+        "point_diff": null,
+        "seed": 2
+      },
+      {
+        "name": "Memphis Grizzlies",
+        "alias": "MEM",
+        "w": 18,
+        "l": 9,
+        "pct": 0.6666666666666666,
+        "division": "Southwest",
+        "l5": "3-2",
+        "point_diff": null,
+        "seed": 3
+      },
+      {
+        "name": "Dallas Mavericks",
+        "alias": "DAL",
+        "w": 14,
+        "l": 10,
+        "pct": 0.5833333333333334,
+        "division": "Southwest",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 4
+      },
+      {
+        "name": "New Orleans Pelicans",
+        "alias": "NOP",
+        "w": 8,
+        "l": 19,
+        "pct": 0.2962962962962963,
+        "division": "Southwest",
+        "l5": "1-4",
+        "point_diff": null,
+        "seed": 5
+      }
+    ],
+    "Pacific": [
+      {
+        "name": "Los Angeles Lakers",
+        "alias": "LAL",
+        "w": 19,
+        "l": 6,
+        "pct": 0.76,
+        "division": "Pacific",
+        "l5": "3-2",
+        "point_diff": null,
+        "seed": 1
+      },
+      {
+        "name": "Golden State Warriors",
+        "alias": "GSW",
+        "w": 14,
+        "l": 11,
+        "pct": 0.56,
+        "division": "Pacific",
+        "l5": "3-2",
+        "point_diff": null,
+        "seed": 2
+      },
+      {
+        "name": "Phoenix Suns",
+        "alias": "PHX",
+        "w": 11,
+        "l": 14,
+        "pct": 0.44,
+        "division": "Pacific",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 3
+      },
+      {
+        "name": "LA Clippers",
+        "alias": "LAC",
+        "w": 5,
+        "l": 19,
+        "pct": 0.20833333333333334,
+        "division": "Pacific",
+        "l5": "1-4",
+        "point_diff": null,
+        "seed": 4
+      },
+      {
+        "name": "Sacramento Kings",
+        "alias": "SAC",
+        "w": 3,
+        "l": 21,
+        "pct": 0.125,
+        "division": "Pacific",
+        "l5": "1-4",
+        "point_diff": null,
+        "seed": 5
+      }
+    ],
+    "Atlantic": [
+      {
+        "name": "Boston Celtics",
+        "alias": "BOS",
+        "w": 18,
+        "l": 8,
+        "pct": 0.6923076923076923,
+        "division": "Atlantic",
+        "l5": "5-0",
+        "point_diff": null,
+        "seed": 1
+      },
+      {
+        "name": "Philadelphia 76ers",
+        "alias": "PHI",
+        "w": 18,
+        "l": 9,
+        "pct": 0.6666666666666666,
+        "division": "Atlantic",
+        "l5": "1-4",
+        "point_diff": null,
+        "seed": 2
+      },
+      {
+        "name": "New York Knicks",
+        "alias": "NYK",
+        "w": 14,
+        "l": 12,
+        "pct": 0.5384615384615384,
+        "division": "Atlantic",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 3
+      },
+      {
+        "name": "Toronto Raptors",
+        "alias": "TOR",
+        "w": 10,
+        "l": 15,
+        "pct": 0.4,
+        "division": "Atlantic",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 4
+      },
+      {
+        "name": "Brooklyn Nets",
+        "alias": "BKN",
+        "w": 9,
+        "l": 16,
+        "pct": 0.36,
+        "division": "Atlantic",
+        "l5": "4-1",
+        "point_diff": null,
+        "seed": 5
+      }
+    ],
+    "Northwest": [
+      {
+        "name": "Minnesota Timberwolves",
+        "alias": "MIN",
+        "w": 20,
+        "l": 7,
+        "pct": 0.7407407407407407,
+        "division": "Northwest",
+        "l5": "4-1",
+        "point_diff": null,
+        "seed": 1
+      },
+      {
+        "name": "Portland Trail Blazers",
+        "alias": "POR",
+        "w": 15,
+        "l": 10,
+        "pct": 0.6,
+        "division": "Northwest",
+        "l5": "1-4",
+        "point_diff": null,
+        "seed": 2
+      },
+      {
+        "name": "Denver Nuggets",
+        "alias": "DEN",
+        "w": 13,
+        "l": 10,
+        "pct": 0.5652173913043478,
+        "division": "Northwest",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 3
+      },
+      {
+        "name": "Oklahoma City Thunder",
+        "alias": "OKC",
+        "w": 13,
+        "l": 12,
+        "pct": 0.52,
+        "division": "Northwest",
+        "l5": "3-2",
+        "point_diff": null,
+        "seed": 4
+      },
+      {
+        "name": "Utah Jazz",
+        "alias": "UTA",
+        "w": 7,
+        "l": 20,
+        "pct": 0.25925925925925924,
+        "division": "Northwest",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 5
+      }
+    ],
+    "Southeast": [
+      {
+        "name": "Miami Heat",
+        "alias": "MIA",
+        "w": 17,
+        "l": 8,
+        "pct": 0.68,
+        "division": "Southeast",
+        "l5": "4-1",
+        "point_diff": null,
+        "seed": 1
+      },
+      {
+        "name": "Atlanta Hawks",
+        "alias": "ATL",
+        "w": 15,
+        "l": 10,
+        "pct": 0.6,
+        "division": "Southeast",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 2
+      },
+      {
+        "name": "Orlando Magic",
+        "alias": "ORL",
+        "w": 13,
+        "l": 11,
+        "pct": 0.5416666666666666,
+        "division": "Southeast",
+        "l5": "4-1",
+        "point_diff": null,
+        "seed": 3
+      },
+      {
+        "name": "Washington Wizards",
+        "alias": "WAS",
+        "w": 9,
+        "l": 17,
+        "pct": 0.34615384615384615,
+        "division": "Southeast",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 4
+      },
+      {
+        "name": "Charlotte Hornets",
+        "alias": "CHA",
+        "w": 7,
+        "l": 17,
+        "pct": 0.2916666666666667,
+        "division": "Southeast",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 5
+      }
+    ],
+    "Central": [
+      {
+        "name": "Detroit Pistons",
+        "alias": "DET",
+        "w": 15,
+        "l": 10,
+        "pct": 0.6,
+        "division": "Central",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": 1
+      },
+      {
+        "name": "Indiana Pacers",
+        "alias": "IND",
+        "w": 10,
+        "l": 15,
+        "pct": 0.4,
+        "division": "Central",
+        "l5": "4-1",
+        "point_diff": null,
+        "seed": "2–4"
+      },
+      {
+        "name": "Chicago Bulls",
+        "alias": "CHI",
+        "w": 10,
+        "l": 15,
+        "pct": 0.4,
+        "division": "Central",
+        "l5": "2-3",
+        "point_diff": null,
+        "seed": "2–4"
+      },
+      {
+        "name": "Cleveland Cavaliers",
+        "alias": "CLE",
+        "w": 10,
+        "l": 15,
+        "pct": 0.4,
+        "division": "Central",
+        "l5": "1-4",
+        "point_diff": null,
+        "seed": "2–4"
+      },
+      {
+        "name": "Milwaukee Bucks",
+        "alias": "MIL",
+        "w": 5,
+        "l": 22,
+        "pct": 0.18518518518518517,
+        "division": "Central",
+        "l5": "1-4",
+        "point_diff": null,
+        "seed": 5
+      }
+    ]
+  }
+}
