@@ -1,0 +1,2925 @@
+{
+  "edition": "2026 Week 16 / December 22",
+  "as_of": "2026-12-22",
+  "through": "Week 15 Monday final",
+  "status": "staged",
+  "movement_baseline": "December 15",
+  "source_notes": "Official NFL Week 16 statistical capsules and Week 15 finals; Week 10–15 official results for last five; NFL standings and playoff picture; individual club team statistics through Week 15. Club leaders are those listed by current club pages and may exclude players no longer on the roster. Editorial ranks, analysis and verdicts are original 4DK judgments.",
+  "teams": [
+    {
+      "rank": 1,
+      "name": "San Francisco 49ers",
+      "previous": 1,
+      "previous_rank": 1,
+      "movement": 0,
+      "record": "13-1-0",
+      "last_five": "WWWWW",
+      "latest": {
+        "week": 15,
+        "opponent": "Los Angeles Chargers",
+        "result": "W",
+        "points": 31,
+        "allowed": 21,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "SF",
+      "analysis": [
+        "The Chargers win was another demonstration of why we have San Francisco alone at the top. Purdy threw for 327 yards and three touchdowns, but the more revealing number is the offense’s 50.9% third-down conversion rate. The Niners are not merely winning explosive plays; they keep opponents on the field when the defense thinks it has earned a stop. McCaffrey’s receiving threat makes the decision to commit a linebacker to the run an expensive one.",
+        "Here is our postseason question: can an opponent consistently win against the 49ers on early downs without selling out in the secondary? San Francisco is giving up just 83.3 rushing yards a game. That forces teams into precisely the kind of passing situations this defense wants. We would challenge the secondary vertically before falling behind, but that is easier to suggest than execute. Arrowhead is a meaningful final exam, not a reason to question seven straight wins."
+      ],
+      "verdict": "Championship favorite. The next priority is securing the bye without sacrificing health.",
+      "division": "NFC West",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 13,
+      "l": 1,
+      "t": 0,
+      "pct": 0.929,
+      "pf": 427,
+      "pa": 279,
+      "diff": 148,
+      "playoff_seed": 1,
+      "last5": "5-0-0",
+      "streak": "W7",
+      "latest_result": "W 31–21 LAC",
+      "stat_leaders": {
+        "passing": {
+          "player": "Brock Purdy",
+          "value": 3476
+        },
+        "rushing": {
+          "player": "Christian McCaffrey",
+          "value": 826
+        },
+        "receiving": {
+          "player": "George Kittle",
+          "value": 762
+        },
+        "sacks": {
+          "player": "Osa Odighizuwa",
+          "value": 7.5
+        }
+      },
+      "stat_leaders_source": "https://www.49ers.com/team/stats",
+      "leaders": "Passing: Brock Purdy 3,476 yds · Rushing: Christian McCaffrey 826 yds · Receiving: George Kittle 762 yds · Sacks: Osa Odighizuwa 7.5",
+      "injuries": "Lenoir out (knee); Evans, Samuel, Puni and Greenlaw questionable",
+      "next_game": {
+        "opponent": "at Kansas City Chiefs",
+        "time": "Sun Dec 27 · 4:25 PM ET"
+      },
+      "key_production": "Purdy 3,476 pass yards, 32 TD, 6 INT, 120.4 rating; McCaffrey 1,489 scrimmage yards, 17 TD"
+    },
+    {
+      "rank": 2,
+      "name": "Buffalo Bills",
+      "previous": 3,
+      "previous_rank": 3,
+      "movement": 1,
+      "record": "12-2-0",
+      "last_five": "WWLWW",
+      "latest": {
+        "week": 15,
+        "opponent": "Chicago Bears",
+        "result": "W",
+        "points": 34,
+        "allowed": 28,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "BUF",
+      "analysis": [
+        "We moved Buffalo up because beating Chicago after beating Green Bay tells us far more than another comfortable win over an inferior opponent. Allen’s four passing touchdowns against the Bears were the answer to a deficit that would have buried many teams. But the Bills cannot treat his ability to rescue possessions as their normal operating procedure. Their minus-seven turnover margin remains a serious counterpoint to a 12–2 record.",
+        "The most important piece of the championship equation might be James Cook. A league-best 148.5 rushing yards per game means Buffalo can make Denver defend the entire field before Allen ever leaves the pocket. We would use that threat to keep Denver's pass rush from teeing off. The offense is good enough to win the conference; the defense needs to make the quarterback's heroics optional rather than mandatory."
+      ],
+      "verdict": "AFC favorite, with the Christmas matchup against Denver central to the bye race.",
+      "division": "AFC East",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 12,
+      "l": 2,
+      "t": 0,
+      "pct": 0.857,
+      "pf": 424,
+      "pa": 309,
+      "diff": 115,
+      "playoff_seed": 1,
+      "last5": "4-1-0",
+      "streak": "W2",
+      "latest_result": "W 34–28 CHI",
+      "stat_leaders": {
+        "passing": {
+          "player": "Josh Allen",
+          "value": 3377
+        },
+        "rushing": {
+          "player": "James Cook",
+          "value": 1441
+        },
+        "receiving": {
+          "player": "Khalil Shakir",
+          "value": 860
+        },
+        "sacks": {
+          "player": "Greg Rousseau",
+          "value": 12
+        }
+      },
+      "stat_leaders_source": "https://www.buffalobills.com/team/stats",
+      "leaders": "Passing: Josh Allen 3,377 yds · Rushing: James Cook 1,441 yds · Receiving: Khalil Shakir 860 yds · Sacks: Greg Rousseau 12",
+      "injuries": "Rousseau questionable (knee); Latu out (thumb)",
+      "next_game": {
+        "opponent": "at Denver Broncos",
+        "time": "Fri Dec 25 · 4:30 PM ET"
+      },
+      "key_production": "Allen 3,377 pass yards, 24 TD, 14 INT; Cook 1,593 scrimmage yards, 14 TD; Rousseau 12 sacks"
+    },
+    {
+      "rank": 3,
+      "name": "Detroit Lions",
+      "previous": 4,
+      "previous_rank": 4,
+      "movement": 1,
+      "record": "11-3-0",
+      "last_five": "WLWWW",
+      "latest": {
+        "week": 15,
+        "opponent": "Minnesota Vikings",
+        "result": "W",
+        "points": 27,
+        "allowed": 24,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "DET",
+      "analysis": [
+        "Detroit’s 27–24 road win over Minnesota matters because the Vikings are not a team you can simply overwhelm with a familiar script. Gibbs now has 2,031 scrimmage yards and Goff has only five interceptions. When a defense commits resources to finding Gibbs, it creates room for St. Brown and Williams; the quarterback’s value is converting those situations without giving the possession away.",
+        "The defense's 52 sacks explain why we believe this roster has a ceiling beyond its offensive reputation. Our concern is the passing yardage Detroit is surrendering. A team that cannot reach the quarterback quickly may still expose the back end. We have Detroit over Chicago based on the current trajectory, not a declaration that Detroit owns the division tiebreaker. Their rematch in Week 17 should settle a lot of our debate."
+      ],
+      "verdict": "A genuine Super Bowl contender. Beat the Giants first; Chicago is the next major test.",
+      "division": "NFC North",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 11,
+      "l": 3,
+      "t": 0,
+      "pct": 0.786,
+      "pf": 401,
+      "pa": 319,
+      "diff": 82,
+      "playoff_seed": 5,
+      "last5": "4-1-0",
+      "streak": "W3",
+      "latest_result": "W 27–24 MIN",
+      "stat_leaders": {
+        "passing": {
+          "player": "Jared Goff",
+          "value": 3740
+        },
+        "rushing": {
+          "player": "Jahmyr Gibbs",
+          "value": 1470
+        },
+        "receiving": {
+          "player": "Amon-Ra St. Brown",
+          "value": 1125
+        },
+        "sacks": {
+          "player": "DJ Wonnum",
+          "value": 9
+        }
+      },
+      "stat_leaders_source": "https://www.detroitlions.com/team/stats",
+      "leaders": "Passing: Jared Goff 3,740 yds · Rushing: Jahmyr Gibbs 1,470 yds · Receiving: Amon-Ra St. Brown 1,125 yds · Sacks: DJ Wonnum 9",
+      "injuries": "Pacheco, Vaki and three tackles among Week 15 outs",
+      "next_game": {
+        "opponent": "vs New York Giants",
+        "time": "Mon Dec 28 · 8:15 PM ET"
+      },
+      "key_production": "Gibbs 2,031 scrimmage yards and 21 TD; Goff 3,740 pass yards, 24 TD, 5 INT; defense 52 sacks"
+    },
+    {
+      "rank": 4,
+      "name": "Chicago Bears",
+      "previous": 2,
+      "previous_rank": 2,
+      "movement": -2,
+      "record": "11-3-0",
+      "last_five": "WWWWL",
+      "latest": {
+        "week": 15,
+        "opponent": "Buffalo Bills",
+        "result": "L",
+        "points": 28,
+        "allowed": 34,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "CHI",
+      "analysis": [
+        "We are not dropping Chicago because Caleb Williams was exposed. Quite the opposite: 391 passing yards and another 48 on the ground against Buffalo are evidence of his ability to carry an offense against a high-end opponent. The problem is that the Bears let a winnable game become a contest over which quarterback could supply the last explosive answer. That is exactly where Allen is most dangerous.",
+        "Green Bay beat Chicago earlier this season, and all three remaining Bears games are divisional. We want Chicago to keep its run game involved even when Williams is throwing well. If the Bears can control the clock and protect a lead, their quarterback’s improvisation becomes a weapon instead of a rescue plan. The ceiling is still exceptional, but the defense needs to finish its best performances."
+      ],
+      "verdict": "No. 4 in our power board, not out of the division race; a Christmas win clinches a postseason berth.",
+      "division": "NFC North",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 11,
+      "l": 3,
+      "t": 0,
+      "pct": 0.786,
+      "pf": 385,
+      "pa": 298,
+      "diff": 87,
+      "playoff_seed": 2,
+      "last5": "4-1-0",
+      "streak": "L1",
+      "latest_result": "L 28–34 BUF",
+      "stat_leaders": {
+        "passing": {
+          "player": "Caleb Williams",
+          "value": 2919
+        },
+        "rushing": {
+          "player": "D'Andre Swift",
+          "value": 752
+        },
+        "receiving": {
+          "player": "Rome Odunze",
+          "value": 954
+        },
+        "sacks": {
+          "player": "Jeffery Simmons",
+          "value": 6,
+          "tied_with": "Montez Sweat"
+        }
+      },
+      "stat_leaders_source": "https://www.chicagobears.com/team/stats",
+      "leaders": "Passing: Caleb Williams 2,919 yds · Rushing: D'Andre Swift 752 yds · Receiving: Rome Odunze 954 yds · Sacks: Jeffery Simmons / Montez Sweat 6",
+      "injuries": "Loveland, Trapilo, Lewis and Phillips out Week 15",
+      "next_game": {
+        "opponent": "vs Green Bay Packers",
+        "time": "Fri Dec 25 · 1:00 PM ET"
+      },
+      "key_production": "Williams 2,919 pass yards, 18 TD, 7 INT; Swift 1,059 scrimmage yards; Thieneman 4 INT"
+    },
+    {
+      "rank": 5,
+      "name": "Denver Broncos",
+      "previous": 5,
+      "previous_rank": 5,
+      "movement": 0,
+      "record": "11-3-0",
+      "last_five": "WLWWW",
+      "latest": {
+        "week": 15,
+        "opponent": "Las Vegas Raiders",
+        "result": "W",
+        "points": 31,
+        "allowed": 30,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "DEN",
+      "analysis": [
+        "Eleven wins and a two-game lead in the West have earned Denver its spot. Nix’s eight fourth-quarter or overtime game-winning drives tell us something important about his confidence, but the one-point victory in Las Vegas also demands an honest discussion. The Broncos cannot keep letting inferior records dictate the level of urgency they play with. Their offense ranks 27th in total yards; late execution has obscured stretches when the unit does not sustain drives.",
+        "The Christmas assignment is a different challenge. Buffalo can run, attack coverage deep and sustain possessions. We would lean into Jonah Coleman’s receiving value and try to make Buffalo defend underneath before asking Nix to find a high-risk throw. Denver has the pass rush and protection to win a postseason game; we want to see a complete offensive performance against a real contender."
+      ],
+      "verdict": "Division leader, but the bye conversation demands a win against Buffalo.",
+      "division": "AFC West",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 11,
+      "l": 3,
+      "t": 0,
+      "pct": 0.786,
+      "pf": 337,
+      "pa": 299,
+      "diff": 38,
+      "playoff_seed": 2,
+      "last5": "4-1-0",
+      "streak": "W3",
+      "latest_result": "W 31–30 LV",
+      "stat_leaders": {
+        "passing": {
+          "player": "Bo Nix",
+          "value": 3022
+        },
+        "rushing": {
+          "player": "Jonah Coleman",
+          "value": 505
+        },
+        "receiving": {
+          "player": "Jaylen Waddle",
+          "value": 566
+        },
+        "sacks": {
+          "player": "Nik Bonitto",
+          "value": 8
+        }
+      },
+      "stat_leaders_source": "https://www.denverbroncos.com/team/stats",
+      "leaders": "Passing: Bo Nix 3,022 yds · Rushing: Jonah Coleman 505 yds · Receiving: Jaylen Waddle 566 yds · Sacks: Nik Bonitto 8",
+      "injuries": "Jonathon Cooper out (ankle)",
+      "next_game": {
+        "opponent": "vs Buffalo Bills",
+        "time": "Fri Dec 25 · 4:30 PM ET"
+      },
+      "key_production": "Nix 3,022 pass yards, 19 TD, 10 INT; Coleman 734 scrimmage yards, 9 TD; defense 42 sacks"
+    },
+    {
+      "rank": 6,
+      "name": "Minnesota Vikings",
+      "previous": 6,
+      "previous_rank": 6,
+      "movement": 0,
+      "record": "10-4-0",
+      "last_five": "LWWWL",
+      "latest": {
+        "week": 15,
+        "opponent": "Detroit Lions",
+        "result": "L",
+        "points": 24,
+        "allowed": 27,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "MIN",
+      "analysis": [
+        "The loss to Detroit was a reminder that Minnesota’s defense cannot guarantee a perfect outcome against a multifaceted offense. We still see the unit as one of the strongest postseason foundations in football. Giving up 16.3 points per game over fourteen contests is not an accident. The Vikings have a defense that can make a good quarterback uncomfortable without asking the offense to win a track meet.",
+        "Our issue is the other side of the ball. Kirk Cousins did throw three touchdowns against Detroit, and Justin Jefferson is approaching another thousand-yard season. Minnesota must make that level of offensive execution repeatable while limiting the dangerous throws that can negate the defense’s work. More early-down production and a reliable possession game would turn this team from a difficult matchup into a legitimate conference-title threat."
+      ],
+      "verdict": "A dangerous playoff contender; beating Washington would secure a berth.",
+      "division": "NFC North",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 10,
+      "l": 4,
+      "t": 0,
+      "pct": 0.714,
+      "pf": 278,
+      "pa": 228,
+      "diff": 50,
+      "playoff_seed": 6,
+      "last5": "3-2-0",
+      "streak": "L1",
+      "latest_result": "L 24–27 DET",
+      "stat_leaders": {
+        "passing": {
+          "player": "Kirk Cousins",
+          "value": 1538
+        },
+        "rushing": {
+          "player": "Aaron Jones",
+          "value": 713
+        },
+        "receiving": {
+          "player": "Justin Jefferson",
+          "value": 983
+        },
+        "sacks": {
+          "player": "Andrew Van Ginkel",
+          "value": 10
+        }
+      },
+      "stat_leaders_source": "https://www.vikings.com/team/stats",
+      "leaders": "Passing: Kirk Cousins 1,538 yds · Rushing: Aaron Jones 713 yds · Receiving: Justin Jefferson 983 yds · Sacks: Andrew Van Ginkel 10",
+      "injuries": "Hockenson questionable (chest/illness)",
+      "next_game": {
+        "opponent": "vs Washington Commanders",
+        "time": "Sat Dec 26 · 8:00 PM ET"
+      },
+      "key_production": "Team defense 16.3 points allowed/game (1st), 48 sacks; Jefferson 983 receiving yards, 6 TD"
+    },
+    {
+      "rank": 7,
+      "name": "Jacksonville Jaguars",
+      "previous": 8,
+      "previous_rank": 8,
+      "movement": 1,
+      "record": "10-4-0",
+      "last_five": "LWLWW",
+      "latest": {
+        "week": 15,
+        "opponent": "Houston Texans",
+        "result": "W",
+        "points": 16,
+        "allowed": 10,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "JAX",
+      "analysis": [
+        "We had Jacksonville behind Minnesota because of the latter’s defensive ceiling, but clinching a second straight AFC South behind backup Quinn Ewers is meaningful evidence of this team's depth. Jacksonville scored only 16 points in Houston and still won. That is not a game we need to romanticize; it is a game that shows the Jaguars have ways to survive when their primary quarterback is unavailable.",
+        "The defense allows 85.1 rushing yards a game, and Travis Hunter’s ability to affect possessions as a defender and receiver is a differentiator. The real challenge is sustaining the passing game while Lawrence’s status remains uncertain. Against Dallas, there will be opportunities to lean on Bhayshul Tuten rather than force the quarterback to be the headline. We are more convinced by the roster's options than by the perceived weakness of the South."
+      ],
+      "verdict": "Division champion. The remaining weeks are about health and moving up the AFC bracket.",
+      "division": "AFC South",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 10,
+      "l": 4,
+      "t": 0,
+      "pct": 0.714,
+      "pf": 376,
+      "pa": 233,
+      "diff": 143,
+      "playoff_seed": 3,
+      "last5": "3-2-0",
+      "streak": "W2",
+      "latest_result": "W 16–10 HOU",
+      "stat_leaders": {
+        "passing": {
+          "player": "Trevor Lawrence",
+          "value": 3167
+        },
+        "rushing": {
+          "player": "Bhayshul Tuten",
+          "value": 791
+        },
+        "receiving": {
+          "player": "Parker Washington",
+          "value": 781
+        },
+        "sacks": {
+          "player": "Josh Hines-Allen",
+          "value": 6.5
+        }
+      },
+      "stat_leaders_source": "https://www.jaguars.com/team/stats",
+      "leaders": "Passing: Trevor Lawrence 3,167 yds · Rushing: Bhayshul Tuten 791 yds · Receiving: Parker Washington 781 yds · Sacks: Josh Hines-Allen 6.5",
+      "injuries": "Lawrence and Jalen McLeod out (concussions)",
+      "next_game": {
+        "opponent": "at Dallas Cowboys",
+        "time": "Sun Dec 27 · 8:20 PM ET"
+      },
+      "key_production": "Lawrence 3,167 pass yards, 23 TD, 11 INT; Tuten 1,016 scrimmage yards; Hunter 5 INT and a receiving TD"
+    },
+    {
+      "rank": 8,
+      "name": "Seattle Seahawks",
+      "previous": 10,
+      "previous_rank": 10,
+      "movement": 2,
+      "record": "9-5-0",
+      "last_five": "WLWWW",
+      "latest": {
+        "week": 15,
+        "opponent": "Philadelphia Eagles",
+        "result": "W",
+        "points": 25,
+        "allowed": 17,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "SEA",
+      "analysis": [
+        "Seattle has the most productive receiver in our MVP conversation, but the Seahawks’ 25–17 victory over Philadelphia illustrates a more balanced case than simply getting the ball to JSN every snap. Darnold completed 21 of 28 passes and the defense held the Eagles under twenty points. This roster is capable of taking a lead and making an opponent chase it, which is a very different proposition from asking a receiver to win by himself.",
+        "The two remaining games against the Rams are effectively a short series for playoff positioning. We want Seattle to take advantage of defenses tilting toward Smith-Njigba by giving Cooper Kupp and the backs purposeful opportunities. In January, the difference between an explosive offense and a predictable offense is how well the other weapons punish that attention."
+      ],
+      "verdict": "The dangerous wild card. Beat the Rams on Christmas to create breathing room.",
+      "division": "NFC West",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 9,
+      "l": 5,
+      "t": 0,
+      "pct": 0.643,
+      "pf": 339,
+      "pa": 232,
+      "diff": 107,
+      "playoff_seed": 7,
+      "last5": "4-1-0",
+      "streak": "W3",
+      "latest_result": "W 25–17 PHI",
+      "stat_leaders": {
+        "passing": {
+          "player": "Sam Darnold",
+          "value": 2281
+        },
+        "rushing": {
+          "player": "Emanuel Wilson",
+          "value": 611
+        },
+        "receiving": {
+          "player": "Jaxon Smith-Njigba",
+          "value": 1613
+        },
+        "sacks": {
+          "player": "Byron Murphy II",
+          "value": 9
+        }
+      },
+      "stat_leaders_source": "https://www.seahawks.com/team/stats",
+      "leaders": "Passing: Sam Darnold 2,281 yds · Rushing: Emanuel Wilson 611 yds · Receiving: Jaxon Smith-Njigba 1,613 yds · Sacks: Byron Murphy II 9",
+      "injuries": "Demarcus Lawrence, Pritchett and Okada out",
+      "next_game": {
+        "opponent": "vs Los Angeles Rams",
+        "time": "Fri Dec 25 · 8:15 PM ET"
+      },
+      "key_production": "Smith-Njigba 100 catches, 1,613 yards, 15 TD; Murphy 9 sacks; Darnold 2,281 pass yards, 19 TD"
+    },
+    {
+      "rank": 9,
+      "name": "Cincinnati Bengals",
+      "previous": 7,
+      "previous_rank": 7,
+      "movement": -2,
+      "record": "9-5-0",
+      "last_five": "LWLWL",
+      "latest": {
+        "week": 15,
+        "opponent": "Carolina Panthers",
+        "result": "L",
+        "points": 20,
+        "allowed": 45,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "CIN",
+      "analysis": [
+        "We are not erasing the Bengals’ ceiling because of one awful Sunday, but allowing 45 points to Carolina is a different level of concern than losing a close game. Burrow leads the league in passing yards and has thrown 32 touchdowns. Chase and Higgins both eclipsed 95 receiving yards against Carolina. If that kind of offensive output still leaves Cincinnati chasing multiple scores, the defense is placing a nearly impossible burden on its best players.",
+        "An offense with this much receiving talent should not have to abandon the run every time it falls behind. We want the Bengals to use Chase Brown to find manageable downs, but sustaining possessions only matters if the defense starts forcing actual stops. The Browns are lurking within a game, and the Week 18 meeting could have division consequences. Cincinnati remains ninth because of what Burrow makes possible, not because we trust the whole operation."
+      ],
+      "verdict": "Division leader with legitimate postseason upside, but defensive reliability is our biggest concern.",
+      "division": "AFC North",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 9,
+      "l": 5,
+      "t": 0,
+      "pct": 0.643,
+      "pf": 377,
+      "pa": 316,
+      "diff": 61,
+      "playoff_seed": 4,
+      "last5": "2-3-0",
+      "streak": "L1",
+      "latest_result": "L 20–45 CAR",
+      "stat_leaders": {
+        "passing": {
+          "player": "Joe Burrow",
+          "value": 4016
+        },
+        "rushing": {
+          "player": "Chase Brown",
+          "value": 668
+        },
+        "receiving": {
+          "player": "Ja'Marr Chase",
+          "value": 1297
+        },
+        "sacks": {
+          "player": "Boye Mafe",
+          "value": 13.5
+        }
+      },
+      "stat_leaders_source": "https://www.bengals.com/team/stats",
+      "leaders": "Passing: Joe Burrow 4,016 yds · Rushing: Chase Brown 668 yds · Receiving: Ja'Marr Chase 1,297 yds · Sacks: Boye Mafe 13.5",
+      "injuries": "Oren Burks out; Perine questionable (hip)",
+      "next_game": {
+        "opponent": "at Indianapolis Colts",
+        "time": "Sat Dec 26 · 4:30 PM ET"
+      },
+      "key_production": "Burrow 4,016 pass yards, 32 TD, 8 INT; Chase 1,297 receiving yards; Mafe 13.5 sacks"
+    },
+    {
+      "rank": 10,
+      "name": "Kansas City Chiefs",
+      "previous": 9,
+      "previous_rank": 9,
+      "movement": -1,
+      "record": "9-5-0",
+      "last_five": "WLWLL",
+      "latest": {
+        "week": 15,
+        "opponent": "New England Patriots",
+        "result": "L",
+        "points": 20,
+        "allowed": 23,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "KC",
+      "analysis": [
+        "Kansas City’s loss to New England pushed the Chiefs two games behind Denver and forced us to look at this roster without the championship résumé attached. Mahomes threw for only 109 yards on Monday. This is not a declaration that he has lost his ability. It is a warning that Kansas City can no longer assume it will find enough explosive offense to erase a bad series of possessions.",
+        "The Chiefs still rank fourth in scoring defense, and Kenneth Walker has supplied legitimate run-game production. Those are reasons to keep Kansas City in the top ten, not excuses to pretend the offense is playing at a championship level. The next opponent is San Francisco. We want to see Kansas City win early downs, give Mahomes defined answers and keep its defense out of repeated short fields. A loss would make the division conversation even less realistic."
+      ],
+      "verdict": "Still dangerous, but the 49ers game is a test of present form, not past greatness.",
+      "division": "AFC West",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 9,
+      "l": 5,
+      "t": 0,
+      "pct": 0.643,
+      "pf": 338,
+      "pa": 239,
+      "diff": 99,
+      "playoff_seed": 5,
+      "last5": "2-3-0",
+      "streak": "L2",
+      "latest_result": "L 20–23 NE",
+      "stat_leaders": {
+        "passing": {
+          "player": "Patrick Mahomes",
+          "value": 3550
+        },
+        "rushing": {
+          "player": "Kenneth Walker III",
+          "value": 1104
+        },
+        "receiving": {
+          "player": "Travis Kelce",
+          "value": 833
+        },
+        "sacks": {
+          "player": "George Karlaftis",
+          "value": 9.5
+        }
+      },
+      "stat_leaders_source": "https://www.chiefs.com/team/stats",
+      "leaders": "Passing: Patrick Mahomes 3,550 yds · Rushing: Kenneth Walker III 1,104 yds · Receiving: Travis Kelce 833 yds · Sacks: George Karlaftis 9.5",
+      "injuries": "Moore, Eason, Norman-Lott, Bassa and Sneed listed questionable",
+      "next_game": {
+        "opponent": "vs San Francisco 49ers",
+        "time": "Sun Dec 27 · 4:25 PM ET"
+      },
+      "key_production": "Mahomes 3,550 pass yards, 24 TD, 8 INT; Walker 1,337 scrimmage yards and 14 TD; Kelce 833 receiving yards"
+    },
+    {
+      "rank": 11,
+      "name": "New York Giants",
+      "previous": 18,
+      "previous_rank": 18,
+      "movement": 7,
+      "record": "8-5-1",
+      "last_five": "WWLLW",
+      "latest": {
+        "week": 15,
+        "opponent": "Cleveland Browns",
+        "result": "W",
+        "points": 21,
+        "allowed": 13,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "NYG",
+      "analysis": [
+        "Our biggest riser is New York. Beating Cleveland 21–13 matters because the Giants secured a result against another club fighting for January despite coming in with a two-game skid. Arvell Reese and Colton Hood each intercepted a pass. A defense that can take the ball away gives an evolving offense a chance to win without asking everything of its quarterback.",
+        "We are not ignoring a negative scoring differential, and the Giants still need cleaner protection and more consistent early-down offense. But Nabers and Isaiah Likely create two different kinds of coverage problems, while Skattebo provides a physical alternative. The Monday matchup with Detroit will tell us whether New York can keep pace with an offense that scores in multiple ways. This is no longer just a pleasant rebuilding story."
+      ],
+      "verdict": "The East is within reach. A win and Washington loss or tie clinches it.",
+      "division": "NFC East",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 8,
+      "l": 5,
+      "t": 1,
+      "pct": 0.607,
+      "pf": 314,
+      "pa": 328,
+      "diff": -14,
+      "playoff_seed": 3,
+      "last5": "3-2-0",
+      "streak": "W1",
+      "latest_result": "W 21–13 CLE",
+      "stat_leaders": {
+        "passing": {
+          "player": "J.J. McCarthy",
+          "value": 1893
+        },
+        "rushing": {
+          "player": "Cam Skattebo",
+          "value": 745
+        },
+        "receiving": {
+          "player": "Malik Nabers",
+          "value": 1011
+        },
+        "sacks": {
+          "player": "Abdul Carter",
+          "value": 5
+        }
+      },
+      "stat_leaders_source": "https://www.giants.com/team/stats",
+      "leaders": "Passing: J.J. McCarthy 1,893 yds · Rushing: Cam Skattebo 745 yds · Receiving: Malik Nabers 1,011 yds · Sacks: Abdul Carter 5",
+      "injuries": "Mooney and Mauigoa out (knee, shoulder)",
+      "next_game": {
+        "opponent": "at Detroit Lions",
+        "time": "Mon Dec 28 · 8:15 PM ET"
+      },
+      "key_production": "Nabers 84 catches, 1,011 yards; Likely 783 yards, 9 TD; Reese 120 tackles, 4.5 sacks, 2 INT"
+    },
+    {
+      "rank": 12,
+      "name": "Carolina Panthers",
+      "previous": 15,
+      "previous_rank": 15,
+      "movement": 3,
+      "record": "8-6-0",
+      "last_five": "WWLWW",
+      "latest": {
+        "week": 15,
+        "opponent": "Cincinnati Bengals",
+        "result": "W",
+        "points": 45,
+        "allowed": 20,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "CAR",
+      "analysis": [
+        "We are officially done treating Carolina as an automatic first-round out. The 45–20 victory against Cincinnati followed a 52-point afternoon against New Orleans. Young threw for 340 yards and four scores on Sunday, and the combination of his passing efficiency and Hubbard's rushing production is making the offense much more difficult to defend. We are not awarding a division title extra power-ranking points; we are acknowledging a team that has found a sustainable identity.",
+        "The reason Carolina sits twelfth rather than in the top ten is defense. Allowing 26.7 points a game is a real problem when the opponent can dictate tempo. Pittsburgh’s run defense will test whether Carolina can create points when rushing lanes are contested. If Young can maintain efficient passing without relying on shootouts, this is a team that can make a wild-card visitor very uncomfortable."
+      ],
+      "verdict": "Team of the Week and NFC South champion. Now prove the offense travels.",
+      "division": "NFC South",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 8,
+      "l": 6,
+      "t": 0,
+      "pct": 0.571,
+      "pf": 406,
+      "pa": 374,
+      "diff": 32,
+      "playoff_seed": 4,
+      "last5": "4-1-0",
+      "streak": "W2",
+      "latest_result": "W 45–20 CIN",
+      "stat_leaders": {
+        "passing": {
+          "player": "Bryce Young",
+          "value": 3862
+        },
+        "rushing": {
+          "player": "Chuba Hubbard",
+          "value": 1354
+        },
+        "receiving": {
+          "player": "Tetairoa McMillan",
+          "value": 1144
+        },
+        "sacks": {
+          "player": "Princely Umanmielen",
+          "value": 7.5
+        }
+      },
+      "stat_leaders_source": "https://www.panthers.com/team/stats",
+      "leaders": "Passing: Bryce Young 3,862 yds · Rushing: Chuba Hubbard 1,354 yds · Receiving: Tetairoa McMillan 1,144 yds · Sacks: Princely Umanmielen 7.5",
+      "injuries": "Ekwonu, Lloyd and Horn among Week 15 outs",
+      "next_game": {
+        "opponent": "at Pittsburgh Steelers",
+        "time": "Sun Dec 27 · 1:00 PM ET"
+      },
+      "key_production": "Young 3,862 pass yards, 30 TD, 7 INT; Hubbard 1,695 scrimmage yards, 19 TD; McMillan 1,144 receiving yards"
+    },
+    {
+      "rank": 13,
+      "name": "New England Patriots",
+      "previous": 13,
+      "previous_rank": 13,
+      "movement": 0,
+      "record": "8-6-0",
+      "last_five": "LWWLW",
+      "latest": {
+        "week": 15,
+        "opponent": "Kansas City Chiefs",
+        "result": "W",
+        "points": 23,
+        "allowed": 20,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "NE",
+      "analysis": [
+        "We kept New England thirteenth, but the Monday win at Arrowhead changes how the AFC should look at the Patriots. Winning 23–20 away from home with quarterback uncertainty is the kind of result that can hold up when teams start measuring each other in January. Rhamondre Stevenson gives the offense a reliable way to get yards without relying on a quarterback creating every advantage.",
+        "The offense's minus-seven turnover margin is an issue that must be cleaned up, particularly against the Jets' pass rush. A healthier Maye would expand the playbook, but we are not projecting a return date. We want New England to win the Jets game with the quarterback actually available, not build its entire plan around a hypothetical return. The margin between the Patriots and Cleveland is too narrow for complacency."
+      ],
+      "verdict": "In the seventh AFC spot today. Close the deal against the Jets.",
+      "division": "AFC East",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 8,
+      "l": 6,
+      "t": 0,
+      "pct": 0.571,
+      "pf": 314,
+      "pa": 306,
+      "diff": 8,
+      "playoff_seed": 7,
+      "last5": "3-2-0",
+      "streak": "W1",
+      "latest_result": "W 23–20 KC",
+      "stat_leaders": {
+        "passing": {
+          "player": "Drake Maye",
+          "value": 2330
+        },
+        "rushing": {
+          "player": "Rhamondre Stevenson",
+          "value": 719
+        },
+        "receiving": {
+          "player": "DeMario Douglas",
+          "value": 608
+        },
+        "sacks": {
+          "player": "Elijah Ponder",
+          "value": 9.5
+        }
+      },
+      "stat_leaders_source": "https://www.patriots.com/team/stats",
+      "leaders": "Passing: Drake Maye 2,330 yds · Rushing: Rhamondre Stevenson 719 yds · Receiving: DeMario Douglas 608 yds · Sacks: Elijah Ponder 9.5",
+      "injuries": "Maye out (fibula); DeVito questionable (chest) before MNF",
+      "next_game": {
+        "opponent": "at New York Jets",
+        "time": "Sun Dec 27 · 1:00 PM ET"
+      },
+      "key_production": "DeVito 1,003 pass yards, 7 TD, 4 INT; Stevenson 1,077 scrimmage yards, 8 TD"
+    },
+    {
+      "rank": 14,
+      "name": "Los Angeles Rams",
+      "previous": 16,
+      "previous_rank": 16,
+      "movement": 2,
+      "record": "8-6-0",
+      "last_five": "WWLLW",
+      "latest": {
+        "week": 15,
+        "opponent": "Dallas Cowboys",
+        "result": "W",
+        "points": 30,
+        "allowed": 23,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "LAR",
+      "analysis": [
+        "Los Angeles recovered from two losses by beating Dallas 30–23, but the win did not automatically resolve the concerns that surfaced against San Francisco. We still believe the Rams are at their most dangerous when Blake Corum and Kyren Williams force defenses to account for both the run and pass on every snap. Together they have more than 2,200 scrimmage yards and can keep an offense from becoming a predictable one-quarterback operation.",
+        "Seattle presents the matchup the Rams cannot afford to treat casually. The teams play twice in three weeks. Los Angeles needs to protect possessions and limit the number of clean opportunities JSN gets, rather than try to outscore him by default. If its pass rush creates quick third-down exits, the Rams can control the shape of the game. There is no room to repeat the San Francisco performance."
+      ],
+      "verdict": "A legitimate wild-card threat. Christmas may determine whether they control their own path.",
+      "division": "NFC West",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 8,
+      "l": 6,
+      "t": 0,
+      "pct": 0.571,
+      "pf": 326,
+      "pa": 267,
+      "diff": 59,
+      "playoff_seed": null,
+      "last5": "3-2-0",
+      "streak": "W1",
+      "latest_result": "W 30–23 DAL",
+      "stat_leaders": {
+        "passing": {
+          "player": "Matthew Stafford",
+          "value": 3305
+        },
+        "rushing": {
+          "player": "Blake Corum",
+          "value": 1080
+        },
+        "receiving": {
+          "player": "Puka Nacua",
+          "value": 715
+        },
+        "sacks": {
+          "player": "Byron Young",
+          "value": 6.5
+        }
+      },
+      "stat_leaders_source": "https://www.therams.com/team/stats",
+      "leaders": "Passing: Matthew Stafford 3,305 yds · Rushing: Blake Corum 1,080 yds · Receiving: Puka Nacua 715 yds · Sacks: Byron Young 6.5",
+      "injuries": "Speights and Wallace out; Garrett questionable (knee)",
+      "next_game": {
+        "opponent": "at Seattle Seahawks",
+        "time": "Fri Dec 25 · 8:15 PM ET"
+      },
+      "key_production": "Corum 1,245 scrimmage yards, Williams 1,047; combined 17 TD"
+    },
+    {
+      "rank": 15,
+      "name": "Green Bay Packers",
+      "previous": 14,
+      "previous_rank": 14,
+      "movement": -1,
+      "record": "8-6-0",
+      "last_five": "LLWLW",
+      "latest": {
+        "week": 15,
+        "opponent": "Miami Dolphins",
+        "result": "W",
+        "points": 28,
+        "allowed": 7,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "GB",
+      "analysis": [
+        "The Packers' passing game belongs in the playoff conversation even if the team currently sits outside the field. Love has 29 touchdown throws, Watson and Golden are both over 1,100 receiving yards, and Xavier McKinney has eight interceptions. Beating Miami by three scores was expected, but that combination of explosive passing and defensive takeaways is how Green Bay can upset teams ranked above it.",
+        "The problem is the 79.7 rushing yards per game, last in the league. We do not need Green Bay to become a ground-and-pound team, but it needs enough credible running to prevent Chicago from dictating every passing situation. Love’s efficiency will mean more if the offense can finish drives in difficult weather and hold a lead without forcing the ball. All three remaining games are meaningful; there is no soft landing."
+      ],
+      "verdict": "One game outside the NFC field. Christmas in Chicago is a massive opportunity.",
+      "division": "NFC North",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 8,
+      "l": 6,
+      "t": 0,
+      "pct": 0.571,
+      "pf": 337,
+      "pa": 314,
+      "diff": 23,
+      "playoff_seed": null,
+      "last5": "2-3-0",
+      "streak": "W1",
+      "latest_result": "W 28–7 MIA",
+      "stat_leaders": {
+        "passing": {
+          "player": "Jordan Love",
+          "value": 3877
+        },
+        "rushing": {
+          "player": "Josh Jacobs",
+          "value": 307
+        },
+        "receiving": {
+          "player": "Christian Watson",
+          "value": 1188
+        },
+        "sacks": {
+          "player": "Lukas Van Ness",
+          "value": 8
+        }
+      },
+      "stat_leaders_source": "https://www.packers.com/team/stats",
+      "leaders": "Passing: Jordan Love 3,877 yds · Rushing: Josh Jacobs 307 yds · Receiving: Christian Watson 1,188 yds · Sacks: Lukas Van Ness 8",
+      "injuries": "Oliver, Brinson, Brooks and Cisse out",
+      "next_game": {
+        "opponent": "at Chicago Bears",
+        "time": "Fri Dec 25 · 1:00 PM ET"
+      },
+      "key_production": "Love 3,877 pass yards, 29 TD, 10 INT; Watson 1,188 receiving yards; Golden 1,160; McKinney 8 INT"
+    },
+    {
+      "rank": 16,
+      "name": "Cleveland Browns",
+      "previous": 11,
+      "previous_rank": 11,
+      "movement": -5,
+      "record": "8-6-0",
+      "last_five": "WLWWL",
+      "latest": {
+        "week": 15,
+        "opponent": "New York Giants",
+        "result": "L",
+        "points": 13,
+        "allowed": 21,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "CLE",
+      "analysis": [
+        "We moved Cleveland down five places after the loss to New York. This is not an overreaction to the final score: the Browns have been allowing too many sacks, fifty on the season, and a developing quarterback cannot reliably convert long-yardage downs when protection breaks down. Shedeur Sanders has been efficient in his opportunities, but the next step is establishing an offense that can withstand a defense taking away its preferred targets.",
+        "We still like the defensive foundation and the young receiving options. Fannin and Concepcion can make life easier for Sanders if Cleveland can create efficient first-down gains. The Browns need to win in Baltimore, where the opponent has little to lose, and then use Week 18 against Cincinnati as an opportunity rather than a desperation game. The 8–6 record has real value, but it is not a playoff berth."
+      ],
+      "verdict": "Still alive in the AFC North and wild-card race; the protection problem needs attention.",
+      "division": "AFC North",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 8,
+      "l": 6,
+      "t": 0,
+      "pct": 0.571,
+      "pf": 268,
+      "pa": 280,
+      "diff": -12,
+      "playoff_seed": null,
+      "last5": "3-2-0",
+      "streak": "L1",
+      "latest_result": "L 13–21 NYG",
+      "stat_leaders": {
+        "passing": {
+          "player": "Deshaun Watson",
+          "value": 2388
+        },
+        "rushing": {
+          "player": "Quinshon Judkins",
+          "value": 522
+        },
+        "receiving": {
+          "player": "Harold Fannin Jr.",
+          "value": 816
+        },
+        "sacks": {
+          "player": "Maliek Collins",
+          "value": 5.5,
+          "tied_with": "Mason Graham"
+        }
+      },
+      "stat_leaders_source": "https://www.clevelandbrowns.com/team/stats",
+      "leaders": "Passing: Deshaun Watson 2,388 yds · Rushing: Quinshon Judkins 522 yds · Receiving: Harold Fannin Jr. 816 yds · Sacks: Maliek Collins / Mason Graham 5.5",
+      "injuries": "Judkins and Hall Jr. out (concussions)",
+      "next_game": {
+        "opponent": "at Baltimore Ravens",
+        "time": "Sun Dec 27 · 1:00 PM ET"
+      },
+      "key_production": "Sanders 951 pass yards, 5 TD, 2 INT; Fannin 816 receiving yards; Concepcion 719 receiving yards"
+    },
+    {
+      "rank": 17,
+      "name": "Pittsburgh Steelers",
+      "previous": 12,
+      "previous_rank": 12,
+      "movement": -5,
+      "record": "8-5-1",
+      "last_five": "LWWLT",
+      "latest": {
+        "week": 15,
+        "opponent": "Baltimore Ravens",
+        "result": "T",
+        "points": 13,
+        "allowed": 13,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "PIT",
+      "analysis": [
+        "The 13–13 tie with Baltimore was a missed opportunity. Pittsburgh's defense has been good enough to keep games manageable all year, particularly against the run, and Jaylen Warren gives the offense a genuine possession weapon. Yet we keep returning to the same issue: when the defense creates a game with a narrow margin, the offense too often fails to capitalize on the opportunities available.",
+        "Carolina offers a completely different problem. If Bryce Young and Hubbard build another high-scoring game, Pittsburgh will have to produce more than a couple of long scoring possessions to remain competitive. We would use the running game to shorten the matchup but avoid playing so cautiously that one mistake decides it. A playoff team must have a plan for both 13–13 and 28–28."
+      ],
+      "verdict": "Currently in the field, but not safe; the Panthers will test its offensive ceiling.",
+      "division": "AFC North",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 8,
+      "l": 5,
+      "t": 1,
+      "pct": 0.607,
+      "pf": 276,
+      "pa": 256,
+      "diff": 20,
+      "playoff_seed": 6,
+      "last5": "2-2-1",
+      "streak": "T1",
+      "latest_result": "T 13–13 BAL",
+      "stat_leaders": {
+        "passing": {
+          "player": "Aaron Rodgers",
+          "value": 2241
+        },
+        "rushing": {
+          "player": "Jaylen Warren",
+          "value": 917
+        },
+        "receiving": {
+          "player": "DK Metcalf",
+          "value": 687
+        },
+        "sacks": {
+          "player": "T.J. Watt",
+          "value": 11.5
+        }
+      },
+      "stat_leaders_source": "https://www.steelers.com/team/stats",
+      "leaders": "Passing: Aaron Rodgers 2,241 yds · Rushing: Jaylen Warren 917 yds · Receiving: DK Metcalf 687 yds · Sacks: T.J. Watt 11.5",
+      "injuries": "Sawyer, Kent and Murphy-Bunting out; Boswell questionable",
+      "next_game": {
+        "opponent": "vs Carolina Panthers",
+        "time": "Sun Dec 27 · 1:00 PM ET"
+      },
+      "key_production": "Warren 1,294 scrimmage yards; defense allows 83.6 rush yards/game (2nd), 18.3 points/game (5th)"
+    },
+    {
+      "rank": 18,
+      "name": "Washington Commanders",
+      "previous": 17,
+      "previous_rank": 17,
+      "movement": -1,
+      "record": "6-7-1",
+      "last_five": "WWLWL",
+      "latest": {
+        "week": 15,
+        "opponent": "Atlanta Falcons",
+        "result": "L",
+        "points": 21,
+        "allowed": 22,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "WAS",
+      "analysis": [
+        "Washington's one-point loss to Atlanta hurts because the Giants now have a two-game cushion in the win column. Jayden Daniels threw two touchdown passes and Sonny Styles produced a defensive score, yet those contributions were not enough. A league-best plus-eleven turnover differential tells us Washington has repeatedly created chances to win; the record tells us it has not consistently finished those chances.",
+        "The pass defense allows 248.1 yards a game, and that weakness can nullify the benefit of its takeaways. Minnesota is a difficult matchup because Washington needs to sustain offense against the best scoring defense in football and prevent Jefferson from taking control. We would build around Daniels' mobility and use the run to limit expensive third downs. There are still reasons to believe in the roster, but the division route is narrowing fast."
+      ],
+      "verdict": "Must win and get help. A Giants victory paired with a Washington loss ends the East race.",
+      "division": "NFC East",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 6,
+      "l": 7,
+      "t": 1,
+      "pct": 0.464,
+      "pf": 308,
+      "pa": 328,
+      "diff": -20,
+      "playoff_seed": null,
+      "last5": "3-2-0",
+      "streak": "L1",
+      "latest_result": "L 21–22 ATL",
+      "stat_leaders": {
+        "passing": {
+          "player": "Jayden Daniels",
+          "value": 2219
+        },
+        "rushing": {
+          "player": "Jacory Croskey-Merritt",
+          "value": 516
+        },
+        "receiving": {
+          "player": "Stefon Diggs",
+          "value": 649
+        },
+        "sacks": {
+          "player": "Odafe Oweh",
+          "value": 6
+        }
+      },
+      "stat_leaders_source": "https://www.commanders.com/team/stats",
+      "leaders": "Passing: Jayden Daniels 2,219 yds · Rushing: Jacory Croskey-Merritt 516 yds · Receiving: Stefon Diggs 649 yds · Sacks: Odafe Oweh 6",
+      "injuries": "Dyami Brown and Omenihu out; Cosmi questionable",
+      "next_game": {
+        "opponent": "at Minnesota Vikings",
+        "time": "Sat Dec 26 · 8:00 PM ET"
+      },
+      "key_production": "Daniels 2,219 pass yards, 13 TD, 5 INT; Styles 130 tackles, 2 INT; turnover margin +11"
+    },
+    {
+      "rank": 19,
+      "name": "New York Jets",
+      "previous": 22,
+      "previous_rank": 22,
+      "movement": 3,
+      "record": "5-9-0",
+      "last_five": "LWWLW",
+      "latest": {
+        "week": 15,
+        "opponent": "Arizona Cardinals",
+        "result": "W",
+        "points": 35,
+        "allowed": 14,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "NYJ",
+      "analysis": [
+        "A 35–14 victory over Arizona earns the Jets a three-place jump. Geno Smith’s four interceptions across his passing attempts this season are a sign that this offense is capable of protecting possessions, and David Bailey is turning opposing protection schemes into a weekly concern. That gives the Jets two complementary advantages, something a five-win record might not suggest.",
+        "We want to see the organization get more out of Bailey without requiring him to perform a rescue act every time the opponent has the ball. The run defense and third-down offense need improvement, and the Jets cannot rely on low-risk quarterback play alone to manufacture points. New England is an opportunity to beat a team with real stakes in the AFC race. Win that kind of game before we call this a breakthrough."
+      ],
+      "verdict": "Faint playoff hopes at best; the evaluation of Bailey and the offensive foundation is the real story.",
+      "division": "AFC East",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 5,
+      "l": 9,
+      "t": 0,
+      "pct": 0.357,
+      "pf": 301,
+      "pa": 328,
+      "diff": -27,
+      "playoff_seed": null,
+      "last5": "3-2-0",
+      "streak": "W1",
+      "latest_result": "W 35–14 ARI",
+      "stat_leaders": {
+        "passing": {
+          "player": "Geno Smith",
+          "value": 3077
+        },
+        "rushing": {
+          "player": "Braelon Allen",
+          "value": 915
+        },
+        "receiving": {
+          "player": "Garrett Wilson",
+          "value": 889
+        },
+        "sacks": {
+          "player": "David Bailey",
+          "value": 13
+        }
+      },
+      "stat_leaders_source": "https://www.newyorkjets.com/team/stats",
+      "leaders": "Passing: Geno Smith 3,077 yds · Rushing: Braelon Allen 915 yds · Receiving: Garrett Wilson 889 yds · Sacks: David Bailey 13",
+      "injuries": "Anez Cooper and Tyler Baron out; Mitchell questionable",
+      "next_game": {
+        "opponent": "vs New England Patriots",
+        "time": "Sun Dec 27 · 1:00 PM ET"
+      },
+      "key_production": "Smith 3,077 pass yards, 19 TD, 4 INT; Allen 1,073 scrimmage yards; Bailey 13 sacks"
+    },
+    {
+      "rank": 20,
+      "name": "Houston Texans",
+      "previous": 20,
+      "previous_rank": 20,
+      "movement": 0,
+      "record": "5-9-0",
+      "last_five": "WWLLL",
+      "latest": {
+        "week": 15,
+        "opponent": "Jacksonville Jaguars",
+        "result": "L",
+        "points": 10,
+        "allowed": 16,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "HOU",
+      "analysis": [
+        "Houston lost a 16–10 game to a Jacksonville team without Trevor Lawrence. This is exactly why we cannot grade the Texans on their collection of impressive individual numbers. Stroud has 27 touchdown passes and Will Anderson remains a major defensive weapon. Yet the team is 5–9 despite outscoring opponents overall. Houston has too often failed to turn those advantages into victories.",
+        "The running game is near the bottom of the league, leaving too much of the offense to the quarterback and pass-catchers. We would make the next three games a test of whether Houston can run effectively enough to keep defenses honest and finish possessions when the game is tight. Against Philadelphia, the pass rush should have an opportunity to take pressure off Stroud. The larger question is how the Texans turn a competitive roster into a consistent contender."
+      ],
+      "verdict": "Playoff hopes are extremely slim. The offseason cannot be limited to adding more star power.",
+      "division": "AFC South",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 5,
+      "l": 9,
+      "t": 0,
+      "pct": 0.357,
+      "pf": 324,
+      "pa": 296,
+      "diff": 28,
+      "playoff_seed": null,
+      "last5": "2-3-0",
+      "streak": "L3",
+      "latest_result": "L 10–16 JAX",
+      "stat_leaders": {
+        "passing": {
+          "player": "C.J. Stroud",
+          "value": 3729
+        },
+        "rushing": {
+          "player": "Woody Marks",
+          "value": 496
+        },
+        "receiving": {
+          "player": "Nico Collins",
+          "value": 773
+        },
+        "sacks": {
+          "player": "Will Anderson Jr.",
+          "value": 11.5
+        }
+      },
+      "stat_leaders_source": "https://www.houstontexans.com/team/stats",
+      "leaders": "Passing: C.J. Stroud 3,729 yds · Rushing: Woody Marks 496 yds · Receiving: Nico Collins 773 yds · Sacks: Will Anderson Jr. 11.5",
+      "injuries": "Klein and Ingram out; Brown, Ersery and Barmore questionable",
+      "next_game": {
+        "opponent": "at Philadelphia Eagles",
+        "time": "Thu Dec 24 · 8:15 PM ET"
+      },
+      "key_production": "Stroud 3,729 pass yards, 27 TD, 8 INT; Anderson 11.5 sacks, 17 TFL; team 85.3 rush yards/game"
+    },
+    {
+      "rank": 21,
+      "name": "Las Vegas Raiders",
+      "previous": 24,
+      "previous_rank": 24,
+      "movement": 3,
+      "record": "5-9-0",
+      "last_five": "LLWLL",
+      "latest": {
+        "week": 15,
+        "opponent": "Denver Broncos",
+        "result": "L",
+        "points": 30,
+        "allowed": 31,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "LV",
+      "analysis": [
+        "The Raiders lost 31–30 to Denver, but Fernando Mendoza delivered one of the most important individual performances of their season: 224 passing yards, two passing touchdowns and 70 yards plus a touchdown on the ground. We do not confuse a promising afternoon with a finished franchise quarterback. We do recognize that the mobility and passing efficiency give the offense a path that did not have to depend on one veteran quarterback window.",
+        "Las Vegas' defensive issues are serious; it has allowed 412 points. There is no way to fairly evaluate the rookie if he is asked to chase thirty points every week. With Jeanty and Bowers as building blocks, we want a consistent plan that tests Mendoza’s processing, not just whether he can create a highlight. Tennessee offers a different challenge than Denver and another opportunity to build confidence."
+      ],
+      "verdict": "A developing offense, rather than a viable contender. Keep Mendoza’s evaluation grounded in the actual circumstances.",
+      "division": "AFC West",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 5,
+      "l": 9,
+      "t": 0,
+      "pct": 0.357,
+      "pf": 339,
+      "pa": 412,
+      "diff": -73,
+      "playoff_seed": null,
+      "last5": "1-4-0",
+      "streak": "L2",
+      "latest_result": "L 30–31 DEN",
+      "stat_leaders": {
+        "passing": {
+          "player": "Fernando Mendoza",
+          "value": 1067
+        },
+        "rushing": {
+          "player": "Ashton Jeanty",
+          "value": 594
+        },
+        "receiving": {
+          "player": "Brock Bowers",
+          "value": 841
+        },
+        "sacks": {
+          "player": "Maxx Crosby",
+          "value": 5.5
+        }
+      },
+      "stat_leaders_source": "https://www.raiders.com/team/stats",
+      "leaders": "Passing: Fernando Mendoza 1,067 yds · Rushing: Ashton Jeanty 594 yds · Receiving: Brock Bowers 841 yds · Sacks: Maxx Crosby 5.5",
+      "injuries": "Bech, Zuhn, Pegues and Luter Jr. questionable",
+      "next_game": {
+        "opponent": "vs Tennessee Titans",
+        "time": "Sun Dec 27 · 4:05 PM ET"
+      },
+      "key_production": "Mendoza 1,067 pass yards, 6 TD, 2 INT; Jeanty 1,282 scrimmage yards; Bowers 841 receiving yards"
+    },
+    {
+      "rank": 22,
+      "name": "Tampa Bay Buccaneers",
+      "previous": 19,
+      "previous_rank": 19,
+      "movement": -3,
+      "record": "5-9-0",
+      "last_five": "LLWWL",
+      "latest": {
+        "week": 15,
+        "opponent": "New Orleans Saints",
+        "result": "L",
+        "points": 20,
+        "allowed": 32,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "TB",
+      "analysis": [
+        "A loss to New Orleans ended Tampa’s division-title pursuit with three games remaining. The Buccaneers rank second in rushing yards per game, but their passing game sits near the bottom of the league. Irving's availability was an issue against the Saints, which made it even more important that the offense find alternatives instead of depending on its most productive runner.",
+        "The defense leads the league in interceptions, and that provides a case for keeping pieces of the existing roster intact. However, an offense that has struggled to protect the quarterback and sustain the passing game cannot count on takeaways as its weekly scoring plan. We would spend the final stretch determining which offensive line combinations and receivers can make the unit credible on obvious passing downs. A collection of talent is not a substitute for an identity."
+      ],
+      "verdict": "Division crown gone; use the Atlanta game to begin answering questions for next season.",
+      "division": "NFC South",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 5,
+      "l": 9,
+      "t": 0,
+      "pct": 0.357,
+      "pf": 316,
+      "pa": 323,
+      "diff": -7,
+      "playoff_seed": null,
+      "last5": "2-3-0",
+      "streak": "L1",
+      "latest_result": "L 20–32 NO",
+      "stat_leaders": {
+        "passing": {
+          "player": "Baker Mayfield",
+          "value": 2139
+        },
+        "rushing": {
+          "player": "Bucky Irving",
+          "value": 1170
+        },
+        "receiving": {
+          "player": "Emeka Egbuka",
+          "value": 487
+        },
+        "sacks": {
+          "player": "Yaya Diaby",
+          "value": 6.5
+        }
+      },
+      "stat_leaders_source": "https://www.buccaneers.com/team/stats",
+      "leaders": "Passing: Baker Mayfield 2,139 yds · Rushing: Bucky Irving 1,170 yds · Receiving: Emeka Egbuka 487 yds · Sacks: Yaya Diaby 6.5",
+      "injuries": "Irving, Skule and Winfield Jr. out",
+      "next_game": {
+        "opponent": "at Atlanta Falcons",
+        "time": "Sun Dec 27 · 1:00 PM ET"
+      },
+      "key_production": "Irving 1,364 scrimmage yards, 12 TD; defense 20 INT; Mayfield 2,139 pass yards, 11 TD"
+    },
+    {
+      "rank": 23,
+      "name": "Dallas Cowboys",
+      "previous": 21,
+      "previous_rank": 21,
+      "movement": -2,
+      "record": "5-9-0",
+      "last_five": "LWLLL",
+      "latest": {
+        "week": 15,
+        "opponent": "Los Angeles Rams",
+        "result": "L",
+        "points": 23,
+        "allowed": 30,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "DAL",
+      "analysis": [
+        "Dallas put up 23 points in Los Angeles and lost another game. A quarterback with 28 touchdown passes and a receiving corps led by Lamb and Pickens should be the foundation of a playoff-caliber offense. Instead, the Cowboys allow a league-worst 382.8 yards a game, including 152.4 on the ground. We cannot grade Prescott as if he is responsible for every possession the defense gives away.",
+        "The front must be able to win against the run without committing extra help, or opponents will continue controlling game tempo. Against Jacksonville, Dallas faces a roster that can take advantage of the exact imbalance it has struggled with all season. We want the Cowboys' offseason conversation to start with defensive structure rather than reflexively blaming the quarterback for a five-win season."
+      ],
+      "verdict": "An offense capable of competing, a defense that has not been. The record reflects the imbalance.",
+      "division": "NFC East",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 5,
+      "l": 9,
+      "t": 0,
+      "pct": 0.357,
+      "pf": 408,
+      "pa": 417,
+      "diff": -9,
+      "playoff_seed": null,
+      "last5": "1-4-0",
+      "streak": "L3",
+      "latest_result": "L 23–30 LAR",
+      "stat_leaders": {
+        "passing": {
+          "player": "Dak Prescott",
+          "value": 3714
+        },
+        "rushing": {
+          "player": "Javonte Williams",
+          "value": 957
+        },
+        "receiving": {
+          "player": "CeeDee Lamb",
+          "value": 1362
+        },
+        "sacks": {
+          "player": "Quinnen Williams",
+          "value": 9
+        }
+      },
+      "stat_leaders_source": "https://www.dallascowboys.com/team/stats",
+      "leaders": "Passing: Dak Prescott 3,714 yds · Rushing: Javonte Williams 957 yds · Receiving: CeeDee Lamb 1,362 yds · Sacks: Quinnen Williams 9",
+      "injuries": "Turpin and Ferguson questionable",
+      "next_game": {
+        "opponent": "vs Jacksonville Jaguars",
+        "time": "Sun Dec 27 · 8:20 PM ET"
+      },
+      "key_production": "Prescott 3,714 pass yards, 28 TD, 9 INT; Lamb 1,362 receiving yards, 10 TD; Pickens 960 yards"
+    },
+    {
+      "rank": 24,
+      "name": "Baltimore Ravens",
+      "previous": 26,
+      "previous_rank": 26,
+      "movement": 2,
+      "record": "4-9-1",
+      "last_five": "LLLLT",
+      "latest": {
+        "week": 15,
+        "opponent": "Pittsburgh Steelers",
+        "result": "T",
+        "points": 13,
+        "allowed": 13,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "BAL",
+      "analysis": [
+        "Baltimore finally stopped a long losing run with a tie, but a 13–13 result against Pittsburgh is not a return to contention. The Ravens have allowed 366 points, and the secondary's recent injury issues complicate any effort to find stability. Henry still provides a reliable scoring weapon and Flowers has passed a thousand receiving yards, yet those accomplishments do not translate into enough complete drives.",
+        "The priority now should be identifying a sustainable defensive identity and determining how the quarterback situation shapes the offense. Cleveland is fighting for a postseason berth; Baltimore can use that matchup as a measuring stick rather than a consolation game. We would judge the final stretch by whether the Ravens can close a contested game without relying on a single explosive run or a turnover."
+      ],
+      "verdict": "The season has fallen well short of expectations. The evaluation of the defense should drive the offseason.",
+      "division": "AFC North",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 4,
+      "l": 9,
+      "t": 1,
+      "pct": 0.321,
+      "pf": 310,
+      "pa": 366,
+      "diff": -56,
+      "playoff_seed": null,
+      "last5": "0-4-1",
+      "streak": "T1",
+      "latest_result": "T 13–13 PIT",
+      "stat_leaders": {
+        "passing": {
+          "player": "Jacoby Brissett",
+          "value": 1351
+        },
+        "rushing": {
+          "player": "Derrick Henry",
+          "value": 942
+        },
+        "receiving": {
+          "player": "Zay Flowers",
+          "value": 1043
+        },
+        "sacks": {
+          "player": "Mike Green",
+          "value": 10
+        }
+      },
+      "stat_leaders_source": "https://www.baltimoreravens.com/team/stats",
+      "leaders": "Passing: Jacoby Brissett 1,351 yds · Rushing: Derrick Henry 942 yds · Receiving: Zay Flowers 1,043 yds · Sacks: Mike Green 10",
+      "injuries": "Hendrickson, Martin and Wiggins among Week 15 outs",
+      "next_game": {
+        "opponent": "vs Cleveland Browns",
+        "time": "Sun Dec 27 · 1:00 PM ET"
+      },
+      "key_production": "Henry 942 rush yards, 13 rushing TD; Flowers 1,043 receiving yards; Brissett 3,070 combined-team pass yards"
+    },
+    {
+      "rank": 25,
+      "name": "New Orleans Saints",
+      "previous": 28,
+      "previous_rank": 28,
+      "movement": 3,
+      "record": "4-10-0",
+      "last_five": "LLLLW",
+      "latest": {
+        "week": 15,
+        "opponent": "Tampa Bay Buccaneers",
+        "result": "W",
+        "points": 32,
+        "allowed": 20,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "NO",
+      "analysis": [
+        "We moved New Orleans up three spots after the Saints beat Tampa 32–20. That result is more meaningful than an empty late-season win because the Buccaneers still entered the week with division stakes. Spencer Rattler has been given another opportunity while Tyler Shough is out, and Chris Olave remains the kind of receiver a competent offense can use as a foundational target.",
+        "The Saints have a minus-nine turnover margin and allow too much rushing yardage. We do not want a late offensive spike to conceal the problems that produced ten losses. Instead, evaluate the quarterback's ability to create repeatable drives, and whether the defense can create pressure while remaining solid against the run. Arizona gives them a chance to demonstrate growth against a similarly struggling opponent."
+      ],
+      "verdict": "The win changes the conversation, not the season. Look for repeatable execution.",
+      "division": "NFC South",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 4,
+      "l": 10,
+      "t": 0,
+      "pct": 0.286,
+      "pf": 311,
+      "pa": 381,
+      "diff": -70,
+      "playoff_seed": null,
+      "last5": "1-4-0",
+      "streak": "W1",
+      "latest_result": "W 32–20 TB",
+      "stat_leaders": {
+        "passing": {
+          "player": "Tyler Shough",
+          "value": 2633
+        },
+        "rushing": {
+          "player": "Travis Etienne",
+          "value": 451
+        },
+        "receiving": {
+          "player": "Chris Olave",
+          "value": 1254
+        },
+        "sacks": {
+          "player": "Carl Granderson",
+          "value": 10.5
+        }
+      },
+      "stat_leaders_source": "https://www.neworleanssaints.com/team/stats",
+      "leaders": "Passing: Tyler Shough 2,633 yds · Rushing: Travis Etienne 451 yds · Receiving: Chris Olave 1,254 yds · Sacks: Carl Granderson 10.5",
+      "injuries": "Shough out (shoulder); Werner and Emerson out",
+      "next_game": {
+        "opponent": "vs Arizona Cardinals",
+        "time": "Sun Dec 27 · 1:00 PM ET"
+      },
+      "key_production": "Olave 86 catches, 1,254 yards; Rattler 682 pass yards, 5 TD, 4 INT"
+    },
+    {
+      "rank": 26,
+      "name": "Indianapolis Colts",
+      "previous": 25,
+      "previous_rank": 25,
+      "movement": -1,
+      "record": "4-10-0",
+      "last_five": "WLLWL",
+      "latest": {
+        "week": 15,
+        "opponent": "Tennessee Titans",
+        "result": "L",
+        "points": 14,
+        "allowed": 20,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "IND",
+      "analysis": [
+        "Following a shutout win over Philadelphia, the Colts scored only fourteen points against Tennessee. That is the volatility we have been dealing with all season. Jonathan Taylor remains a high-level offensive weapon, and Tyler Warren provides the kind of reliable underneath option that can make life easier for a developing quarterback. But the passing offense as a whole is producing just 166.1 yards per game.",
+        "Anthony Richardson’s mobility adds value when the first read disappears; it should not become the main answer every time the pocket gets uncomfortable. Against the Bengals' productive offense, Indianapolis needs to protect possessions and test whether its play-action game can create clean intermediate throws. We want to see consistency across several games before drawing sweeping conclusions about the quarterback room."
+      ],
+      "verdict": "Ten losses. The final games should be about meaningful player development and offensive structure.",
+      "division": "AFC South",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 4,
+      "l": 10,
+      "t": 0,
+      "pct": 0.286,
+      "pf": 282,
+      "pa": 351,
+      "diff": -69,
+      "playoff_seed": null,
+      "last5": "2-3-0",
+      "streak": "L1",
+      "latest_result": "L 14–20 TEN",
+      "stat_leaders": {
+        "passing": {
+          "player": "Anthony Richardson",
+          "value": 561
+        },
+        "rushing": {
+          "player": "Jonathan Taylor",
+          "value": 1016
+        },
+        "receiving": {
+          "player": "Tyler Warren",
+          "value": 460
+        },
+        "sacks": {
+          "player": "Adetomiwa Adebawore",
+          "value": 7
+        }
+      },
+      "stat_leaders_source": "https://www.colts.com/team/stats",
+      "leaders": "Passing: Anthony Richardson 561 yds · Rushing: Jonathan Taylor 1,016 yds · Receiving: Tyler Warren 460 yds · Sacks: Adetomiwa Adebawore 7",
+      "injuries": "Mallory, Ogletree and Arden Key out",
+      "next_game": {
+        "opponent": "vs Cincinnati Bengals",
+        "time": "Sat Dec 26 · 4:30 PM ET"
+      },
+      "key_production": "Taylor 1,366 scrimmage yards, 11 TD; Warren 460 receiving yards; Richardson 561 pass yards, 3 TD, 1 INT"
+    },
+    {
+      "rank": 27,
+      "name": "Arizona Cardinals",
+      "previous": 23,
+      "previous_rank": 23,
+      "movement": -4,
+      "record": "4-10-0",
+      "last_five": "LLLWL",
+      "latest": {
+        "week": 15,
+        "opponent": "New York Jets",
+        "result": "L",
+        "points": 14,
+        "allowed": 35,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "ARI",
+      "analysis": [
+        "Arizona’s 35–14 home loss to the Jets exposed the same imbalance that has defined the season. Trey McBride has caught 102 passes, but the team's scoring offense ranks near the bottom and the defense is surrendering a league-high 30.2 points per game. A high-volume tight end is a resource; he cannot cover every deficiency on the roster.",
+        "The Cardinals need to understand how the rest of the offense can benefit from the attention McBride receives. We want more opportunities outside the numbers and a credible run game, while the defense must improve early-down tackling and the ability to keep opponents out of scoring range. The Saints matchup is a chance to test those priorities without expecting a dramatic turnaround in three weeks."
+      ],
+      "verdict": "A major roster-building offseason awaits. Our ranking is about the current team, not its best player.",
+      "division": "NFC West",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 4,
+      "l": 10,
+      "t": 0,
+      "pct": 0.286,
+      "pf": 261,
+      "pa": 423,
+      "diff": -162,
+      "playoff_seed": null,
+      "last5": "1-4-0",
+      "streak": "L1",
+      "latest_result": "L 14–35 NYJ",
+      "stat_leaders": {
+        "passing": {
+          "player": "Kedon Slovis",
+          "value": 524
+        },
+        "rushing": {
+          "player": "Tyler Allgeier",
+          "value": 678
+        },
+        "receiving": {
+          "player": "Trey McBride",
+          "value": 891
+        },
+        "sacks": {
+          "player": "Zaven Collins",
+          "value": 4,
+          "tied_with": "Josh Sweat"
+        }
+      },
+      "stat_leaders_source": "https://www.azcardinals.com/team/stats",
+      "leaders": "Passing: Kedon Slovis 524 yds · Rushing: Tyler Allgeier 678 yds · Receiving: Trey McBride 891 yds · Sacks: Zaven Collins / Josh Sweat 4",
+      "injuries": "Jeremiyah Love out (ankle); Beck questionable (back)",
+      "next_game": {
+        "opponent": "at New Orleans Saints",
+        "time": "Sun Dec 27 · 1:00 PM ET"
+      },
+      "key_production": "McBride 102 catches, 891 receiving yards, 7 TD; Allgeier 832 scrimmage yards; team allows 30.2 points/game"
+    },
+    {
+      "rank": 28,
+      "name": "Atlanta Falcons",
+      "previous": 30,
+      "previous_rank": 30,
+      "movement": 2,
+      "record": "4-10-0",
+      "last_five": "LLLLW",
+      "latest": {
+        "week": 15,
+        "opponent": "Washington Commanders",
+        "result": "W",
+        "points": 22,
+        "allowed": 21,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "ATL",
+      "analysis": [
+        "Atlanta finally ended its losing streak by beating Washington 22–21. We give the Falcons credit for finishing a game against a team that still had a division path, but their negative turnover margin and third-down rate explain how an offense featuring Bijan Robinson and Drake London has produced so little winning football. Robinson's 1,641 scrimmage yards should be a foundation, not something the offense repeatedly has to overcome.",
+        "We would make the final stretch a deliberate evaluation of how the Falcons create manageable downs around the run game without becoming predictable. On defense, taking away possessions matters more than a collection of isolated impressive plays. Tampa Bay brings a credible ground attack that can test Atlanta’s discipline. Four wins are not enough to justify complacency about the roster's direction."
+      ],
+      "verdict": "A welcome victory, but Atlanta still needs to establish a reliable identity on both sides.",
+      "division": "NFC South",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 4,
+      "l": 10,
+      "t": 0,
+      "pct": 0.286,
+      "pf": 262,
+      "pa": 354,
+      "diff": -92,
+      "playoff_seed": null,
+      "last5": "1-4-0",
+      "streak": "W1",
+      "latest_result": "W 22–21 WAS",
+      "stat_leaders": {
+        "passing": {
+          "player": "Michael Penix Jr.",
+          "value": 1905
+        },
+        "rushing": {
+          "player": "Bijan Robinson",
+          "value": 1219
+        },
+        "receiving": {
+          "player": "Drake London",
+          "value": 1123
+        },
+        "sacks": {
+          "player": "Za'Darius Smith",
+          "value": 6.5
+        }
+      },
+      "stat_leaders_source": "https://www.atlantafalcons.com/team/stats",
+      "leaders": "Passing: Michael Penix Jr. 1,905 yds · Rushing: Bijan Robinson 1,219 yds · Receiving: Drake London 1,123 yds · Sacks: Za'Darius Smith 6.5",
+      "injuries": "Bowman out; London (LaCale), Woods and Hellams questionable",
+      "next_game": {
+        "opponent": "vs Tampa Bay Buccaneers",
+        "time": "Sun Dec 27 · 1:00 PM ET"
+      },
+      "key_production": "Robinson 1,641 scrimmage yards, 9 TD; London 1,123 receiving yards; team turnover margin −12"
+    },
+    {
+      "rank": 29,
+      "name": "Philadelphia Eagles",
+      "previous": 29,
+      "previous_rank": 29,
+      "movement": 0,
+      "record": "4-10-0",
+      "last_five": "WWLLL",
+      "latest": {
+        "week": 15,
+        "opponent": "Seattle Seahawks",
+        "result": "L",
+        "points": 17,
+        "allowed": 25,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "PHI",
+      "analysis": [
+        "Seattle held Philadelphia to seventeen points one week after Indianapolis shut the Eagles out. The offense averages 265.9 yards per game, last in the league, and has allowed 47 sacks. We cannot treat those numbers as ordinary variance. Even when a talented receiver like DeVonta Smith produces an explosive play, the unit has struggled to make the offense work for an entire afternoon.",
+        "Philadelphia's defensive front still has productive individual pieces, but it is hard to protect a defense when the offense routinely leaves it with another possession to defend. Against Houston, protection is going to be an immediate concern given Will Anderson’s production. We would prioritize fixing the down-to-down operation rather than assuming a single change at quarterback or receiver will restore the old standard."
+      ],
+      "verdict": "A disappointing season, with offensive structure and availability requiring a hard offseason review.",
+      "division": "NFC East",
+      "conference": "NFC",
+      "movement_baseline": "December 15",
+      "w": 4,
+      "l": 10,
+      "t": 0,
+      "pct": 0.286,
+      "pf": 261,
+      "pa": 366,
+      "diff": -105,
+      "playoff_seed": null,
+      "last5": "2-3-0",
+      "streak": "L3",
+      "latest_result": "L 17–25 SEA",
+      "stat_leaders": {
+        "passing": {
+          "player": "Joe Milton III",
+          "value": 1100
+        },
+        "rushing": {
+          "player": "Saquon Barkley",
+          "value": 558
+        },
+        "receiving": {
+          "player": "DeVonta Smith",
+          "value": 710
+        },
+        "sacks": {
+          "player": "Jalen Carter",
+          "value": 8,
+          "tied_with": "Nolan Smith"
+        }
+      },
+      "stat_leaders_source": "https://www.philadelphiaeagles.com/team/stats",
+      "leaders": "Passing: Joe Milton III 1,100 yds · Rushing: Saquon Barkley 558 yds · Receiving: DeVonta Smith 710 yds · Sacks: Jalen Carter / Nolan Smith 8",
+      "injuries": "Goedert, Cooper, Ringo and Woolen out",
+      "next_game": {
+        "opponent": "vs Houston Texans",
+        "time": "Thu Dec 24 · 8:15 PM ET"
+      },
+      "key_production": "Smith 710 receiving yards, 6 TD; Barkley 634 scrimmage yards; Carter and Nolan Smith 8 sacks each"
+    },
+    {
+      "rank": 30,
+      "name": "Tennessee Titans",
+      "previous": 31,
+      "previous_rank": 31,
+      "movement": 1,
+      "record": "3-11-0",
+      "last_five": "LLWLW",
+      "latest": {
+        "week": 15,
+        "opponent": "Indianapolis Colts",
+        "result": "W",
+        "points": 20,
+        "allowed": 14,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "TEN",
+      "analysis": [
+        "The Titans’ 20–14 win over Indianapolis was exactly the kind of result a three-win team needed. Carnell Tate has emerged as a genuine receiving building block, and Cam Ward’s passing touchdown-to-interception ratio gives Tennessee a basis for evaluating offensive growth rather than simply looking at the standings. We want to see how those pieces work when an opponent forces the offense to finish a drive.",
+        "The larger question is whether the Titans can protect their young talent and create an offense with enough alternatives when Tate is limited by coverage or availability. The Raiders have their own developing quarterback and an inconsistent defense, making the matchup useful for both organizations. Tennessee needs to identify which players elevate its foundational pieces instead of letting each loss become another argument for starting everything over."
+      ],
+      "verdict": "Not a contender this season. Winning the development battle matters more than chasing short-term optics.",
+      "division": "AFC South",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 3,
+      "l": 11,
+      "t": 0,
+      "pct": 0.214,
+      "pf": 288,
+      "pa": 392,
+      "diff": -104,
+      "playoff_seed": null,
+      "last5": "2-3-0",
+      "streak": "W1",
+      "latest_result": "W 20–14 IND",
+      "stat_leaders": {
+        "passing": {
+          "player": "Cam Ward",
+          "value": 3005
+        },
+        "rushing": {
+          "player": "Tony Pollard",
+          "value": 1123
+        },
+        "receiving": {
+          "player": "Carnell Tate",
+          "value": 932
+        },
+        "sacks": {
+          "player": "Jacob Martin",
+          "value": 9.5
+        }
+      },
+      "stat_leaders_source": "https://www.tennesseetitans.com/team/stats/2026/REG",
+      "leaders": "Passing: Cam Ward 3,005 yds · Rushing: Tony Pollard 1,123 yds · Receiving: Carnell Tate 932 yds · Sacks: Jacob Martin 9.5",
+      "injuries": "Slater, Truman Jones, James Williams and Townsend out",
+      "next_game": {
+        "opponent": "at Las Vegas Raiders",
+        "time": "Sun Dec 27 · 4:05 PM ET"
+      },
+      "key_production": "Tate 932 receiving yards, 59 catches, 4 TD; Ward 3,005 pass yards, 17 TD, 6 INT"
+    },
+    {
+      "rank": 31,
+      "name": "Los Angeles Chargers",
+      "previous": 27,
+      "previous_rank": 27,
+      "movement": -4,
+      "record": "2-12-0",
+      "last_five": "LLLWL",
+      "latest": {
+        "week": 15,
+        "opponent": "San Francisco 49ers",
+        "result": "L",
+        "points": 21,
+        "allowed": 31,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "LAC",
+      "analysis": [
+        "The Chargers’ 31–21 loss to San Francisco sends them back toward the bottom of the board after their recent win over Las Vegas. Herbert's 14 interceptions and the team's 50 sacks allowed demand attention, but attributing the whole collapse to the quarterback would miss the point. A quarterback who is constantly resolving unfavorable downs needs help from protection and the surrounding play design.",
+        "Omarion Hampton gives the team a player capable of balancing possessions, and we would use the final games to see whether the offense can produce efficient early downs rather than ask Herbert to solve every third down. Miami is another team with significant offensive problems; the Chargers need to win that matchup on execution, not because an opponent makes more mistakes. Major questions remain about the roster’s supporting structure."
+      ],
+      "verdict": "Two wins, twelve losses. The organization must address the conditions around its quarterback.",
+      "division": "AFC West",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 2,
+      "l": 12,
+      "t": 0,
+      "pct": 0.143,
+      "pf": 252,
+      "pa": 370,
+      "diff": -118,
+      "playoff_seed": null,
+      "last5": "1-4-0",
+      "streak": "L1",
+      "latest_result": "L 21–31 SF",
+      "stat_leaders": {
+        "passing": {
+          "player": "Justin Herbert",
+          "value": 2603
+        },
+        "rushing": {
+          "player": "Omarion Hampton",
+          "value": 808
+        },
+        "receiving": {
+          "player": "Ladd McConkey",
+          "value": 566
+        },
+        "sacks": {
+          "player": "Khalil Mack",
+          "value": 6
+        }
+      },
+      "stat_leaders_source": "https://www.chargers.com/team/stats",
+      "leaders": "Passing: Justin Herbert 2,603 yds · Rushing: Omarion Hampton 808 yds · Receiving: Ladd McConkey 566 yds · Sacks: Khalil Mack 6",
+      "injuries": "Vidal and Henley out; Harris, Burke and Derwin James questionable",
+      "next_game": {
+        "opponent": "at Miami Dolphins",
+        "time": "Sun Dec 27 · 1:00 PM ET"
+      },
+      "key_production": "Herbert 2,603 pass yards, 13 TD, 14 INT; Hampton 923 scrimmage yards; team 50 sacks allowed"
+    },
+    {
+      "rank": 32,
+      "name": "Miami Dolphins",
+      "previous": 32,
+      "previous_rank": 32,
+      "movement": 0,
+      "record": "1-13-0",
+      "last_five": "LLLLL",
+      "latest": {
+        "week": 15,
+        "opponent": "Green Bay Packers",
+        "result": "L",
+        "points": 7,
+        "allowed": 28,
+        "source": "https://www.nfl.com/schedules/2026/by-week/week-15"
+      },
+      "code": "MIA",
+      "analysis": [
+        "Miami stays last because the offense has been unable to produce enough to keep this team competitive. Yet Jacob Rodriguez is the reason we refuse to dismiss every piece of this roster. The club credits him with 136 tackles, and he has three interceptions, an encouraging combination of activity and ball awareness for a young linebacker. That is something the next version of the Dolphins can be built around.",
+        "The offense averages fewer than fifteen points, creating a situation in which the defense has little margin for error. We would make the final three weeks an honest assessment of the offensive line and quarterback options while keeping developmental opportunities open for young players. The Chargers are next, and neither club can use injuries as a complete explanation for the season. Competing meaningfully should be the immediate standard."
+      ],
+      "verdict": "A reset is needed; retain and develop the young pieces that are already making an impact.",
+      "division": "AFC East",
+      "conference": "AFC",
+      "movement_baseline": "December 15",
+      "w": 1,
+      "l": 13,
+      "t": 0,
+      "pct": 0.071,
+      "pf": 209,
+      "pa": 371,
+      "diff": -162,
+      "playoff_seed": null,
+      "last5": "0-5-0",
+      "streak": "L8",
+      "latest_result": "L 7–28 GB",
+      "stat_leaders": {
+        "passing": {
+          "player": "Malik Willis",
+          "value": 1506
+        },
+        "rushing": {
+          "player": "Ollie Gordon II",
+          "value": 705
+        },
+        "receiving": {
+          "player": "Caleb Douglas",
+          "value": 576
+        },
+        "sacks": {
+          "player": "Chop Robinson",
+          "value": 7
+        }
+      },
+      "stat_leaders_source": "https://www.miamidolphins.com/team/stats",
+      "leaders": "Passing: Malik Willis 1,506 yds · Rushing: Ollie Gordon II 705 yds · Receiving: Caleb Douglas 576 yds · Sacks: Chop Robinson 7",
+      "injuries": "Trey Moore out; Trader doubtful; Gordon questionable",
+      "next_game": {
+        "opponent": "vs Los Angeles Chargers",
+        "time": "Sun Dec 27 · 1:00 PM ET"
+      },
+      "key_production": "Rodriguez 136 tackles per club, 3 INT; Gordon 817 scrimmage yards; team 14.9 points/game"
+    }
+  ],
+  "mvp": [
+    {
+      "rank": 1,
+      "name": "Brock Purdy",
+      "previous": 1,
+      "previous_rank": 1,
+      "movement": 0,
+      "code": "SF",
+      "team": "San Francisco 49ers",
+      "position": "QB",
+      "stats": "3,476 pass yds · 32 TD · 6 INT · 120.4 rating",
+      "analysis": [
+        "Purdy is not simply benefiting from the league's best record. His 32 touchdown throws and six interceptions are evidence of a quarterback who converts opportunities without regularly handing possessions back. His 327 yards and three scores against the Chargers put another example on tape of the offense functioning efficiently through the air. The system is excellent, but timing and anticipation are responsibilities of the man operating it.",
+        "We value the combination of efficiency, sustained team success and the ability to exploit defensive adjustments. Allen has made the race closer and JSN is producing historically significant numbers, but we are not moving the quarterback of our No. 1 team without a more compelling argument. Kansas City offers another chance to reinforce his case."
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Jaxon Smith-Njigba",
+      "previous": 4,
+      "previous_rank": 4,
+      "movement": 2,
+      "code": "SEA",
+      "team": "Seattle Seahawks",
+      "position": "WR",
+      "stats": "100 catches · 1,613 receiving yds · 15 TD · 1,642 scrimmage yds",
+      "analysis": [
+        "We refuse to view receiver production as automatically subordinate to quarterback production. Smith-Njigba sits in rare historical company: a hundred catches, fifteen hundred yards and fifteen touchdowns in one season. His value is not simply catching passes; it is the coverage attention he demands before a play begins. Seattle can use that attention to create space for its complementary targets.",
+        "At 9–5 the Seahawks do not have Purdy's team record, and the quarterback naturally controls more touches. But JSN's consistency and scoring impact make him our runner-up. Two matchups with the Rams offer an opportunity to transform a historically great individual season into a playoff-clinching one."
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Josh Allen",
+      "previous": 7,
+      "previous_rank": 7,
+      "movement": 4,
+      "code": "BUF",
+      "team": "Buffalo Bills",
+      "position": "QB",
+      "stats": "3,377 pass yds · 24 TD · 14 INT · 94.6 rating",
+      "analysis": [
+        "Two consecutive comeback performances featuring four passing touchdowns have made Allen one of the hottest players in football. Buffalo had to overcome substantial deficits against Green Bay and Chicago, and Allen's production in both situations demonstrated his ability to bend a difficult game back in his team's favor. A difficult play that becomes a scoring opportunity is his particular advantage.",
+        "The fourteen interceptions matter in a race with Purdy, and James Cook is doing substantial work in the same offense. That is why we are not ready to move Allen to first. But if Buffalo gets the bye after beating Denver, his argument will be difficult to ignore."
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Jahmyr Gibbs",
+      "previous": 2,
+      "previous_rank": 2,
+      "movement": -2,
+      "code": "DET",
+      "team": "Detroit Lions",
+      "position": "RB",
+      "stats": "1,470 rush yds · 19 rush TD · 561 rec yds · 21 total TD",
+      "analysis": [
+        "Gibbs is the league's most productive scoring back, with 2,031 yards from scrimmage and twenty-one touchdowns. He is not merely a runner who racks up efficient carries behind a strong line. His ability to threaten a linebacker as a receiver while demanding extra attention inside the box alters defensive personnel decisions. It is difficult to build a call that handles every option.",
+        "We have him fourth because our top three are making similarly exceptional cases, not because we think his value has diminished. The distinction between Gibbs and Goff is how we assign credit for Detroit's offense: one shapes the defense, the other identifies and punishes its response. Both are deserving candidates."
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Jared Goff",
+      "previous": 5,
+      "previous_rank": 5,
+      "movement": 0,
+      "code": "DET",
+      "team": "Detroit Lions",
+      "position": "QB",
+      "stats": "3,740 pass yds · 24 TD · 5 INT · 106.3 rating",
+      "analysis": [
+        "The Lions' passing game benefits from Gibbs' threat, but Goff still has to turn those openings into completions. His five interceptions are a central part of the argument for him. Detroit's efficiency allows it to win games without unnecessary mistakes, and its 11–3 record shows the value of sustaining that standard.",
+        "We want to see Goff continue making the right decisions when an opponent takes away the preferred first read or sells out against Gibbs. Winning in Minnesota was another important piece of evidence for this offense. Detroit's quarterback and running back share credit, rather than cancelling each other's candidacy."
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Joe Burrow",
+      "previous": 3,
+      "previous_rank": 3,
+      "movement": -3,
+      "code": "CIN",
+      "team": "Cincinnati Bengals",
+      "position": "QB",
+      "stats": "4,016 pass yds · 32 TD · 8 INT · 107.3 rating",
+      "analysis": [
+        "Burrow leads the NFL in passing yards and shares the lead in touchdown passes. It is not fair to assign him responsibility for the Bengals allowing 45 points in Carolina. He threw two touchdowns and the offense had two dangerous receivers productive on the same afternoon. Cincinnati's defensive limitations have made his job harder rather than less valuable.",
+        "We moved him down because our MVP ballot also rewards players who translate production into victories, and the other candidates have strengthened their cases. At sixth he is still firmly in the discussion. If Cincinnati finishes strong behind his production, that placement can change quickly."
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "James Cook III",
+      "previous": 9,
+      "previous_rank": 9,
+      "movement": 2,
+      "code": "BUF",
+      "team": "Buffalo Bills",
+      "position": "RB",
+      "stats": "1,441 rush yds · 13 rush TD · 152 rec yds · 14 total TD",
+      "analysis": [
+        "Cook's 1,593 scrimmage yards reveal a dimension of Buffalo's success that can disappear behind Allen's dramatic comebacks. Defenses have to respect the possibility of the ball going on the ground, which changes the number of defenders available to manage Allen's passing and scrambling threats. Cook's 115 rushing yards against Chicago underline that connection.",
+        "Seven is not a consolation prize for being on a strong roster. Buffalo's ground game is one of its most reliable features, and Cook is its primary contributor. His case strengthens if the Bills make the Denver game a more controlled performance rather than another emergency comeback."
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Caleb Williams",
+      "previous": 6,
+      "previous_rank": 6,
+      "movement": -2,
+      "code": "CHI",
+      "team": "Chicago Bears",
+      "position": "QB",
+      "stats": "2,919 pass yds · 18 TD · 7 INT · 99.6 rating",
+      "analysis": [
+        "The 391 passing yards and 48 rushing yards against Buffalo are a useful reminder that Williams can create offense at a level that his season totals may obscure. Chicago still having eleven wins despite availability issues speaks to the overall roster, but his ability to extend difficult plays also expands its offensive ceiling.",
+        "We cannot simply remove the missed time from the award evaluation. Other candidates have banked more production across the season, and Buffalo showed that even a strong Williams performance is not always enough. At eighth, he remains a legitimate contender with three straight divisional matchups to influence the race."
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Bryce Young",
+      "previous": null,
+      "previous_rank": null,
+      "movement": null,
+      "code": "CAR",
+      "team": "Carolina Panthers",
+      "position": "QB",
+      "stats": "3,862 pass yds · 30 TD · 7 INT · 101.9 rating",
+      "analysis": [
+        "Young's entrance into our top ten is overdue. Over two games Carolina scored 97 points, and he has produced consecutive performances of at least 300 passing yards, four passing touchdowns and a passer rating above 145. Those results elevate a division champion from a team getting by to a potentially serious playoff opponent.",
+        "We are not forgetting Hubbard's contributions or the Panthers' defensive limitations. The reason Young is ninth is that his recent efficiency and season-long touchdown production warrant recognition even when the team's record is not elite. The Pittsburgh test offers a different kind of proof against a strong defense."
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Patrick Mahomes",
+      "previous": 8,
+      "previous_rank": 8,
+      "movement": -2,
+      "code": "KC",
+      "team": "Kansas City Chiefs",
+      "position": "QB",
+      "stats": "3,550 pass yds · 24 TD · 8 INT · 97.0 rating",
+      "analysis": [
+        "Mahomes remains tenth, but this is one of the positions on our board with the least security. His full-season production is solid and the Chiefs are still 9–5; however, the Monday night defeat to New England was a game in which Kansas City's passing offense could not impose itself. The quarterback's reputation cannot act as a tiebreaker against someone producing more.",
+        "Chuba Hubbard, Trevor Lawrence and Jordan Love all have serious cases for this position. We are keeping Mahomes inside the ten for one more week because of his cumulative contribution and the Chiefs' competitive position, not giving him an exemption from the evaluation. San Francisco presents a major opportunity to hold it."
+      ]
+    }
+  ],
+  "rookies": [
+    {
+      "rank": 1,
+      "name": "David Bailey",
+      "previous": 1,
+      "previous_rank": 1,
+      "movement": 0,
+      "code": "NYJ",
+      "team": "New York Jets",
+      "position": "EDGE",
+      "stats": "13 sacks in 13 games · 6 forced fumbles · 15 TFL (game-log provider)",
+      "analysis": [
+        "Bailey is our rookie leader because his production is not just impressive relative to other first-year players. He is second in the entire league in sacks and within range of the rookie record. The half-sack against Arizona continued a productive stretch in which opposing offenses must devote attention to his presence. The forced fumbles underline his ability to affect possession as well as yardage.",
+        "What separates Bailey from our outstanding linebacker candidates is the premium value of creating pressure without a defense having to compromise coverage. The Jets have struggled as a team, but their rookie gives them a repeatable way to disrupt passing downs. We are keeping him at number one."
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Sonny Styles",
+      "previous": 2,
+      "previous_rank": 2,
+      "movement": 0,
+      "code": "WAS",
+      "team": "Washington Commanders",
+      "position": "LB",
+      "stats": "130 tackles · 2 INT · 8 passes defended · 20 tackles in Week 15",
+      "analysis": [
+        "Styles's twenty tackles, two tackles for loss and fumble-recovery touchdown against Atlanta represent the breadth of impact we want from a linebacker. Washington lost, but he repeatedly found ways to end plays and supplied points himself. We do not want to rank linebackers exclusively by tackle counts, since workload and run fits affect those totals.",
+        "His versatility gives the Commanders an opportunity to build around him as more than a traditional downhill defender. If Styles can keep creating negative plays and turnovers, Bailey will need to continue his remarkable pass-rushing pace to keep the top spot. The gap remains close."
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Arvell Reese",
+      "previous": 4,
+      "previous_rank": 4,
+      "movement": 1,
+      "code": "NYG",
+      "team": "New York Giants",
+      "position": "LB",
+      "stats": "120 tackles · 11 TFL · 4.5 sacks · 2 INT · 7 passes defended",
+      "analysis": [
+        "This is the move we wanted to make after Week 15. Reese's combination of tackling volume, sacks and interceptions is rare, and his latest pick helped New York defeat Cleveland. He is not just piling up stops behind a losing defense; he is contributing to a division-leading team's ability to make opponents give up possessions.",
+        "Tate has been one of the best receiving rookies in years, but Reese affects the run, pressure and coverage phases of a defensive series. We are giving that multidimensional impact the edge this week. The Detroit game provides a challenging test of his ability to deal with the Lions' explosive backfield."
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Carnell Tate",
+      "previous": 3,
+      "previous_rank": 3,
+      "movement": -1,
+      "code": "TEN",
+      "team": "Tennessee Titans",
+      "position": "WR",
+      "stats": "59 catches · 932 receiving yds · 4 TD · 12 games",
+      "analysis": [
+        "Tate remains the leading receiving-yardage rookie despite a shortened Week 15 outing and an ankle injury. His production gives the Titans a legitimate long-term passing-game piece, and his three straight hundred-yard games before Sunday show how much his role has expanded. That matters on an offense which has not produced many wins.",
+        "We moved him to fourth because Reese's all-around production demanded recognition, not because Tate suddenly stopped being an excellent player. Availability in the final weeks is uncertain, and we will not speculate about his recovery. His place among the rookie leaders is secure on the evidence he has already supplied."
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Jacob Rodriguez",
+      "previous": 5,
+      "previous_rank": 5,
+      "movement": 0,
+      "code": "MIA",
+      "team": "Miami Dolphins",
+      "position": "LB",
+      "stats": "136 tackles (Dolphins club count) · 3 INT · 14 tackles in Week 15",
+      "analysis": [
+        "Miami's record should not obscure Rodriguez's year. The team credits him with 136 tackles, and his three interceptions show he can do more than finish plays after the opponent moves the chains. He added fourteen tackles against Green Bay, continuing to be a consistent presence for a unit with very little offensive margin for error.",
+        "We rank him fifth rather than judging his impact by the Dolphins' win total. He has earned a role in Miami's future. The next level is creating even more stops before the offense gets into favorable situations. Other stat providers differ slightly on his tackle count, so we use the club's published figure."
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Dillon Thieneman",
+      "previous": 8,
+      "previous_rank": 8,
+      "movement": 2,
+      "code": "CHI",
+      "team": "Chicago Bears",
+      "position": "S",
+      "stats": "4 INT · 9 passes defended · 5 tackles and INT vs Buffalo",
+      "analysis": [
+        "Thieneman's fourth interception of the season gives him the rookie lead, and it came against one of the league's most difficult quarterbacks. The fact that he continues to produce impact plays for a contender is an important element of the evaluation. Safety is a position where the play a defender prevents can be as valuable as the one he finishes.",
+        "We moved him above Delane because his turnover production is becoming a differentiator, and Chicago's closing schedule provides more opportunities to show his value against quality passing attacks. His ability to support the front while giving the corners help is a useful postseason tool."
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Mansoor Delane",
+      "previous": 6,
+      "previous_rank": 6,
+      "movement": -1,
+      "code": "KC",
+      "team": "Kansas City Chiefs",
+      "position": "CB",
+      "stats": "1 INT · 0.5 sacks · 26 solo tackles (Chiefs team profile) · 6 tackles and 1 PD vs NE",
+      "analysis": [
+        "We are not penalizing Delane for failing to produce safety-like tackle totals. Cornerback impact is often reflected in passes that never get thrown, and coverage assignment matters more than comparing raw stops across positions. Kansas City's defense is one reason we still have the Chiefs in our ten despite the team's recent offensive struggles.",
+        "The six tackles and pass defended on Monday provide another concrete contribution. He remains seventh because the players moving ahead have supplied more visible possession-changing production over the full season. We will keep evaluating coverage quality rather than forcing interceptions to be the sole measure of a cornerback."
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "KC Concepcion",
+      "previous": 7,
+      "previous_rank": 7,
+      "movement": -1,
+      "code": "CLE",
+      "team": "Cleveland Browns",
+      "position": "WR",
+      "stats": "59 catches · 719 receiving yds · 2 rec TD · 44 rush yds",
+      "analysis": [
+        "Concepcion's tied rookie lead in receptions is significant because he has been producing in an offense still working through its quarterback and protection issues. His ability to contribute through movement and different route depths gives Cleveland more options than a static outside receiver. He adds rushing production too, a modest but useful part of his versatility.",
+        "The next step is converting that volume into more explosive scoring opportunities. Two receiving touchdowns leave room for improvement, and Cleveland will need its young targets to be impactful as the playoff race tightens. He is eighth because the getting-open and creation skills already have genuine value."
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Fernando Mendoza",
+      "previous": null,
+      "previous_rank": null,
+      "movement": null,
+      "code": "LV",
+      "team": "Las Vegas Raiders",
+      "position": "QB",
+      "stats": "1,067 pass yds · 6 pass TD · 2 INT · 89.6 rating; 146 rush yds, 2 TD",
+      "analysis": [
+        "We put Mendoza in the top ten because the Denver performance demands a serious look: 224 passing yards, two passing touchdowns, seventy rushing yards and a rushing score against a contender. At five starts his workload is far smaller than the defenders leading our ballot. That is why he enters at nine rather than jumping into the top five.",
+        "We are not ranking the first overall pick on projection. The best argument is that he has provided new dimensions to the Raiders’ offense while limiting interceptions in his opportunities. The Tennessee matchup is another chance to prove the Denver performance can translate to a different opponent."
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Jonah Coleman",
+      "previous": null,
+      "previous_rank": null,
+      "movement": null,
+      "code": "DEN",
+      "team": "Denver Broncos",
+      "position": "RB",
+      "stats": "505 rush yds · 9 rush TD · 31 catches · 229 receiving yds · 734 scrimmage yds",
+      "analysis": [
+        "Coleman's nine rushing touchdowns make his case more compelling than his 505 rushing yards might initially suggest. He has also accounted for 229 receiving yards, so his contribution is not limited to finishing drives on the ground. Denver has found a back who can add a scoring threat while working alongside other options.",
+        "Emmett Johnson's receiving production gives him a strong argument, and both remain in the conversation. Coleman gets tenth because of his touchdown production and his growing role within a contender. The modest yards per carry keep him behind the other rookies, but this is clearly a player we should be watching through the final stretch."
+      ]
+    }
+  ],
+  "standings": {
+    "AFC East": [
+      [
+        "BUF",
+        "Buffalo Bills",
+        12,
+        2,
+        0,
+        "2-2-0",
+        "W2",
+        424,
+        309
+      ],
+      [
+        "NE",
+        "New England Patriots",
+        8,
+        6,
+        0,
+        "4-0-0",
+        "W1",
+        314,
+        306
+      ],
+      [
+        "NYJ",
+        "New York Jets",
+        5,
+        9,
+        0,
+        "1-3-0",
+        "W1",
+        301,
+        328
+      ],
+      [
+        "MIA",
+        "Miami Dolphins",
+        1,
+        13,
+        0,
+        "1-3-0",
+        "L8",
+        209,
+        371
+      ]
+    ],
+    "AFC North": [
+      [
+        "CIN",
+        "Cincinnati Bengals",
+        9,
+        5,
+        0,
+        "2-2-0",
+        "L1",
+        377,
+        316
+      ],
+      [
+        "PIT",
+        "Pittsburgh Steelers",
+        8,
+        5,
+        1,
+        "2-2-1",
+        "T1",
+        276,
+        256
+      ],
+      [
+        "CLE",
+        "Cleveland Browns",
+        8,
+        6,
+        0,
+        "3-1-0",
+        "L1",
+        268,
+        280
+      ],
+      [
+        "BAL",
+        "Baltimore Ravens",
+        4,
+        9,
+        1,
+        "0-2-1",
+        "T1",
+        310,
+        366
+      ]
+    ],
+    "AFC South": [
+      [
+        "JAX",
+        "Jacksonville Jaguars",
+        10,
+        4,
+        0,
+        "4-1-0",
+        "W2",
+        376,
+        233
+      ],
+      [
+        "HOU",
+        "Houston Texans",
+        5,
+        9,
+        0,
+        "3-2-0",
+        "L3",
+        324,
+        296
+      ],
+      [
+        "IND",
+        "Indianapolis Colts",
+        4,
+        10,
+        0,
+        "1-4-0",
+        "L1",
+        282,
+        351
+      ],
+      [
+        "TEN",
+        "Tennessee Titans",
+        3,
+        11,
+        0,
+        "2-3-0",
+        "W1",
+        288,
+        392
+      ]
+    ],
+    "AFC West": [
+      [
+        "DEN",
+        "Denver Broncos",
+        11,
+        3,
+        0,
+        "4-1-0",
+        "W3",
+        337,
+        299
+      ],
+      [
+        "KC",
+        "Kansas City Chiefs",
+        9,
+        5,
+        0,
+        "3-1-0",
+        "L2",
+        338,
+        239
+      ],
+      [
+        "LV",
+        "Las Vegas Raiders",
+        5,
+        9,
+        0,
+        "1-4-0",
+        "L2",
+        339,
+        412
+      ],
+      [
+        "LAC",
+        "Los Angeles Chargers",
+        2,
+        12,
+        0,
+        "1-3-0",
+        "L1",
+        252,
+        370
+      ]
+    ],
+    "NFC East": [
+      [
+        "NYG",
+        "New York Giants",
+        8,
+        5,
+        1,
+        "2-1-1",
+        "W1",
+        314,
+        328
+      ],
+      [
+        "WAS",
+        "Washington Commanders",
+        6,
+        7,
+        1,
+        "2-2-1",
+        "L1",
+        308,
+        328
+      ],
+      [
+        "DAL",
+        "Dallas Cowboys",
+        5,
+        9,
+        0,
+        "2-2-0",
+        "L3",
+        408,
+        417
+      ],
+      [
+        "PHI",
+        "Philadelphia Eagles",
+        4,
+        10,
+        0,
+        "2-3-0",
+        "L3",
+        261,
+        366
+      ]
+    ],
+    "NFC North": [
+      [
+        "CHI",
+        "Chicago Bears",
+        11,
+        3,
+        0,
+        "1-2-0",
+        "L1",
+        385,
+        298
+      ],
+      [
+        "DET",
+        "Detroit Lions",
+        11,
+        3,
+        0,
+        "3-1-0",
+        "W3",
+        401,
+        319
+      ],
+      [
+        "MIN",
+        "Minnesota Vikings",
+        10,
+        4,
+        0,
+        "3-2-0",
+        "L1",
+        278,
+        228
+      ],
+      [
+        "GB",
+        "Green Bay Packers",
+        8,
+        6,
+        0,
+        "1-3-0",
+        "W1",
+        337,
+        314
+      ]
+    ],
+    "NFC South": [
+      [
+        "CAR",
+        "Carolina Panthers",
+        8,
+        6,
+        0,
+        "4-1-0",
+        "W2",
+        406,
+        374
+      ],
+      [
+        "TB",
+        "Tampa Bay Buccaneers",
+        5,
+        9,
+        0,
+        "2-2-0",
+        "L1",
+        316,
+        323
+      ],
+      [
+        "NO",
+        "New Orleans Saints",
+        4,
+        10,
+        0,
+        "1-3-0",
+        "W1",
+        311,
+        381
+      ],
+      [
+        "ATL",
+        "Atlanta Falcons",
+        4,
+        10,
+        0,
+        "1-2-0",
+        "W1",
+        262,
+        354
+      ]
+    ],
+    "NFC West": [
+      [
+        "SF",
+        "San Francisco 49ers",
+        13,
+        1,
+        0,
+        "5-0-0",
+        "W7",
+        427,
+        279
+      ],
+      [
+        "SEA",
+        "Seattle Seahawks",
+        9,
+        5,
+        0,
+        "2-2-0",
+        "W3",
+        339,
+        232
+      ],
+      [
+        "LAR",
+        "Los Angeles Rams",
+        8,
+        6,
+        0,
+        "1-3-0",
+        "W1",
+        326,
+        267
+      ],
+      [
+        "ARI",
+        "Arizona Cardinals",
+        4,
+        10,
+        0,
+        "1-4-0",
+        "L1",
+        261,
+        423
+      ]
+    ]
+  },
+  "playoff_snapshot": {
+    "label": "Current field after Week 15",
+    "AFC": [
+      "BUF",
+      "DEN",
+      "JAX",
+      "CIN",
+      "KC",
+      "PIT",
+      "NE"
+    ],
+    "NFC": [
+      "SF",
+      "CHI",
+      "NYG",
+      "CAR",
+      "DET",
+      "MIN",
+      "SEA"
+    ]
+  },
+  "week15_finals": [
+    [
+      "SF",
+      "LAC",
+      31,
+      21
+    ],
+    [
+      "SEA",
+      "PHI",
+      25,
+      17
+    ],
+    [
+      "BUF",
+      "CHI",
+      34,
+      28
+    ],
+    [
+      "CAR",
+      "CIN",
+      45,
+      20
+    ],
+    [
+      "GB",
+      "MIA",
+      28,
+      7
+    ],
+    [
+      "JAX",
+      "HOU",
+      16,
+      10
+    ],
+    [
+      "NYG",
+      "CLE",
+      21,
+      13
+    ],
+    [
+      "PIT",
+      "BAL",
+      13,
+      13
+    ],
+    [
+      "NO",
+      "TB",
+      32,
+      20
+    ],
+    [
+      "TEN",
+      "IND",
+      20,
+      14
+    ],
+    [
+      "ATL",
+      "WAS",
+      22,
+      21
+    ],
+    [
+      "NYJ",
+      "ARI",
+      35,
+      14
+    ],
+    [
+      "LAR",
+      "DAL",
+      30,
+      23
+    ],
+    [
+      "DEN",
+      "LV",
+      31,
+      30
+    ],
+    [
+      "DET",
+      "MIN",
+      27,
+      24
+    ],
+    [
+      "NE",
+      "KC",
+      23,
+      20
+    ]
+  ],
+  "week15_byes": [],
+  "week16_schedule": [
+    [
+      "Thu Dec 24 · 8:15 PM ET",
+      "HOU",
+      "PHI"
+    ],
+    [
+      "Fri Dec 25 · 1:00 PM ET",
+      "GB",
+      "CHI"
+    ],
+    [
+      "Fri Dec 25 · 4:30 PM ET",
+      "BUF",
+      "DEN"
+    ],
+    [
+      "Fri Dec 25 · 8:15 PM ET",
+      "LAR",
+      "SEA"
+    ],
+    [
+      "Sat Dec 26 · 4:30 PM ET",
+      "CIN",
+      "IND"
+    ],
+    [
+      "Sat Dec 26 · 8:00 PM ET",
+      "WAS",
+      "MIN"
+    ],
+    [
+      "Sun Dec 27 · 1:00 PM ET",
+      "TB",
+      "ATL"
+    ],
+    [
+      "Sun Dec 27 · 1:00 PM ET",
+      "CAR",
+      "PIT"
+    ],
+    [
+      "Sun Dec 27 · 1:00 PM ET",
+      "CLE",
+      "BAL"
+    ],
+    [
+      "Sun Dec 27 · 1:00 PM ET",
+      "LAC",
+      "MIA"
+    ],
+    [
+      "Sun Dec 27 · 1:00 PM ET",
+      "ARI",
+      "NO"
+    ],
+    [
+      "Sun Dec 27 · 1:00 PM ET",
+      "NE",
+      "NYJ"
+    ],
+    [
+      "Sun Dec 27 · 4:05 PM ET",
+      "TEN",
+      "LV"
+    ],
+    [
+      "Sun Dec 27 · 4:25 PM ET",
+      "SF",
+      "KC"
+    ],
+    [
+      "Sun Dec 27 · 8:20 PM ET",
+      "JAX",
+      "DAL"
+    ],
+    [
+      "Mon Dec 28 · 8:15 PM ET",
+      "NYG",
+      "DET"
+    ]
+  ],
+  "highlights": {
+    "team_of_week": "Carolina Panthers · 45–20 vs Cincinnati",
+    "biggest_risers": "New York Giants · 7 spots",
+    "biggest_fallers": "Cleveland Browns and Pittsburgh Steelers · 5 spots"
+  },
+  "honorable_mentions": {
+    "mvp": [
+      "Chuba Hubbard",
+      "Trevor Lawrence",
+      "Jordan Love"
+    ],
+    "rookies": [
+      "Emmett Johnson",
+      "Caleb Downs",
+      "Josiah Trotter",
+      "Anthony Hill Jr.",
+      "Dante Moore"
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "edition": "2026 Week 15 / December 15",
+  "as_of": "2026-12-15",
+  "through": "Week 14 Monday final",
+  "status": "archive-rank-baseline",
+  "source_notes": "Ranking positions recovered verbatim from published nfl-rankings-week15-2026.html. This is a movement baseline, not a reconstructed historical statistical release.",
+  "teams": [
+    {
+      "rank": 1,
+      "code": "SF",
+      "name": "San Francisco 49ers"
+    },
+    {
+      "rank": 2,
+      "code": "CHI",
+      "name": "Chicago Bears"
+    },
+    {
+      "rank": 3,
+      "code": "BUF",
+      "name": "Buffalo Bills"
+    },
+    {
+      "rank": 4,
+      "code": "DET",
+      "name": "Detroit Lions"
+    },
+    {
+      "rank": 5,
+      "code": "DEN",
+      "name": "Denver Broncos"
+    },
+    {
+      "rank": 6,
+      "code": "MIN",
+      "name": "Minnesota Vikings"
+    },
+    {
+      "rank": 7,
+      "code": "CIN",
+      "name": "Cincinnati Bengals"
+    },
+    {
+      "rank": 8,
+      "code": "JAX",
+      "name": "Jacksonville Jaguars"
+    },
+    {
+      "rank": 9,
+      "code": "KC",
+      "name": "Kansas City Chiefs"
+    },
+    {
+      "rank": 10,
+      "code": "SEA",
+      "name": "Seattle Seahawks"
+    },
+    {
+      "rank": 11,
+      "code": "CLE",
+      "name": "Cleveland Browns"
+    },
+    {
+      "rank": 12,
+      "code": "PIT",
+      "name": "Pittsburgh Steelers"
+    },
+    {
+      "rank": 13,
+      "code": "NE",
+      "name": "New England Patriots"
+    },
+    {
+      "rank": 14,
+      "code": "GB",
+      "name": "Green Bay Packers"
+    },
+    {
+      "rank": 15,
+      "code": "CAR",
+      "name": "Carolina Panthers"
+    },
+    {
+      "rank": 16,
+      "code": "LAR",
+      "name": "Los Angeles Rams"
+    },
+    {
+      "rank": 17,
+      "code": "WAS",
+      "name": "Washington Commanders"
+    },
+    {
+      "rank": 18,
+      "code": "NYG",
+      "name": "New York Giants"
+    },
+    {
+      "rank": 19,
+      "code": "TB",
+      "name": "Tampa Bay Buccaneers"
+    },
+    {
+      "rank": 20,
+      "code": "HOU",
+      "name": "Houston Texans"
+    },
+    {
+      "rank": 21,
+      "code": "DAL",
+      "name": "Dallas Cowboys"
+    },
+    {
+      "rank": 22,
+      "code": "NYJ",
+      "name": "New York Jets"
+    },
+    {
+      "rank": 23,
+      "code": "ARI",
+      "name": "Arizona Cardinals"
+    },
+    {
+      "rank": 24,
+      "code": "LV",
+      "name": "Las Vegas Raiders"
+    },
+    {
+      "rank": 25,
+      "code": "IND",
+      "name": "Indianapolis Colts"
+    },
+    {
+      "rank": 26,
+      "code": "BAL",
+      "name": "Baltimore Ravens"
+    },
+    {
+      "rank": 27,
+      "code": "LAC",
+      "name": "Los Angeles Chargers"
+    },
+    {
+      "rank": 28,
+      "code": "NO",
+      "name": "New Orleans Saints"
+    },
+    {
+      "rank": 29,
+      "code": "PHI",
+      "name": "Philadelphia Eagles"
+    },
+    {
+      "rank": 30,
+      "code": "ATL",
+      "name": "Atlanta Falcons"
+    },
+    {
+      "rank": 31,
+      "code": "TEN",
+      "name": "Tennessee Titans"
+    },
+    {
+      "rank": 32,
+      "code": "MIA",
+      "name": "Miami Dolphins"
+    }
+  ],
+  "mvp": [
+    {
+      "rank": 1,
+      "name": "Brock Purdy"
+    },
+    {
+      "rank": 2,
+      "name": "Jahmyr Gibbs"
+    },
+    {
+      "rank": 3,
+      "name": "Joe Burrow"
+    },
+    {
+      "rank": 4,
+      "name": "Jaxon Smith-Njigba"
+    },
+    {
+      "rank": 5,
+      "name": "Jared Goff"
+    },
+    {
+      "rank": 6,
+      "name": "Caleb Williams"
+    },
+    {
+      "rank": 7,
+      "name": "Josh Allen"
+    },
+    {
+      "rank": 8,
+      "name": "Patrick Mahomes"
+    },
+    {
+      "rank": 9,
+      "name": "James Cook III"
+    },
+    {
+      "rank": 10,
+      "name": "Trevor Lawrence"
+    }
+  ],
+  "rookies": [
+    {
+      "rank": 1,
+      "name": "David Bailey"
+    },
+    {
+      "rank": 2,
+      "name": "Sonny Styles"
+    },
+    {
+      "rank": 3,
+      "name": "Carnell Tate"
+    },
+    {
+      "rank": 4,
+      "name": "Arvell Reese"
+    },
+    {
+      "rank": 5,
+      "name": "Jacob Rodriguez"
+    },
+    {
+      "rank": 6,
+      "name": "Mansoor Delane"
+    },
+    {
+      "rank": 7,
+      "name": "KC Concepcion"
+    },
+    {
+      "rank": 8,
+      "name": "Dillon Thieneman"
+    },
+    {
+      "rank": 9,
+      "name": "Caleb Downs"
+    },
+    {
+      "rank": 10,
+      "name": "Derrick Moore"
+    }
+  ]
+}
