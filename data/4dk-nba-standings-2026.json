@@ -1,7 +1,7 @@
 {
   "league": "NBA",
   "season": "2026-27",
-  "updated_utc": "2026-12-24 15:49 UTC",
+  "updated_utc": "2026-12-25 22:03 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
   "status": "verified",
   "teams": [
@@ -9,10 +9,10 @@
       "id": "24",
       "name": "San Antonio Spurs",
       "abbreviation": "SA",
-      "wins": 26,
+      "wins": 27,
       "losses": 6,
       "ties": null,
-      "pct": 0.812,
+      "pct": 0.818,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
       "group": "overall"
     },
@@ -182,17 +182,6 @@
       "group": "overall"
     },
     {
-      "id": "18",
-      "name": "New York Knicks",
-      "abbreviation": "NY",
-      "wins": 15,
-      "losses": 15,
-      "ties": null,
-      "pct": 0.5,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-      "group": "overall"
-    },
-    {
       "id": "21",
       "name": "Phoenix Suns",
       "abbreviation": "PHX",
@@ -201,6 +190,17 @@
       "ties": null,
       "pct": 0.5,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+      "group": "overall"
+    },
+    {
+      "id": "18",
+      "name": "New York Knicks",
+      "abbreviation": "NY",
+      "wins": 15,
+      "losses": 16,
+      "ties": null,
+      "pct": 0.484,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
       "group": "overall"
     },
     {
