@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "note": "Add dated, published stand-alone features that are not already tracked by another editorial manifest.",
+  "articles": [
+    {
+      "date": "2026-12-25",
+      "category": "nba",
+      "title": "THE CONTENDERS TAKE CENTER STAGE.",
+      "url": "nba-christmas-preview-2026.html",
+      "label": "Christmas Day Preview",
+      "summary": "Five Christmas Day matchups, the headliners, key storylines and what every game means from the 4DK perspective."
+    },
+    {
+      "date": "2026-12-04",
+      "category": "nba",
+      "title": "THE LEAGUE IS CHANGING. SO IS THE HIERARCHY.",
+      "url": "nba-stock-watch-december-04-2026.html",
+      "label": "Stock Watch",
+      "summary": "4DK’s December stock report: who's rising, who's slipping and who's worth watching."
+    }
+  ]
+}

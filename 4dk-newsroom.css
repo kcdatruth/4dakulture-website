@@ -1,0 +1,30 @@
+/* 4DK Latest — editorial system, scoped to the shared module */
+.dk-newsroom{--dk-nr-bg:#11100e;--dk-nr-panel:#171613;--dk-nr-ink:#f4eee1;--dk-nr-sub:#c2baab;--dk-nr-gold:#dfb86b;--dk-nr-line:#3b3328;color:var(--dk-nr-ink);background:var(--dk-nr-bg);border:1px solid var(--dk-nr-line);border-top:3px solid var(--dk-nr-gold);padding:clamp(16px,3vw,34px);width:min(1160px,calc(100% - 28px));margin:28px auto;box-sizing:border-box;text-align:left;font-family:Arial,Helvetica,sans-serif}
+.dk-newsroom *{box-sizing:border-box}.dk-newsroom [hidden]{display:none!important}
+.dk-newsroom-header{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:20px}
+.dk-newsroom-kicker{display:block;color:var(--dk-nr-gold);font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:900;margin-bottom:8px}
+.dk-newsroom-heading{font-family:Arial,Helvetica,sans-serif;font-size:clamp(26px,5vw,45px);letter-spacing:-.045em;font-weight:900;line-height:1.07;color:var(--dk-nr-ink);margin:0;text-transform:none}
+.dk-newsroom-header p{font-size:14px;color:var(--dk-nr-sub);margin:8px 0 0;line-height:1.5}
+.dk-newsroom-all,.dk-newsroom-nav a{color:var(--dk-nr-gold)!important;text-decoration:none;font-size:13px;font-weight:800;line-height:1.5}
+.dk-newsroom-all:hover,.dk-newsroom-nav a:hover{text-decoration:underline}.dk-newsroom a:focus-visible,.dk-newsroom button:focus-visible{outline:2px solid var(--dk-nr-gold);outline-offset:3px}
+.dk-newsroom-controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 16px}
+.dk-newsroom-controls button,.dk-newsroom-more{border:1px solid #61533e;color:var(--dk-nr-ink);background:#211d17;font:800 12px Arial,Helvetica,sans-serif;border-radius:3px;min-height:40px;padding:9px 14px;cursor:pointer}
+.dk-newsroom-controls button[aria-pressed=true]{background:var(--dk-nr-gold);border-color:var(--dk-nr-gold);color:#16110a}
+.dk-newsroom-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0}
+.dk-newsroom-card{margin:0!important;padding:0!important;border:1px solid var(--dk-nr-line);border-left:3px solid #aa3034;background:var(--dk-nr-panel);min-width:0}
+.dk-newsroom-story{display:flex!important;align-items:center;gap:12px;padding:16px!important;height:100%;text-decoration:none!important;color:var(--dk-nr-ink)!important;min-width:0}
+.dk-newsroom-story:hover{background:#221d17}.dk-newsroom-story:hover .dk-newsroom-title{color:var(--dk-nr-gold)}
+.dk-newsroom-body{min-width:0;flex:1}
+.dk-newsroom-image{width:76px!important;height:76px!important;max-width:76px!important;object-fit:cover;flex-shrink:0;border:1px solid #554534;border-radius:2px}
+.dk-newsroom-meta{display:flex;gap:5px 9px;flex-wrap:wrap;align-items:center;font-size:11px;font-weight:700;line-height:1.3;margin:0 0 6px;color:var(--dk-nr-sub)}
+.dk-newsroom-category{color:var(--dk-nr-gold);text-transform:uppercase;letter-spacing:.07em;font-weight:900}
+.dk-newsroom-meta time{white-space:nowrap;font-weight:500}
+.dk-newsroom-title{color:var(--dk-nr-ink);font:900 clamp(15px,2vw,18px)/1.23 Arial,Helvetica,sans-serif;overflow-wrap:anywhere;margin:0!important;letter-spacing:-.02em;text-transform:none}
+.dk-newsroom-summary{font:400 13px/1.48 Arial,Helvetica,sans-serif;color:var(--dk-nr-sub);margin:7px 0 0!important;overflow-wrap:anywhere}
+.dk-newsroom-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px}
+.dk-newsroom-status{font-size:12px;color:var(--dk-nr-sub);margin:0}
+.dk-newsroom-nav{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px;padding-top:14px;border-top:1px solid var(--dk-nr-line)}
+.dk-newsroom-empty{color:var(--dk-nr-sub)}
+.dk-newsroom-archive{width:min(1160px,calc(100% - 28px));margin:24px auto;color:inherit}
+.dk-newsroom-archive>summary{padding:12px 14px;border:1px solid #78633f;font-weight:800;cursor:pointer;color:inherit}
+@media(max-width:680px){.dk-newsroom{width:calc(100% - 20px);padding:14px;margin:18px auto}.dk-newsroom-list{grid-template-columns:1fr}.dk-newsroom-story{padding:14px!important}.dk-newsroom-image{width:62px!important;height:62px!important;max-width:62px!important}.dk-newsroom-controls button{flex:0 1 auto;padding:9px 12px}.dk-newsroom-summary{font-size:13px}.dk-newsroom-header{margin-bottom:13px}}
