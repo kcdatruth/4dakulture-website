@@ -3,7 +3,8 @@
   window.__fourdkDiscoveryUpgrade = true;
 
   const path = (location.pathname || '/').toLowerCase();
-  const clean = path.split('/').filter(Boolean).pop() || 'index.html';
+  const segment = path.split('/').filter(Boolean).pop() || 'index';
+  const clean = segment.endsWith('.html') ? segment : segment + '.html';
 
   const DESTS = {
     stories: '/stories.html',
@@ -105,9 +106,9 @@
 
     const fragment = document.createDocumentFragment();
     const links = [
-      ['Story Library', DESTS.stories, '67 stories'],
-      ['Player + Team Hubs', DESTS.hubs, 'NEW'],
-      ['Rankings HQ', DESTS.rankings, 'NEW']
+      ['Story Library', DESTS.stories, 'Archive'],
+      ['4DK Universe', DESTS.hubs, 'Explore'],
+      ['Rankings HQ', DESTS.rankings, 'Boards']
     ];
 
     links.reverse().forEach(([label, href, badge]) => {
@@ -129,7 +130,7 @@
     document.querySelectorAll('.mobile-nav').forEach(nav => {
       const items = [
         ['Story Library', DESTS.stories],
-        ['Hubs', DESTS.hubs],
+        ['Universe', DESTS.hubs],
         ['Rankings', DESTS.rankings]
       ];
       items.forEach(([label, href]) => {
@@ -146,7 +147,7 @@
         const a = document.createElement('a'); a.href = DESTS.stories; a.textContent = 'Story Library'; group.appendChild(a);
       }
       if (!group.querySelector(`a[href="${DESTS.hubs}"],a[href="4dk-hubs.html"]`)) {
-        const a = document.createElement('a'); a.href = DESTS.hubs; a.textContent = 'Player + Team Hubs'; group.appendChild(a);
+        const a = document.createElement('a'); a.href = DESTS.hubs; a.textContent = '4DK Universe'; group.appendChild(a);
       }
       if (!group.querySelector(`a[href="${DESTS.rankings}"],a[href="rankings.html"]`)) {
         const a = document.createElement('a'); a.href = DESTS.rankings; a.textContent = 'Rankings HQ'; group.appendChild(a);
@@ -157,7 +158,7 @@
   function addDiscoveryRail(){
     if (
       document.querySelector('.fourdk-discovery-rail') ||
-      ['stories.html','4dk-hubs.html','rankings.html'].includes(clean)
+      ['stories.html','4dk-hubs.html','4dk-topic.html','rankings.html'].includes(clean)
     ) return true;
 
     const footer = document.querySelector('footer,.footer');
@@ -174,25 +175,25 @@
             <small>DON'T LOSE THE GOOD STUFF</small>
             <h2>EXPLORE 4DK.</h2>
           </div>
-          <p>Every story stays alive. Search the full library, follow a player or team across the archive, or jump straight into the rankings.</p>
+          <p>Search the full library, explore connected player, team, artist and album coverage, or jump straight into the rankings.</p>
         </div>
         <div class="fourdk-discovery-grid">
-          <a class="fourdk-discovery-card" data-mark="67" href="${DESTS.stories}">
-            <small>FULL ARCHIVE • 67 STORIES</small>
+          <a class="fourdk-discovery-card" data-mark="4DK" href="${DESTS.stories}">
+            <small>FULL ARCHIVE</small>
             <strong>STORY LIBRARY</strong>
             <span>NBA, NFL, music, player files, classic albums, recaps and screen coverage in one searchable place.</span>
             <b>SEARCH THE ARCHIVE →</b>
           </a>
           <a class="fourdk-discovery-card" data-mark="HUB" href="${DESTS.hubs}">
             <small>CONNECTED ARCHIVES</small>
-            <strong>PLAYER + TEAM HUBS</strong>
-            <span>Kobe, Iverson, Melo, LeBron, Lakers and 49ers — with more hubs built as the coverage grows.</span>
+            <strong>4DK UNIVERSE</strong>
+            <span>Player, team, artist, album and screen-series hubs connected to the full archive.</span>
             <b>EXPLORE THE HUBS →</b>
           </a>
           <a class="fourdk-discovery-card" data-mark="#" href="${DESTS.rankings}">
             <small>4DK LISTS + WEEKLY BOARDS</small>
             <strong>RANKINGS HQ</strong>
-            <span>Player rankings, regional music lists, NFL boards and the NBA weekly rankings coming this season.</span>
+            <span>Player rankings, regional music lists and weekly NBA and NFL boards.</span>
             <b>OPEN RANKINGS HQ →</b>
           </a>
         </div>
