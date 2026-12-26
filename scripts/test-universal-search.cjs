@@ -16,6 +16,7 @@ assert(!builder.eligible('drafts/article.html'));
 assert(!builder.eligible('nba-4dk-oct27-editorial-hub.html'));
 assert(!builder.parse('example.html','<html><head><title>Internal</title><meta name="robots" content="noindex"></head><body>Internal</body></html>'));
 assert.equal(engine.fold('Luka Dončić'),'luka doncic');
+for(const url of ['nba.html','nfl.html','hiphop.html','movies.html','4dk-music-hq.html','4dk-tv-hq.html']) { const d=entries.find(x=>x.url===url); assert(d&&d.date==='', 'Desk pages must not inherit an article publication date: '+url); }
 assert(!engine.safeDoc({url:'https://external.example/article.html',title:'Example',kind:'Feature',category:'nba'}));
 const docs=engine.compile(entries);
 const has=(q,url,options)=>assert(engine.search(docs,q,options).some(x=>x.doc.url===url),q+' must find '+url);

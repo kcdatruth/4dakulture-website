@@ -70,7 +70,7 @@ function parse(path,html,manifest){
   if(!summary||/^(?:Original long-form sports, music and television analysis|4 Da Kulture is an independent publication)/i.test(summary)){
     summary=[...core.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p\s*>/gi)].map(x=>clean(x[1])).find(x=>x.length>=55&&!/^(?:updated|published|by 4dk|click|sign up|loading)/i.test(x))||'';
   }
-  const date=manifest?.date||normalizeDate(meta['article:published_time'])||normalizeDate(meta.date)||normalizeDate(path)||normalizeDate((core.match(/<time\b[^>]*datetime=["']([^"']+)["']/i)||[])[1]);
+  const date=manifest?.date||normalizeDate(meta['article:published_time'])||normalizeDate(meta.date)||normalizeDate(path)||(type==='Desk & Archive'?'':normalizeDate((core.match(/<time\b[^>]*datetime=["']([^"']+)["']/i)||[])[1]));
   const series=manifest?.label||type;
   const title2=clean(manifest?.title||''); // Preserve actual document title, plus original feed headline for matching.
   const head=clamp([title2,...h].filter(Boolean).join(' · '),2000);
