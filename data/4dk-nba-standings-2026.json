@@ -1,7 +1,7 @@
 {
   "league": "NBA",
   "season": "2026-27",
-  "updated_utc": "2026-12-26 15:01 UTC",
+  "updated_utc": "2026-12-26 21:01 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
   "status": "verified",
   "teams": [
@@ -138,17 +138,6 @@
       "group": "overall"
     },
     {
-      "id": "22",
-      "name": "Portland Trail Blazers",
-      "abbreviation": "POR",
-      "wins": 17,
-      "losses": 13,
-      "ties": null,
-      "pct": 0.567,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-      "group": "overall"
-    },
-    {
       "id": "25",
       "name": "Oklahoma City Thunder",
       "abbreviation": "OKC",
@@ -157,6 +146,17 @@
       "ties": null,
       "pct": 0.548,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+      "group": "overall"
+    },
+    {
+      "id": "22",
+      "name": "Portland Trail Blazers",
+      "abbreviation": "POR",
+      "wins": 17,
+      "losses": 14,
+      "ties": null,
+      "pct": 0.548,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
       "group": "overall"
     },
     {
@@ -259,6 +259,17 @@
       "group": "overall"
     },
     {
+      "id": "27",
+      "name": "Washington Wizards",
+      "abbreviation": "WSH",
+      "wins": 12,
+      "losses": 20,
+      "ties": null,
+      "pct": 0.375,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+      "group": "overall"
+    },
+    {
       "id": "17",
       "name": "Brooklyn Nets",
       "abbreviation": "BKN",
@@ -267,17 +278,6 @@
       "ties": null,
       "pct": 0.367,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-      "group": "overall"
-    },
-    {
-      "id": "27",
-      "name": "Washington Wizards",
-      "abbreviation": "WSH",
-      "wins": 11,
-      "losses": 20,
-      "ties": null,
-      "pct": 0.355,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
       "group": "overall"
     },
     {
