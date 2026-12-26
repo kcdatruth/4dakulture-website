@@ -1,7 +1,7 @@
 {
   "league": "NBA",
   "season": "2026-27",
-  "updated_utc": "2026-12-25 22:03 UTC",
+  "updated_utc": "2026-12-26 15:01 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
   "status": "verified",
   "teams": [
@@ -17,25 +17,25 @@
       "group": "overall"
     },
     {
+      "id": "2",
+      "name": "Boston Celtics",
+      "abbreviation": "BOS",
+      "wins": 23,
+      "losses": 8,
+      "ties": null,
+      "pct": 0.742,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "group": "overall"
+    },
+    {
       "id": "13",
       "name": "Los Angeles Lakers",
       "abbreviation": "LAL",
       "wins": 23,
-      "losses": 7,
-      "ties": null,
-      "pct": 0.767,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-      "group": "overall"
-    },
-    {
-      "id": "2",
-      "name": "Boston Celtics",
-      "abbreviation": "BOS",
-      "wins": 22,
       "losses": 8,
       "ties": null,
-      "pct": 0.733,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "pct": 0.742,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
       "group": "overall"
     },
     {
@@ -50,28 +50,6 @@
       "group": "overall"
     },
     {
-      "id": "16",
-      "name": "Minnesota Timberwolves",
-      "abbreviation": "MIN",
-      "wins": 21,
-      "losses": 10,
-      "ties": null,
-      "pct": 0.677,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-      "group": "overall"
-    },
-    {
-      "id": "14",
-      "name": "Miami Heat",
-      "abbreviation": "MIA",
-      "wins": 20,
-      "losses": 10,
-      "ties": null,
-      "pct": 0.667,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
-      "group": "overall"
-    },
-    {
       "id": "29",
       "name": "Memphis Grizzlies",
       "abbreviation": "MEM",
@@ -83,13 +61,35 @@
       "group": "overall"
     },
     {
+      "id": "16",
+      "name": "Minnesota Timberwolves",
+      "abbreviation": "MIN",
+      "wins": 21,
+      "losses": 11,
+      "ties": null,
+      "pct": 0.656,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+      "group": "overall"
+    },
+    {
+      "id": "14",
+      "name": "Miami Heat",
+      "abbreviation": "MIA",
+      "wins": 20,
+      "losses": 11,
+      "ties": null,
+      "pct": 0.645,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+      "group": "overall"
+    },
+    {
       "id": "20",
       "name": "Philadelphia 76ers",
       "abbreviation": "PHI",
-      "wins": 19,
+      "wins": 20,
       "losses": 11,
       "ties": null,
-      "pct": 0.633,
+      "pct": 0.645,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
       "group": "overall"
     },
@@ -119,10 +119,10 @@
       "id": "7",
       "name": "Denver Nuggets",
       "abbreviation": "DEN",
-      "wins": 16,
+      "wins": 17,
       "losses": 12,
       "ties": null,
-      "pct": 0.571,
+      "pct": 0.586,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
       "group": "overall"
     },
@@ -152,10 +152,10 @@
       "id": "25",
       "name": "Oklahoma City Thunder",
       "abbreviation": "OKC",
-      "wins": 16,
+      "wins": 17,
       "losses": 14,
       "ties": null,
-      "pct": 0.533,
+      "pct": 0.548,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
       "group": "overall"
     },
@@ -171,17 +171,6 @@
       "group": "overall"
     },
     {
-      "id": "9",
-      "name": "Golden State Warriors",
-      "abbreviation": "GS",
-      "wins": 15,
-      "losses": 15,
-      "ties": null,
-      "pct": 0.5,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-      "group": "overall"
-    },
-    {
       "id": "21",
       "name": "Phoenix Suns",
       "abbreviation": "PHX",
@@ -190,6 +179,17 @@
       "ties": null,
       "pct": 0.5,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+      "group": "overall"
+    },
+    {
+      "id": "9",
+      "name": "Golden State Warriors",
+      "abbreviation": "GS",
+      "wins": 15,
+      "losses": 16,
+      "ties": null,
+      "pct": 0.484,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
       "group": "overall"
     },
     {
