@@ -1,0 +1,5 @@
+# 4DK Universe
+
+The directory at /4dk-hubs.html preserves six original curated hubs; all other topic pages share /4dk-topic.html?topic=ID. Each is a stable, shareable link. Hub results and related-story links are built solely from the public Universal Search catalog. Topic matches based on headline/section/summary are distinguished from article-text mentions. No claim about player affiliation, current statistics or editorial endorsement is inferred from a match.
+
+The Search and Universe GitHub Actions workflow refreshes both after an editorial push and every two hours. It generates the catalog and four desk shards, adding one idempotent defer script to eligible public articles; original article prose is unchanged. New individual NBA player profiles and conventionally titled Artist — Album Album Files reviews add topic hubs automatically. For additional aliases, special album titles, series and other subjects, edit 4dk-universe-topics-config.json. Run node scripts/build-search-index.cjs, node scripts/build-universe.cjs, node scripts/test-universal-search.cjs and node scripts/test-universe.cjs. No external analytics or services are used.

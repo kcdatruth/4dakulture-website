@@ -1,0 +1,940 @@
+{
+  "nbaTeams": [
+    [
+      "Atlanta Hawks",
+      "hawks",
+      "atlanta"
+    ],
+    [
+      "Boston Celtics",
+      "celtics",
+      "boston"
+    ],
+    [
+      "Brooklyn Nets",
+      "brooklyn",
+      "brooklyn nets"
+    ],
+    [
+      "Charlotte Hornets",
+      "hornets",
+      "charlotte"
+    ],
+    [
+      "Chicago Bulls",
+      "bulls",
+      "chicago"
+    ],
+    [
+      "Cleveland Cavaliers",
+      "cavaliers",
+      "cavs",
+      "cleveland"
+    ],
+    [
+      "Dallas Mavericks",
+      "mavericks",
+      "mavs",
+      "dallas"
+    ],
+    [
+      "Denver Nuggets",
+      "nuggets",
+      "denver"
+    ],
+    [
+      "Detroit Pistons",
+      "pistons",
+      "detroit"
+    ],
+    [
+      "Golden State Warriors",
+      "warriors",
+      "golden state"
+    ],
+    [
+      "Houston Rockets",
+      "rockets",
+      "houston"
+    ],
+    [
+      "Indiana Pacers",
+      "pacers",
+      "indiana"
+    ],
+    [
+      "Los Angeles Clippers",
+      "clippers",
+      "la clippers"
+    ],
+    [
+      "Los Angeles Lakers",
+      "lakers",
+      "la lakers"
+    ],
+    [
+      "Memphis Grizzlies",
+      "grizzlies",
+      "memphis"
+    ],
+    [
+      "Miami Heat",
+      "miami"
+    ],
+    [
+      "Milwaukee Bucks",
+      "bucks",
+      "milwaukee"
+    ],
+    [
+      "Minnesota Timberwolves",
+      "timberwolves",
+      "minnesota"
+    ],
+    [
+      "New Orleans Pelicans",
+      "pelicans",
+      "new orleans"
+    ],
+    [
+      "New York Knicks",
+      "knicks",
+      "new york knicks"
+    ],
+    [
+      "Oklahoma City Thunder",
+      "oklahoma city",
+      "okc"
+    ],
+    [
+      "Orlando Magic",
+      "orlando"
+    ],
+    [
+      "Philadelphia 76ers",
+      "sixers",
+      "76ers",
+      "philadelphia"
+    ],
+    [
+      "Phoenix Suns",
+      "suns",
+      "phoenix"
+    ],
+    [
+      "Portland Trail Blazers",
+      "trail blazers",
+      "blazers",
+      "portland"
+    ],
+    [
+      "Sacramento Kings",
+      "sacramento"
+    ],
+    [
+      "San Antonio Spurs",
+      "spurs",
+      "san antonio"
+    ],
+    [
+      "Toronto Raptors",
+      "raptors",
+      "toronto"
+    ],
+    [
+      "Utah Jazz",
+      "utah"
+    ],
+    [
+      "Washington Wizards",
+      "wizards",
+      "washington"
+    ]
+  ],
+  "nflTeams": [
+    [
+      "Arizona Cardinals",
+      "cardinals",
+      "arizona"
+    ],
+    [
+      "Atlanta Falcons",
+      "falcons",
+      "atlanta"
+    ],
+    [
+      "Baltimore Ravens",
+      "ravens",
+      "baltimore"
+    ],
+    [
+      "Buffalo Bills",
+      "bills",
+      "buffalo"
+    ],
+    [
+      "Carolina Panthers",
+      "panthers",
+      "carolina"
+    ],
+    [
+      "Chicago Bears",
+      "bears",
+      "chicago"
+    ],
+    [
+      "Cincinnati Bengals",
+      "bengals",
+      "cincinnati"
+    ],
+    [
+      "Cleveland Browns",
+      "browns",
+      "cleveland"
+    ],
+    [
+      "Dallas Cowboys",
+      "cowboys",
+      "dallas"
+    ],
+    [
+      "Denver Broncos",
+      "broncos",
+      "denver"
+    ],
+    [
+      "Detroit Lions",
+      "lions",
+      "detroit"
+    ],
+    [
+      "Green Bay Packers",
+      "packers",
+      "green bay"
+    ],
+    [
+      "Houston Texans",
+      "texans",
+      "houston"
+    ],
+    [
+      "Indianapolis Colts",
+      "colts",
+      "indianapolis"
+    ],
+    [
+      "Jacksonville Jaguars",
+      "jaguars",
+      "jags",
+      "jacksonville"
+    ],
+    [
+      "Kansas City Chiefs",
+      "chiefs",
+      "kansas city"
+    ],
+    [
+      "Las Vegas Raiders",
+      "raiders",
+      "las vegas"
+    ],
+    [
+      "Los Angeles Chargers",
+      "chargers",
+      "la chargers"
+    ],
+    [
+      "Los Angeles Rams",
+      "rams",
+      "la rams"
+    ],
+    [
+      "Miami Dolphins",
+      "dolphins",
+      "miami"
+    ],
+    [
+      "Minnesota Vikings",
+      "vikings",
+      "minnesota"
+    ],
+    [
+      "New England Patriots",
+      "patriots",
+      "pats",
+      "new england"
+    ],
+    [
+      "New Orleans Saints",
+      "saints",
+      "new orleans"
+    ],
+    [
+      "New York Giants",
+      "giants",
+      "ny giants"
+    ],
+    [
+      "New York Jets",
+      "jets",
+      "ny jets"
+    ],
+    [
+      "Philadelphia Eagles",
+      "eagles",
+      "philadelphia"
+    ],
+    [
+      "Pittsburgh Steelers",
+      "steelers",
+      "pittsburgh"
+    ],
+    [
+      "San Francisco 49ers",
+      "49ers",
+      "niners",
+      "san francisco"
+    ],
+    [
+      "Seattle Seahawks",
+      "seahawks",
+      "seattle"
+    ],
+    [
+      "Tampa Bay Buccaneers",
+      "buccaneers",
+      "bucs",
+      "tampa bay"
+    ],
+    [
+      "Tennessee Titans",
+      "titans",
+      "tennessee"
+    ],
+    [
+      "Washington Commanders",
+      "commanders",
+      "washington"
+    ]
+  ],
+  "legacy": [
+    {
+      "id": "kobe-bryant",
+      "name": "Kobe Bryant",
+      "type": "player",
+      "category": "nba",
+      "path": "hub-kobe-bryant.html",
+      "aliases": [
+        "kobe",
+        "mamba files",
+        "mamba file"
+      ],
+      "primary": [
+        "mamba-files.html",
+        "when-kobe-became-kobe.html"
+      ],
+      "description": "The Mamba Files, career retrospectives, championship history and rankings."
+    },
+    {
+      "id": "allen-iverson",
+      "name": "Allen Iverson",
+      "type": "player",
+      "category": "nba",
+      "path": "hub-allen-iverson.html",
+      "aliases": [
+        "iverson",
+        "the answer files",
+        "answer file"
+      ],
+      "primary": [
+        "the-answer-files.html"
+      ],
+      "description": "The Answer Files, career retrospectives, cultural legacy and rankings."
+    },
+    {
+      "id": "carmelo-anthony",
+      "name": "Carmelo Anthony",
+      "type": "player",
+      "category": "nba",
+      "path": "hub-carmelo-anthony.html",
+      "aliases": [
+        "carmelo",
+        "me7o files",
+        "me7o file"
+      ],
+      "primary": [
+        "me7o-files.html"
+      ],
+      "description": "The ME7O Files, Syracuse, Denver, New York, Olympic legacy and rankings."
+    },
+    {
+      "id": "lebron-james",
+      "name": "LeBron James",
+      "type": "player",
+      "category": "nba",
+      "path": "hub-lebron-james.html",
+      "aliases": [
+        "lebron",
+        "king files",
+        "king file"
+      ],
+      "primary": [
+        "4dk-player-lebron-james.html",
+        "king-files.html"
+      ],
+      "description": "The King Files, player profile, career context and current coverage."
+    },
+    {
+      "id": "los-angeles-lakers",
+      "name": "Los Angeles Lakers",
+      "type": "team",
+      "category": "nba",
+      "path": "hub-lakers.html",
+      "aliases": [
+        "lakers",
+        "la lakers"
+      ],
+      "primary": [
+        "nba-pacific-2026-27.html"
+      ],
+      "description": "Team coverage, rankings, film room and Lakers history."
+    },
+    {
+      "id": "san-francisco-49ers",
+      "name": "San Francisco 49ers",
+      "type": "team",
+      "category": "nfl",
+      "path": "hub-49ers.html",
+      "aliases": [
+        "49ers",
+        "niners",
+        "san francisco"
+      ],
+      "primary": [
+        "nfc-preview-2026.html"
+      ],
+      "description": "Weekly coverage, playoff outlook, rankings and the season archive."
+    }
+  ],
+  "nbaExtras": [
+    [
+      "Darius Acuff Jr.",
+      "darius acuff",
+      "acuff"
+    ],
+    [
+      "Yaxel Lendeborg",
+      "lendeborg"
+    ],
+    [
+      "AJ Dybantsa",
+      "dybantsa"
+    ],
+    [
+      "Mikel Brown Jr.",
+      "mikel brown"
+    ],
+    [
+      "Cameron Boozer",
+      "cam boozer",
+      "cameron boozer"
+    ],
+    [
+      "Darryn Peterson",
+      "darryn peterson"
+    ],
+    [
+      "Aday Mara",
+      "aday mara"
+    ],
+    [
+      "Brayden Burries",
+      "burries"
+    ],
+    [
+      "Kingston Flemings",
+      "flemings"
+    ],
+    [
+      "Meleek Thomas",
+      "meleek thomas"
+    ],
+    [
+      "Caleb Wilson",
+      "caleb wilson"
+    ],
+    [
+      "Damian Lillard",
+      "lillard",
+      "dame lillard"
+    ],
+    [
+      "Ty Jerome",
+      "ty jerome"
+    ],
+    [
+      "Cedric Coward",
+      "cedric coward"
+    ],
+    [
+      "Jrue Holiday",
+      "jrue holiday"
+    ],
+    [
+      "Russell Westbrook",
+      "westbrook"
+    ],
+    [
+      "Shaquille O'Neal",
+      "shaq",
+      "shaquille oneal"
+    ]
+  ],
+  "nflPlayers": [
+    [
+      "Brock Purdy",
+      "purdy"
+    ],
+    [
+      "Jahmyr Gibbs",
+      "jahmyr gibbs"
+    ],
+    [
+      "Jaxon Smith-Njigba",
+      "smith njigba",
+      "jsn"
+    ],
+    [
+      "Josh Allen",
+      "josh allen"
+    ],
+    [
+      "Joe Burrow",
+      "burrow"
+    ],
+    [
+      "Patrick Mahomes",
+      "mahomes"
+    ],
+    [
+      "Jared Goff",
+      "jared goff"
+    ],
+    [
+      "Bryce Young",
+      "bryce young"
+    ],
+    [
+      "Chuba Hubbard",
+      "chuba hubbard"
+    ],
+    [
+      "David Bailey",
+      "david bailey"
+    ],
+    [
+      "Sonny Styles",
+      "sonny styles"
+    ],
+    [
+      "Caleb Williams",
+      "caleb williams"
+    ],
+    [
+      "Trevor Lawrence",
+      "trevor lawrence"
+    ],
+    [
+      "Christian McCaffrey",
+      "mccaffrey"
+    ],
+    [
+      "Jordan Love",
+      "jordan love"
+    ],
+    [
+      "Carnell Tate",
+      "carnell tate"
+    ],
+    [
+      "James Cook",
+      "james cook"
+    ],
+    [
+      "Penei Sewell",
+      "penei sewell"
+    ],
+    [
+      "Fred Warner",
+      "fred warner"
+    ],
+    [
+      "Trey McBride",
+      "trey mcbride"
+    ],
+    [
+      "Myles Garrett",
+      "myles garrett"
+    ],
+    [
+      "Dak Prescott",
+      "dak prescott"
+    ]
+  ],
+  "playerAliases": {
+    "victor-wembanyama": [
+      "wemby",
+      "wembanyama"
+    ],
+    "luka-doncic": [
+      "luka",
+      "doncic"
+    ],
+    "shai-gilgeous-alexander": [
+      "sga",
+      "shai gilgeous alexander"
+    ],
+    "nikola-jokic": [
+      "jokic",
+      "nikola jokic"
+    ],
+    "giannis-antetokounmpo": [
+      "giannis",
+      "antetokounmpo"
+    ],
+    "stephen-curry": [
+      "steph curry",
+      "stephen curry"
+    ],
+    "alperen-sengun": [
+      "sengun",
+      "alperen sengun"
+    ],
+    "cooper-flagg": [
+      "cooper flagg",
+      "flagg"
+    ],
+    "deni-avdija": [
+      "deni avdija",
+      "avdija"
+    ],
+    "austin-reaves": [
+      "austin reaves",
+      "reaves"
+    ],
+    "deaaron-fox": [
+      "deaaron fox",
+      "de aaron fox"
+    ],
+    "og-anunoby": [
+      "og anunoby",
+      "anunoby"
+    ]
+  },
+  "albums": [
+    [
+      "2Pac",
+      "All Eyez on Me",
+      "all-eyez-on-me",
+      [
+        "Tupac",
+        "2Pac",
+        "Tupac Shakur"
+      ]
+    ],
+    [
+      "ScHoolboy Q",
+      "Blank Face LP",
+      "blank-face-lp",
+      [
+        "schoolboy q"
+      ]
+    ],
+    [
+      "Tha Dogg Pound",
+      "Dogg Food",
+      "dogg-food",
+      [
+        "dogg pound"
+      ]
+    ],
+    [
+      "Snoop Dogg",
+      "Doggystyle",
+      "doggystyle",
+      [
+        "snoop dogg",
+        "snoop"
+      ]
+    ],
+    [
+      "50 Cent",
+      "Get Rich or Die Tryin’",
+      "get-rich-or-die-tryin",
+      [
+        "50 cent"
+      ]
+    ],
+    [
+      "Lil’ Kim",
+      "Hard Core",
+      "hard-core",
+      [
+        "lil kim"
+      ]
+    ],
+    [
+      "Nas",
+      "It Was Written",
+      "it-was-written",
+      [
+        "nas"
+      ]
+    ],
+    [
+      "Kanye West",
+      "Late Registration",
+      "late-registration",
+      [
+        "kanye west",
+        "kanye"
+      ]
+    ],
+    [
+      "Clipse",
+      "Lord Willin’",
+      "lord-willin",
+      [
+        "clipse"
+      ]
+    ],
+    [
+      "2Pac",
+      "Me Against the World",
+      "me-against-the-world",
+      [
+        "tupac",
+        "2pac",
+        "tupac shakur"
+      ]
+    ],
+    [
+      "Redman",
+      "Muddy Waters",
+      "muddy-waters",
+      [
+        "redman"
+      ]
+    ],
+    [
+      "E-40",
+      "My Ghetto Report Card",
+      "my-ghetto-report-card",
+      [
+        "e 40",
+        "e40"
+      ]
+    ],
+    [
+      "YG",
+      "My Krazy Life",
+      "my-krazy-life",
+      [
+        "yg"
+      ]
+    ],
+    [
+      "Raekwon",
+      "Only Built 4 Cuban Linx…",
+      "only-built-4-cuban-linx",
+      [
+        "raekwon"
+      ]
+    ],
+    [
+      "Jay-Z",
+      "Reasonable Doubt",
+      "reasonable-doubt",
+      [
+        "jay z",
+        "jayz",
+        "hov"
+      ]
+    ],
+    [
+      "Webbie",
+      "Savage Life",
+      "savage-life",
+      [
+        "webbie"
+      ]
+    ],
+    [
+      "Goodie Mob",
+      "Soul Food",
+      "soul-food",
+      [
+        "goodie mob"
+      ]
+    ],
+    [
+      "Suga Free",
+      "Street Gospel",
+      "street-gospel",
+      [
+        "suga free"
+      ]
+    ],
+    [
+      "Drake",
+      "Take Care",
+      "take-care",
+      [
+        "drake"
+      ]
+    ],
+    [
+      "Lil Wayne",
+      "Tha Carter II",
+      "tha-carter-ii",
+      [
+        "lil wayne",
+        "wayne"
+      ]
+    ],
+    [
+      "Scarface",
+      "The Diary",
+      "the-diary",
+      [
+        "scarface"
+      ]
+    ],
+    [
+      "The Game",
+      "The Documentary",
+      "the-documentary",
+      [
+        "the game rapper"
+      ]
+    ],
+    [
+      "Mobb Deep",
+      "The Infamous",
+      "the-infamous",
+      [
+        "mobb deep"
+      ]
+    ],
+    [
+      "Young Jeezy",
+      "TM101",
+      "tm101",
+      [
+        "young jeezy",
+        "jeezy"
+      ]
+    ],
+    [
+      "Kendrick Lamar",
+      "To Pimp a Butterfly",
+      "to-pimp-a-butterfly",
+      [
+        "kendrick lamar",
+        "kendrick"
+      ]
+    ],
+    [
+      "T.I.",
+      "Trap Muzik",
+      "trap-muzik",
+      [
+        "t i",
+        "tip"
+      ]
+    ],
+    [
+      "Nipsey Hussle",
+      "Victory Lap",
+      "victory-lap",
+      [
+        "nipsey hussle",
+        "nipsey"
+      ]
+    ]
+  ],
+  "extraAlbums": [
+    [
+      "D’Angelo",
+      "Brown Sugar",
+      "dangelo-brown-sugar-revisited.html",
+      [
+        "dangelo",
+        "d angelo"
+      ]
+    ],
+    [
+      "Dr. Dre",
+      "2001",
+      "hiphop-dr-dre-2001-revisited.html",
+      [
+        "dr dre"
+      ]
+    ],
+    [
+      "Jay-Z",
+      "The Blueprint",
+      "hiphop-jay-z-blueprint-25-years-later.html",
+      [
+        "jay z",
+        "jayz",
+        "hov"
+      ]
+    ]
+  ],
+  "series": [
+    {
+      "id": "the-drop",
+      "name": "The Drop",
+      "type": "series",
+      "category": "culture",
+      "aliases": [
+        "the drop",
+        "drop episode"
+      ],
+      "primary": [
+        "the-drop-episode-8-hercules.html"
+      ],
+      "description": "Episode reviews and the Snowfall-connected story."
+    },
+    {
+      "id": "snowfall",
+      "name": "Snowfall Files",
+      "type": "series",
+      "category": "culture",
+      "aliases": [
+        "snowfall"
+      ],
+      "primary": [
+        "snowfall.html",
+        "the-drop-episode-8-hercules.html"
+      ],
+      "description": "The Snowfall archive and The Drop coverage."
+    },
+    {
+      "id": "movie-files",
+      "name": "The Movie Files",
+      "type": "series",
+      "category": "culture",
+      "aliases": [
+        "movie files",
+        "menace ii society"
+      ],
+      "primary": [
+        "movie-files-menace-ii-society.html",
+        "movie-files.html"
+      ],
+      "description": "4DK’s original film retrospectives."
+    }
+  ]
+}

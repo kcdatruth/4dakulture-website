@@ -1,4 +1,4 @@
-name: Refresh 4DK Universal Search
+name: Refresh 4DK Search and Universe
 on:
   workflow_dispatch:
   push:
@@ -14,6 +14,9 @@ on:
       - 'nba-weekly-boards-archive-*.json'
       - 'scripts/build-search-index.cjs'
       - 'scripts/test-universal-search.cjs'
+      - 'scripts/build-universe.cjs'
+      - 'scripts/test-universe.cjs'
+      - '4dk-universe-topics-config.json'
       - '.github/workflows/4dk-universal-search.yml'
   schedule:
     - cron: '17 */2 * * *'
@@ -33,7 +36,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Index public editorial pages and validate search
+      - name: Index public editorial pages and validate search and Universe
         shell: bash
         run: |
           set -euo pipefail
@@ -44,12 +47,16 @@ jobs:
             git reset --hard origin/main
             node scripts/build-search-index.cjs
             node scripts/test-universal-search.cjs
+            node scripts/build-universe.cjs
+            node scripts/test-universe.cjs
             git add 4dk-search-nba.json 4dk-search-nfl.json 4dk-search-music.json 4dk-search-culture.json
+            git add 4dk-universe-catalog.json 4dk-universe-nba.json 4dk-universe-nfl.json 4dk-universe-music.json 4dk-universe-culture.json
+            git add -u -- '*.html'
             if git diff --cached --quiet; then
-              echo "Search index already current."
+              echo "Search and Universe already current."
               exit 0
             fi
-            git commit -m "Refresh 4DK Universal Search index"
+            git commit -m "Refresh 4DK search and Universe connections"
             if git push origin HEAD:main; then exit 0; fi
             sleep 4
           done
