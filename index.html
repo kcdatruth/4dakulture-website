@@ -21,7 +21,7 @@
 <link href="4dk_graffiti_crown_emblem.png" rel="icon" type="image/png"/>
 <script defer="" src="/pwa-install.js"></script>
 <link rel="stylesheet" href="/scores.css"><link rel="stylesheet" href="/phase1-home.css">
-<noscript><style>@media(max-width:850px){.mobile-nav{display:flex;flex-wrap:wrap;gap:12px;padding:12px}.menu-btn{display:none}}.home-search{display:none}</style></noscript>
+<noscript><style>@media(max-width:850px){.mobile-nav{display:flex;flex-wrap:wrap;gap:12px;padding:12px}.menu-btn{display:none}}</style></noscript>
 <link rel="stylesheet" href="/4dk-current-desks.css?v=20261210">
 <link rel="stylesheet" href="/4dk-newsroom.css?v=1">
 </head>
@@ -35,7 +35,7 @@
 <nav class="nav right" aria-label="Culture"><a href="throwback.html">Throwback</a><a href="hiphop.html">Hip-Hop</a><a href="podcast.html">Podcast</a><a href="about.html">About</a></nav>
 <button aria-expanded="false" aria-label="Sections" aria-controls="mobileNav" class="menu-btn" id="menuBtn">☰</button>
 </div>
-<nav class="mobile-nav" id="mobileNav"><a href="nba.html">NBA</a><a href="nfl.html">NFL</a><a href="magazine.html">Magazine</a><a href="movies.html">TV &amp; Movies</a><a href="throwback.html">Throwback</a><a href="classic-albums.html">Classic Albums</a><a href="hiphop.html">Hip-Hop</a><a href="podcast.html">Podcast</a><a href="about.html">About</a></nav>
+<nav class="mobile-nav" id="mobileNav"><a href="/4dk-search.html">Search 4DK</a><a href="nba.html">NBA</a><a href="nfl.html">NFL</a><a href="magazine.html">Magazine</a><a href="movies.html">TV &amp; Movies</a><a href="throwback.html">Throwback</a><a href="classic-albums.html">Classic Albums</a><a href="hiphop.html">Hip-Hop</a><a href="podcast.html">Podcast</a><a href="about.html">About</a></nav>
 </header>
 <div aria-label="Live sports scores" class="score-ticker" data-score-ticker="">
 <div class="score-ticker-label"><span aria-hidden="true" class="score-live-dot"></span><strong>4DK LIVE</strong></div>
@@ -65,17 +65,17 @@
 <div class="shell">
 <div class="search-shell">
 <div class="search-mark">4DK</div>
-<form autocomplete="off" class="site-search" id="siteSearch" role="search">
+<form autocomplete="off" class="site-search" id="siteSearch" role="search" action="/4dk-search.html" method="get">
 <label class="sr-only" for="siteSearchInput">Search 4 Da Kulture</label>
 <span aria-hidden="true" class="search-icon">⌕</span>
-<input aria-controls="siteSearchResults" id="siteSearchInput" placeholder="Search 4DK — Russ, Giannis, NFL, playlists..." type="search"/>
+<input id="siteSearchInput" name="q" maxlength="200" placeholder="Search 4DK — player, artist, team, album…" type="search"/>
 <button type="submit">Search</button>
 </form>
-<div class="search-results" hidden="" id="siteSearchResults"></div>
+
 </div>
 </div>
 </section>
-<nav class="explore" aria-label="Explore 4DK"><strong>Explore 4DK</strong><a href="4dk-latest.html">Latest</a><a href="nba-nightcap-archive.html">Nightcaps</a><a href="nba-rankings-hq.html">NBA rankings</a><a href="nba-stock-watch-december-04-2026.html">Stock Watch · Issue 04</a><a href="nfl-weekly-hq.html">NFL Weekly HQ</a><a href="nfl-top-50-december-2026.html">NFL Top 50 · December</a><a href="album-files.html">Album Files</a><a href="podcast.html">Podcast</a><a href="stories.html">All stories</a></nav>
+<nav class="explore" aria-label="Explore 4DK"><strong>Explore 4DK</strong><a href="/4dk-search.html">Search</a><a href="4dk-latest.html">Latest</a><a href="nba-nightcap-archive.html">Nightcaps</a><a href="nba-rankings-hq.html">NBA rankings</a><a href="nba-stock-watch-december-04-2026.html">Stock Watch · Issue 04</a><a href="nfl-weekly-hq.html">NFL Weekly HQ</a><a href="nfl-top-50-december-2026.html">NFL Top 50 · December</a><a href="album-files.html">Album Files</a><a href="podcast.html">Podcast</a><a href="stories.html">All stories</a></nav>
 
 
 <section class="dk-newsroom" id="dk-newsroom-latest" data-newsroom="all" data-page-size="8" aria-labelledby="dk-newsroom-heading"><div class="dk-newsroom-header"><div><h2 class="dk-newsroom-heading" id="dk-newsroom-heading">4DK Latest</h2></div><a class="dk-newsroom-all" href="/4dk-latest.html">All latest stories →</a></div><div class="dk-newsroom-controls" aria-label="Filter stories" hidden><button type="button" data-newsroom-filter="all" aria-pressed="true">All</button><button type="button" data-newsroom-filter="nba" aria-pressed="false">NBA</button><button type="button" data-newsroom-filter="nfl" aria-pressed="false">NFL</button><button type="button" data-newsroom-filter="music" aria-pressed="false">Hip-Hop</button><button type="button" data-newsroom-filter="culture" aria-pressed="false">Culture</button></div><div class="dk-newsroom-list"><article class="dk-newsroom-card" data-story-date="2026-12-25" data-story-category="nba" data-story-label="Christmas Day Preview" data-story-url="nba-christmas-preview-2026.html" data-story-order="0"><a class="dk-newsroom-story" href="/nba-christmas-preview-2026.html"><div class="dk-newsroom-body"><div class="dk-newsroom-meta"><span class="dk-newsroom-category">NBA</span><span class="dk-newsroom-label">Christmas Day Preview</span><time datetime="2026-12-25">Dec 25, 2026</time></div><h3 class="dk-newsroom-title">THE CONTENDERS TAKE CENTER STAGE.</h3><p class="dk-newsroom-summary">Five Christmas Day matchups, the headliners, key storylines and what every game means from the 4DK perspective.</p></div></a></article>
@@ -115,7 +115,7 @@
 <div>
 <h4>Sections</h4><div class="footer-links"><a href="nba.html">NBA</a><a href="nfl.html">NFL</a><a href="magazine.html">Magazine</a><a href="movies.html">TV &amp; Movies</a><a href="throwback.html">Throwback</a><a href="classic-albums.html">Classic Albums</a><a href="hiphop.html">Hip-Hop</a><a href="podcast.html">Podcast</a></div></div>
 <div>
-<h4>4DK</h4><div class="footer-links"><a href="about.html">About</a><a href="kcdatruth.html">Kcdatruth</a><a href="210west.html">210West</a><a href="homepage-classic.html">Classic front page</a></div></div>
+<h4>4DK</h4><div class="footer-links"><a href="/4dk-search.html">Search 4DK</a><a href="about.html">About</a><a href="kcdatruth.html">Kcdatruth</a><a href="210west.html">210West</a><a href="homepage-classic.html">Classic front page</a></div></div>
 </div>
 <div class="fine">© 2026 4 Da Kulture. All original writing and commentary belong to their credited authors.</div>
 </div>

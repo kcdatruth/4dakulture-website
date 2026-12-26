@@ -57,6 +57,7 @@
       <button class="fourdk-more-close" type="button" aria-label="Close more menu">×</button>
     </div>
     <div class="fourdk-more-grid">
+      <a href="/4dk-search.html">Search 4DK <span>›</span></a>
       <a href="/magazine.html">Magazine <span>›</span></a>
       <a href="/throwback.html">Throwback <span>›</span></a>
       <a href="/classic-albums.html">Classic Albums <span>›</span></a>

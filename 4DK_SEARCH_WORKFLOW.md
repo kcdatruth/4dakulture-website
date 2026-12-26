@@ -1,0 +1,8 @@
+# 4DK Universal Search
+
+The homepage search submits to /4dk-search.html. The dedicated page searches the public editorial catalog across NBA, NFL, Hip-Hop and Culture with desk/type filters, relevance/newest ordering and shareable query URLs. The generated index contains titles, summaries, headings and unique normalized article terms (not complete article text). Dates are only included when supplied by the editorial manifest, article metadata or an actual dated filename. Undated entries are still searchable.
+
+## Publishing
+Publish an article normally. The Refresh 4DK Universal Search GitHub workflow rebuilds the four generated index shards on changes to root HTML, the existing newsroom manifests and archive ranking JSON. It also runs scheduled catch-up every two hours. No new front-page entry or manual index edit is needed. To rebuild locally, run `node scripts/build-search-index.cjs && node scripts/test-universal-search.cjs`. The workflow only commits changed index shards and retries concurrent updates. The existing 4DK Latest feed and curated story archives are unchanged.
+
+Do not include unpublished drafts, audit reports, templates, or pages marked noindex. The public-root scanner excludes common non-public filenames and explicit noindex or unpublished metadata. Add explicit exclusions to the builder for any new editorial-only naming convention. Keep draft material outside public root and never rely on search exclusion as access control. The prior interactive NBA boards load their archived JSON, so those editions are indexed too. Existing historical content isn't rewritten. No external search service or query logging is introduced.

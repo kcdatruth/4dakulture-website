@@ -1,0 +1,57 @@
+name: Refresh 4DK Universal Search
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '*.html'
+      - 'nba-nightcap-index.json'
+      - 'nfl-weekly-index.json'
+      - 'nfl-articles.json'
+      - '4dk-culture-headlines.json'
+      - '4dk-newsroom-specials.json'
+      - 'nba-power30-current-display.json'
+      - 'nba-weekly-boards-archive-*.json'
+      - 'scripts/build-search-index.cjs'
+      - 'scripts/test-universal-search.cjs'
+      - '.github/workflows/4dk-universal-search.yml'
+  schedule:
+    - cron: '17 */2 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: 4dk-universal-search-main
+  cancel-in-progress: true
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Index public editorial pages and validate search
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            node scripts/build-search-index.cjs
+            node scripts/test-universal-search.cjs
+            git add 4dk-search-nba.json 4dk-search-nfl.json 4dk-search-music.json 4dk-search-culture.json
+            if git diff --cached --quiet; then
+              echo "Search index already current."
+              exit 0
+            fi
+            git commit -m "Refresh 4DK Universal Search index"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 4
+          done
+          echo "Search index changed concurrently; retry on next workflow run."
+          exit 1
