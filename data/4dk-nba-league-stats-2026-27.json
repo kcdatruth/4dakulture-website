@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "checked_utc": "2026-12-27 12:00 UTC",
+  "checked_utc": "2026-12-27 18:34 UTC",
   "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
   "status": "verified",
   "matched": 505,
@@ -7835,7 +7835,7 @@
       "rpg": 4.5,
       "apg": 1.5,
       "spg": 1.0,
-      "bpg": 0.5,
+      "bpg": 0.6,
       "fg_pct": 43.8,
       "fg3_pct": 39.1,
       "ft_pct": 75.6,
