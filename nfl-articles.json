@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "articles": [
+    {
+      "type": "SUNDAY",
+      "week": 16,
+      "date": "2026-12-27",
+      "title": "THE CONTENDERS GOT TESTED. THE BUBBLE GOT UGLY.",
+      "url": "nfl-sunday-recap-week16-2026.html",
+      "summary": "Kansas City slows San Francisco, Carolina's defense forces five interceptions, the Jets blank New England, and Jacksonville closes Sunday night with a 30–24 win. All nine Sunday finals, with Giants–Lions still ahead Monday.",
+      "snf_spotlight": {
+        "fragment": "snf",
+        "title": "Jacksonville 30, Dallas 24 · Lawrence and Little close it out"
+      }
+    },
     {
       "type": "PLAYOFF",
       "week": 15,
