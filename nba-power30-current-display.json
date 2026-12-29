@@ -1,216 +1,216 @@
 {
-  "edition": "2026-12-22",
-  "label": "4DK December 22 editorial Power 30",
+  "edition": "2026-12-29",
+  "label": "4DK December 29 editorial Power 30",
   "teams": [
     {
       "rank": 1,
       "previous_rank": 1,
       "name": "San Antonio Spurs",
       "alias": "SAS",
-      "record": "25-6"
+      "record": "28-6"
     },
     {
       "rank": 2,
-      "previous_rank": 5,
-      "name": "Los Angeles Lakers",
-      "alias": "LAL",
-      "record": "23-6"
+      "previous_rank": 3,
+      "name": "Boston Celtics",
+      "alias": "BOS",
+      "record": "24-8"
     },
     {
       "rank": 3,
-      "previous_rank": 4,
-      "name": "Boston Celtics",
-      "alias": "BOS",
-      "record": "21-8"
+      "previous_rank": 2,
+      "name": "Los Angeles Lakers",
+      "alias": "LAL",
+      "record": "24-8"
     },
     {
       "rank": 4,
-      "previous_rank": 2,
-      "name": "Miami Heat",
-      "alias": "MIA",
-      "record": "20-9"
+      "previous_rank": 5,
+      "name": "Houston Rockets",
+      "alias": "HOU",
+      "record": "22-9"
     },
     {
       "rank": 5,
       "previous_rank": 6,
-      "name": "Houston Rockets",
-      "alias": "HOU",
-      "record": "21-8"
+      "name": "Minnesota Timberwolves",
+      "alias": "MIN",
+      "record": "22-12"
     },
     {
       "rank": 6,
-      "previous_rank": 3,
-      "name": "Minnesota Timberwolves",
-      "alias": "MIN",
-      "record": "20-10"
+      "previous_rank": 7,
+      "name": "Memphis Grizzlies",
+      "alias": "MEM",
+      "record": "22-12"
     },
     {
       "rank": 7,
-      "previous_rank": 8,
-      "name": "Memphis Grizzlies",
-      "alias": "MEM",
-      "record": "20-11"
+      "previous_rank": 10,
+      "name": "Dallas Mavericks",
+      "alias": "DAL",
+      "record": "19-11"
     },
     {
       "rank": 8,
-      "previous_rank": 7,
+      "previous_rank": 8,
       "name": "Philadelphia 76ers",
       "alias": "PHI",
-      "record": "19-10"
+      "record": "21-11"
     },
     {
       "rank": 9,
-      "previous_rank": 10,
-      "name": "Atlanta Hawks",
-      "alias": "ATL",
-      "record": "17-11"
+      "previous_rank": 4,
+      "name": "Miami Heat",
+      "alias": "MIA",
+      "record": "20-12"
     },
     {
       "rank": 10,
-      "previous_rank": 13,
-      "name": "Dallas Mavericks",
-      "alias": "DAL",
-      "record": "16-11"
+      "previous_rank": 11,
+      "name": "Detroit Pistons",
+      "alias": "DET",
+      "record": "19-13"
     },
     {
       "rank": 11,
-      "previous_rank": 9,
-      "name": "Detroit Pistons",
-      "alias": "DET",
-      "record": "16-12"
-    },
-    {
-      "rank": 12,
       "previous_rank": 12,
       "name": "Denver Nuggets",
       "alias": "DEN",
-      "record": "15-12"
+      "record": "18-13"
+    },
+    {
+      "rank": 12,
+      "previous_rank": 16,
+      "name": "Oklahoma City Thunder",
+      "alias": "OKC",
+      "record": "18-14"
     },
     {
       "rank": 13,
-      "previous_rank": 22,
-      "name": "Phoenix Suns",
-      "alias": "PHX",
-      "record": "15-14"
+      "previous_rank": 9,
+      "name": "Atlanta Hawks",
+      "alias": "ATL",
+      "record": "18-13"
     },
     {
       "rank": 14,
       "previous_rank": 15,
-      "name": "Portland Trail Blazers",
-      "alias": "POR",
-      "record": "17-12"
+      "name": "Orlando Magic",
+      "alias": "ORL",
+      "record": "17-14"
     },
     {
       "rank": 15,
       "previous_rank": 14,
-      "name": "Orlando Magic",
-      "alias": "ORL",
-      "record": "15-13"
+      "name": "Portland Trail Blazers",
+      "alias": "POR",
+      "record": "17-15"
     },
     {
       "rank": 16,
-      "previous_rank": 17,
-      "name": "Oklahoma City Thunder",
-      "alias": "OKC",
-      "record": "15-13"
+      "previous_rank": 13,
+      "name": "Phoenix Suns",
+      "alias": "PHX",
+      "record": "16-16"
     },
     {
       "rank": 17,
-      "previous_rank": 11,
+      "previous_rank": 17,
       "name": "Golden State Warriors",
       "alias": "GSW",
-      "record": "15-13"
+      "record": "16-17"
     },
     {
       "rank": 18,
-      "previous_rank": 16,
-      "name": "New York Knicks",
-      "alias": "NYK",
-      "record": "15-14"
+      "previous_rank": 21,
+      "name": "Charlotte Hornets",
+      "alias": "CHA",
+      "record": "13-18"
     },
     {
       "rank": 19,
-      "previous_rank": 21,
+      "previous_rank": 19,
       "name": "Cleveland Cavaliers",
       "alias": "CLE",
-      "record": "13-17"
+      "record": "15-18"
     },
     {
       "rank": 20,
       "previous_rank": 18,
-      "name": "Toronto Raptors",
-      "alias": "TOR",
-      "record": "12-16"
+      "name": "New York Knicks",
+      "alias": "NYK",
+      "record": "16-16"
     },
     {
       "rank": 21,
-      "previous_rank": 28,
-      "name": "Charlotte Hornets",
-      "alias": "CHA",
-      "record": "10-18"
+      "previous_rank": 22,
+      "name": "Indiana Pacers",
+      "alias": "IND",
+      "record": "14-18"
     },
     {
       "rank": 22,
-      "previous_rank": 19,
-      "name": "Indiana Pacers",
-      "alias": "IND",
-      "record": "12-17"
+      "previous_rank": 24,
+      "name": "Chicago Bulls",
+      "alias": "CHI",
+      "record": "13-18"
     },
     {
       "rank": 23,
-      "previous_rank": 23,
-      "name": "Brooklyn Nets",
-      "alias": "BKN",
-      "record": "11-18"
+      "previous_rank": 20,
+      "name": "Toronto Raptors",
+      "alias": "TOR",
+      "record": "13-19"
     },
     {
       "rank": 24,
-      "previous_rank": 20,
-      "name": "Chicago Bulls",
-      "alias": "CHI",
-      "record": "12-17"
+      "previous_rank": 23,
+      "name": "Brooklyn Nets",
+      "alias": "BKN",
+      "record": "12-20"
     },
     {
       "rank": 25,
-      "previous_rank": 24,
+      "previous_rank": 25,
       "name": "Washington Wizards",
       "alias": "WAS",
-      "record": "10-19"
+      "record": "12-21"
     },
     {
       "rank": 26,
-      "previous_rank": 25,
-      "name": "New Orleans Pelicans",
-      "alias": "NOP",
-      "record": "8-23"
+      "previous_rank": 27,
+      "name": "Utah Jazz",
+      "alias": "UTA",
+      "record": "9-24"
     },
     {
       "rank": 27,
       "previous_rank": 26,
-      "name": "Utah Jazz",
-      "alias": "UTA",
-      "record": "7-23"
+      "name": "New Orleans Pelicans",
+      "alias": "NOP",
+      "record": "8-26"
     },
     {
       "rank": 28,
-      "previous_rank": 27,
-      "name": "Milwaukee Bucks",
-      "alias": "MIL",
-      "record": "5-26"
+      "previous_rank": 30,
+      "name": "LA Clippers",
+      "alias": "LAC",
+      "record": "6-25"
     },
     {
       "rank": 29,
-      "previous_rank": 30,
-      "name": "Sacramento Kings",
-      "alias": "SAC",
-      "record": "4-24"
+      "previous_rank": 28,
+      "name": "Milwaukee Bucks",
+      "alias": "MIL",
+      "record": "5-28"
     },
     {
       "rank": 30,
       "previous_rank": 29,
-      "name": "LA Clippers",
-      "alias": "LAC",
-      "record": "5-23"
+      "name": "Sacramento Kings",
+      "alias": "SAC",
+      "record": "4-26"
     }
   ]
 }
