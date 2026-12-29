@@ -1,7 +1,7 @@
 {
   "league": "NBA",
   "season": "2026-27",
-  "updated_utc": "2026-12-28 19:17 UTC",
+  "updated_utc": "2026-12-29 16:41 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
   "status": "verified",
   "teams": [
@@ -17,6 +17,17 @@
       "group": "overall"
     },
     {
+      "id": "2",
+      "name": "Boston Celtics",
+      "abbreviation": "BOS",
+      "wins": 24,
+      "losses": 8,
+      "ties": null,
+      "pct": 0.75,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "group": "overall"
+    },
+    {
       "id": "13",
       "name": "Los Angeles Lakers",
       "abbreviation": "LAL",
@@ -25,17 +36,6 @@
       "ties": null,
       "pct": 0.75,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-      "group": "overall"
-    },
-    {
-      "id": "2",
-      "name": "Boston Celtics",
-      "abbreviation": "BOS",
-      "wins": 23,
-      "losses": 8,
-      "ties": null,
-      "pct": 0.742,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
       "group": "overall"
     },
     {
@@ -75,10 +75,10 @@
       "id": "16",
       "name": "Minnesota Timberwolves",
       "abbreviation": "MIN",
-      "wins": 21,
+      "wins": 22,
       "losses": 12,
       "ties": null,
-      "pct": 0.636,
+      "pct": 0.647,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
       "group": "overall"
     },
@@ -105,17 +105,6 @@
       "group": "overall"
     },
     {
-      "id": "7",
-      "name": "Denver Nuggets",
-      "abbreviation": "DEN",
-      "wins": 18,
-      "losses": 12,
-      "ties": null,
-      "pct": 0.6,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-      "group": "overall"
-    },
-    {
       "id": "8",
       "name": "Detroit Pistons",
       "abbreviation": "DET",
@@ -135,6 +124,17 @@
       "ties": null,
       "pct": 0.581,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+      "group": "overall"
+    },
+    {
+      "id": "7",
+      "name": "Denver Nuggets",
+      "abbreviation": "DEN",
+      "wins": 18,
+      "losses": 13,
+      "ties": null,
+      "pct": 0.581,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
       "group": "overall"
     },
     {
@@ -171,17 +171,6 @@
       "group": "overall"
     },
     {
-      "id": "9",
-      "name": "Golden State Warriors",
-      "abbreviation": "GS",
-      "wins": 16,
-      "losses": 16,
-      "ties": null,
-      "pct": 0.5,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-      "group": "overall"
-    },
-    {
       "id": "18",
       "name": "New York Knicks",
       "abbreviation": "NY",
@@ -196,11 +185,22 @@
       "id": "21",
       "name": "Phoenix Suns",
       "abbreviation": "PHX",
-      "wins": 15,
+      "wins": 16,
       "losses": 16,
       "ties": null,
-      "pct": 0.484,
+      "pct": 0.5,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+      "group": "overall"
+    },
+    {
+      "id": "9",
+      "name": "Golden State Warriors",
+      "abbreviation": "GS",
+      "wins": 16,
+      "losses": 17,
+      "ties": null,
+      "pct": 0.485,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
       "group": "overall"
     },
     {
@@ -208,9 +208,9 @@
       "name": "Cleveland Cavaliers",
       "abbreviation": "CLE",
       "wins": 15,
-      "losses": 17,
+      "losses": 18,
       "ties": null,
-      "pct": 0.469,
+      "pct": 0.455,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
       "group": "overall"
     },
@@ -251,10 +251,10 @@
       "id": "28",
       "name": "Toronto Raptors",
       "abbreviation": "TOR",
-      "wins": 12,
+      "wins": 13,
       "losses": 19,
       "ties": null,
-      "pct": 0.387,
+      "pct": 0.406,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
       "group": "overall"
     },
@@ -296,9 +296,9 @@
       "name": "New Orleans Pelicans",
       "abbreviation": "NO",
       "wins": 8,
-      "losses": 25,
+      "losses": 26,
       "ties": null,
-      "pct": 0.242,
+      "pct": 0.235,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
       "group": "overall"
     },
