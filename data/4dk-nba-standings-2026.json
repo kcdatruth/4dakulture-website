@@ -1,7 +1,7 @@
 {
   "league": "NBA",
   "season": "2026-27",
-  "updated_utc": "2026-12-31 22:46 UTC",
+  "updated_utc": "2027-01-01 16:50 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
   "status": "verified",
   "teams": [
@@ -17,6 +17,17 @@
       "group": "overall"
     },
     {
+      "id": "13",
+      "name": "Los Angeles Lakers",
+      "abbreviation": "LAL",
+      "wins": 26,
+      "losses": 8,
+      "ties": null,
+      "pct": 0.765,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+      "group": "overall"
+    },
+    {
       "id": "2",
       "name": "Boston Celtics",
       "abbreviation": "BOS",
@@ -28,17 +39,6 @@
       "group": "overall"
     },
     {
-      "id": "13",
-      "name": "Los Angeles Lakers",
-      "abbreviation": "LAL",
-      "wins": 25,
-      "losses": 8,
-      "ties": null,
-      "pct": 0.758,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-      "group": "overall"
-    },
-    {
       "id": "10",
       "name": "Houston Rockets",
       "abbreviation": "HOU",
@@ -47,17 +47,6 @@
       "ties": null,
       "pct": 0.667,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
-      "group": "overall"
-    },
-    {
-      "id": "16",
-      "name": "Minnesota Timberwolves",
-      "abbreviation": "MIN",
-      "wins": 22,
-      "losses": 12,
-      "ties": null,
-      "pct": 0.647,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
       "group": "overall"
     },
     {
@@ -94,6 +83,17 @@
       "group": "overall"
     },
     {
+      "id": "16",
+      "name": "Minnesota Timberwolves",
+      "abbreviation": "MIN",
+      "wins": 22,
+      "losses": 13,
+      "ties": null,
+      "pct": 0.629,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+      "group": "overall"
+    },
+    {
       "id": "1",
       "name": "Atlanta Hawks",
       "abbreviation": "ATL",
@@ -116,35 +116,35 @@
       "group": "overall"
     },
     {
+      "id": "7",
+      "name": "Denver Nuggets",
+      "abbreviation": "DEN",
+      "wins": 19,
+      "losses": 13,
+      "ties": null,
+      "pct": 0.594,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+      "group": "overall"
+    },
+    {
       "id": "14",
       "name": "Miami Heat",
       "abbreviation": "MIA",
       "wins": 20,
-      "losses": 13,
+      "losses": 14,
       "ties": null,
-      "pct": 0.606,
+      "pct": 0.588,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
-      "group": "overall"
-    },
-    {
-      "id": "7",
-      "name": "Denver Nuggets",
-      "abbreviation": "DEN",
-      "wins": 18,
-      "losses": 13,
-      "ties": null,
-      "pct": 0.581,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
       "group": "overall"
     },
     {
       "id": "25",
       "name": "Oklahoma City Thunder",
       "abbreviation": "OKC",
-      "wins": 19,
+      "wins": 20,
       "losses": 14,
       "ties": null,
-      "pct": 0.576,
+      "pct": 0.588,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
       "group": "overall"
     },
@@ -171,24 +171,13 @@
       "group": "overall"
     },
     {
-      "id": "18",
-      "name": "New York Knicks",
-      "abbreviation": "NY",
-      "wins": 17,
-      "losses": 16,
-      "ties": null,
-      "pct": 0.515,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-      "group": "overall"
-    },
-    {
       "id": "21",
       "name": "Phoenix Suns",
       "abbreviation": "PHX",
-      "wins": 17,
+      "wins": 18,
       "losses": 16,
       "ties": null,
-      "pct": 0.515,
+      "pct": 0.529,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
       "group": "overall"
     },
@@ -201,6 +190,17 @@
       "ties": null,
       "pct": 0.5,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+      "group": "overall"
+    },
+    {
+      "id": "18",
+      "name": "New York Knicks",
+      "abbreviation": "NY",
+      "wins": 17,
+      "losses": 17,
+      "ties": null,
+      "pct": 0.5,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
       "group": "overall"
     },
     {
@@ -262,10 +262,10 @@
       "id": "17",
       "name": "Brooklyn Nets",
       "abbreviation": "BKN",
-      "wins": 12,
+      "wins": 13,
       "losses": 21,
       "ties": null,
-      "pct": 0.364,
+      "pct": 0.382,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
       "group": "overall"
     },
@@ -296,9 +296,9 @@
       "name": "New Orleans Pelicans",
       "abbreviation": "NO",
       "wins": 8,
-      "losses": 27,
+      "losses": 28,
       "ties": null,
-      "pct": 0.229,
+      "pct": 0.222,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
       "group": "overall"
     },
@@ -329,9 +329,9 @@
       "name": "Sacramento Kings",
       "abbreviation": "SAC",
       "wins": 4,
-      "losses": 27,
+      "losses": 28,
       "ties": null,
-      "pct": 0.129,
+      "pct": 0.125,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
       "group": "overall"
     }
