@@ -7,7 +7,18 @@
   const root = document.getElementById('rankings-app');
   const panel = document.getElementById('hub-panel');
   if (!root || !panel) return;
-  const PLAYER_SOURCE = 'nba-top-50-december-2026.html';
+  // Current monthly board, plus the previous edition for previously shared rank-based links.
+  const params=new URLSearchParams(location.search);
+  const legacyMatchup=!params.has('edition')&&/^\d{1,2}-\d{1,2}$/.test(params.get('compare')||'');
+  const edition=params.get('edition')==='2026-12'||legacyMatchup?'2026-12':'2027-01';
+  const monthly=edition==='2027-01';
+  const PLAYER_SOURCE=monthly?'nba-top-50-january-2027.html':'nba-top-50-december-2026.html';
+  const editionName=monthly?'January':'December';
+  const editionDate=monthly?'January 1, 2027':'December 1, 2026';
+  const priorName=monthly?'December':'November';
+  const editionBadge=monthly?'JANUARY 2027':'DECEMBER 2026 ARCHIVE';
+  const ageDate=monthly?'JAN 1, 2027':'DEC 1, 2026';
+  const archiveLink=monthly?'<a class="source-cta" href="nba-rankings-hq.html?edition=2026-12#rankings-app">Explore the December interactive archive ↗</a>':'<a class="source-cta" href="nba-rankings-hq.html#rankings-app">Return to the current January board ↗</a>';
   const TEAM_SOURCE = 'nba-power-rankings-2026-27.html';
   const state = {tab:'players', filter:'all', search:'', playerRank:1, teamRank:1, compareA:1, compareB:2, players:[], teams:[], history:null};
   const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
@@ -18,7 +29,7 @@
   const essays = arr => arr.map(p=>`<p>${esc(p)}</p>`).join('');
   const motion = (name, current, previous) => {
     if (!previous) return { label:'INITIAL', prior:'—', cls:'', line:'Opening-night edition • no previous ranking' };
-    if (!Object.prototype.hasOwnProperty.call(previous, name)) return { label:'NEW', prior:'NR', cls:'new', line:'New to the December Top 50' };
+    if (!Object.prototype.hasOwnProperty.call(previous, name)) return { label:'NEW', prior:'NR', cls:'new', line:'New or returning to the '+editionName+' Top 50' };
     const old = Number(previous[name]);
     if (!Number.isInteger(old) || old < 1) return {label:'INITIAL', prior:'—', cls:'', line:'No verified previous ranking'};
     const d = old-current;
@@ -83,7 +94,7 @@
     state.tab=tab;state.filter='all';state.search='';
     if(tab==='players'&&rank)state.playerRank=rank;
     if(tab==='teams'&&rank)state.teamRank=rank;
-    if(tab!=='compare' && location.search.includes('compare=')){const u=new URL(location.href);u.searchParams.delete('compare');try{history.replaceState(null,'',u.pathname+u.search+u.hash);}catch(_){/* local preview */}}
+    if(tab!=='compare' && location.search.includes('compare=')){const u=new URL(location.href);u.searchParams.delete('compare');if(!monthly)u.searchParams.set('edition',edition);try{history.replaceState(null,'',u.pathname+u.search+u.hash);}catch(_){/* local preview */}}
     tabMarkup(tab);render();
   }
   function filterButtons() {
@@ -109,9 +120,9 @@
   function playerDetail(p) {
     const movement=motion(p.name,p.rank,state.history?.previous);
     return `<article class="profile" id="active-ranking-profile" aria-label="4DK profile: ${esc(p.name)}">
-     <div class="profile-hero"><img class="profile-hero-image" src="${esc(p.image)}" alt="Portrait of ${esc(p.name)}" loading="lazy" decoding="async" onerror="this.hidden=true"><div class="profile-hero-content"><span class="eyebrow">FULL 4DK PLAYER PROFILE</span><div class="profile-rank">#${p.rank}</div><h3>${esc(p.name)}</h3><div class="subtitle">${esc(p.team)} • ${esc(p.position)}</div><div class="profile-movement-top" style="display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px;padding:10px 14px;border:1px solid #b88b5d;background:#211c21;color:#f2cc8a;font-size:14px;font-weight:900;letter-spacing:.04em"><span>RANK MOVEMENT</span><strong style="font-size:20px;color:#f4d092">${esc(movement.label)}</strong><small style="color:#ddd0c4;font-weight:600">PREVIOUS ${esc(movement.prior)}</small></div></div></div>
-     <div class="profile-inner"><div class="facts"><div class="fact"><small>AGE · DEC 1, 2026</small><strong>${esc(p.age)}</strong></div><div class="fact"><small>CURRENT RANK</small><strong>#${p.rank}</strong></div><div class="fact"><small>PREVIOUS RANK</small><strong>${esc(movement.prior)}</strong></div></div>
-     <h4>${esc(p.statLabel||'2026–27 REGULAR SEASON')}</h4><div class="statline">${esc(p.stats||'No stat line listed in original profile')}</div>
+     <div class="profile-hero"><img class="profile-hero-image" src="${esc(p.image)}" alt="Portrait of ${esc(p.name)}" loading="lazy" decoding="async" onerror="this.hidden=true"><div class="profile-hero-content"><span class="eyebrow">${editionBadge} · FULL 4DK PLAYER PROFILE</span><div class="profile-rank">#${p.rank}</div><h3>${esc(p.name)}</h3><div class="subtitle">${esc(p.team)} • ${esc(p.position)}</div><div class="profile-movement-top" style="display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px;padding:10px 14px;border:1px solid #b88b5d;background:#211c21;color:#f2cc8a;font-size:14px;font-weight:900;letter-spacing:.04em"><span>RANK MOVEMENT</span><strong style="font-size:20px;color:#f4d092">${esc(movement.label)}</strong><small style="color:#ddd0c4;font-weight:600">${priorName.toUpperCase()} ${esc(movement.prior)}</small></div></div></div>
+     <div class="profile-inner"><div class="facts"><div class="fact"><small>AGE · ${ageDate}</small><strong>${esc(p.age)}</strong></div><div class="fact"><small>CURRENT RANK</small><strong>#${p.rank}</strong></div><div class="fact"><small>${priorName.toUpperCase()} RANK</small><strong>${esc(movement.prior)}</strong></div></div>
+     <h4>${esc(p.statLabel||'2026–27 REGULAR SEASON')}</h4><div class="statline">${esc(p.stats||'No stat line listed in original profile')}</div>${p.latestStats?`<h4>${esc(p.latestLabel)}</h4><div class="statline">${esc(p.latestStats)}</div>`:''}
      <div class="movement-banner"><span>RANKING HISTORY<br>${esc(movement.line)}</span><b>${esc(movement.label)}</b></div>
      <div class="analysis"><h4>THE COMPLETE 4DK BREAKDOWN</h4>${essays(p.content)||'<p>Read the original feature for the full 4DK analysis.</p>'}</div>
      <a class="source-cta" href="${esc(p.href)}">OPEN THE ORIGINAL PLAYER ARTICLE <span aria-hidden="true">↗</span></a>
@@ -144,8 +155,8 @@
   function renderBoard() {
     const isPlayer=state.tab==='players';
     const title=isPlayer?'50 BEST PLAYERS. RIGHT NOW.':'30 TEAMS. ONE BOARD.';
-    const subtitle=isPlayer?'Every established Top 50 ranking, portrait, age, stat line and full player essay.':'The locked preseason 1–30, with every original evaluation and October 17 film-room note.';
-    panel.innerHTML=`<div class="hub-title"><div><span class="eyebrow">${isPlayer?'THE 4DK PLAYER BOARD':'THE 4DK TEAM BOARD'} • 2026–27</span><h2>${title}</h2><p>${subtitle}</p></div></div>
+    const subtitle=isPlayer?`Every ${editionName} ranking, portrait, age, dated stat line and full player essay.`:'The locked preseason 1–30, with every original evaluation and October 17 film-room note.';
+    panel.innerHTML=`<div class="hub-title"><div><span class="eyebrow">${isPlayer?'THE 4DK PLAYER BOARD · '+editionBadge:'THE 4DK TEAM BOARD • 2026–27'}</span><h2>${title}</h2><p>${subtitle}</p>${isPlayer?`<a class="source-cta" href="${PLAYER_SOURCE}">Read the full ${editionName} Top 50 ↗</a>${archiveLink}`:''}</div></div>
     <div class="hub-toolbar"><label class="search-wrap"><span class="search-icon" aria-hidden="true">⌕</span><input type="search" id="hub-search" autocomplete="off" placeholder="${isPlayer?'Search players or teams…':'Search any NBA team…'}" aria-label="Search rankings"></label>${filterButtons()}</div>
     <div class="hub-grid"><div class="board"><div class="board-head"><strong>${isPlayer?'TOP 50 PLAYER INDEX':'ALL 30 NBA TEAMS'}</strong><small data-count></small></div><div class="board-scroll" data-list aria-label="Rankings list"></div></div><div data-profile></div></div>`;
     renderList();renderProfile();
@@ -173,15 +184,15 @@
     const down=havePrevious?changes.filter(p=>p.motion.cls==='down').length:0;
     const same=havePrevious?changes.filter(p=>p.motion.cls==='same').length:0;
     const newcomers=havePrevious?changes.filter(p=>p.motion.cls==='new').length:0;
-    panel.innerHTML=`<div class="hub-title"><div><span class="eyebrow">4DK RANKING ARCHIVE • 2026–27</span><h2>EVERY MOVE HAS TO BE EARNED.</h2><p>Historic comparisons use actual 4DK ranking editions. No invented rises, falls or weekly shifts.</p></div></div>
+    panel.innerHTML=`<div class="hub-title"><div><span class="eyebrow">4DK RANKING ARCHIVE · ${editionBadge}</span><h2>EVERY MOVE HAS TO BE EARNED.</h2><p>Historic comparisons use actual 4DK ranking editions. No invented rises, falls or weekly shifts.</p></div></div>
       <div class="history"><span class="eyebrow">${havePrevious?'LATEST VERIFIED COMPARISON':'OPENING-NIGHT BASELINE'}</span><h3>${havePrevious?'A REAL RANKING-TO-RANKING COMPARISON.':'THE FIRST 50. THE STARTING LINE.'}</h3>
-       <p>${havePrevious?'December 1, 2026 rankings compared with the November edition. Returning players show verified movement; new additions are marked NEW.':'The currently published 4DK Top 50 establishes the initial 2026–27 edition. Since the ranking-history file contains no prior edition, every player is correctly labeled INITIAL. No arrows appear until a later editorial update supplies an authentic previous-rank map.'}</p>
+       <p>${havePrevious?`${editionDate} rankings compared with the ${priorName} edition. New or returning players outside the previous fifty are marked NEW.`:'The currently published 4DK Top 50 establishes the initial 2026–27 edition. Since the ranking-history file contains no prior edition, every player is correctly labeled INITIAL. No arrows appear until a later editorial update supplies an authentic previous-rank map.'}</p>
        <div class="history-grid"><div class="history-box"><b>${havePrevious?up:50}</b><small>${havePrevious?'RANKED HIGHER':'INITIAL POSITIONS'}</small></div><div class="history-box"><b>${havePrevious?down:'—'}</b><small>${havePrevious?'RANKED LOWER':'PRIOR EDITION'}</small></div><div class="history-box"><b>${havePrevious?same:'0'}</b><small>${havePrevious?'UNCHANGED':'VERIFIED MOVES'}</small></div></div>
-       <p class="history-newcomers">${havePrevious?`${newcomers} new entries in the December edition. Returning players compared with November.`:''}</p><div class="history-legend"><span><b>↑</b> Higher rank</span><span><b>↓</b> Lower rank</span><span><b>→</b> No change</span><span><b>NEW</b> New entry</span><span><b>INITIAL</b> First edition</span></div>
+       <p class="history-newcomers">${havePrevious?`${newcomers} new or returning entries in the ${editionName} edition. Movement compared with ${priorName}.`:''}</p><div class="history-legend"><span><b>↑</b> Higher rank</span><span><b>↓</b> Lower rank</span><span><b>→</b> No change</span><span><b>NEW</b> New entry</span><span><b>INITIAL</b> First edition</span></div>
       </div><div class="board"><div class="board-head"><strong>PLAYER RANK MOVEMENT • SOURCE HISTORY</strong><small>ALL 50</small></div><div class="board-scroll" data-history-list></div></div>
       <div class="history-footer">Power rankings: the 30-team preseason board is a baseline as well. No regular-season team movement is implied or automatically generated.</div>`;
     const list=panel.querySelector('[data-history-list]');
-    list.innerHTML=changes.map(p=>`<button type="button" class="entry" data-history-player="${p.rank}" aria-label="Open ${esc(p.name)} current rank ${p.rank}, ${esc(p.motion.line)}"><span class="num">${p.rank}</span><img class="thumb" src="${esc(p.image)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span class="entry-text"><strong>${esc(p.name)}</strong><small>Previous rank: ${esc(p.motion.prior)}</small></span><span class="status ${p.motion.cls}">${esc(p.motion.label)}</span></button>`).join('');
+    list.innerHTML=changes.map(p=>`<button type="button" class="entry" data-history-player="${p.rank}" aria-label="Open ${esc(p.name)} current rank ${p.rank}, ${esc(p.motion.line)}"><span class="num">${p.rank}</span><img class="thumb" src="${esc(p.image)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span class="entry-text"><strong>${esc(p.name)}</strong><small>${priorName} rank: ${esc(p.motion.prior)}</small></span><span class="status ${p.motion.cls}">${esc(p.motion.label)}</span></button>`).join('');
     list.addEventListener('click', e=>{const b=e.target.closest('[data-history-player]');if(b)changeTab('players',Number(b.dataset.historyPlayer));});
   }
 
@@ -204,12 +215,12 @@
   }
   function comparePortrait(p, side) {
     return `<div class="compare-player compare-player-${side}">
-      <span class="eyebrow">${side==='a'?'PLAYER ONE':'PLAYER TWO'} · 4DK TOP 50</span>
+      <span class="eyebrow">${side==='a'?'PLAYER ONE':'PLAYER TWO'} · ${editionBadge}</span>
       <strong class="compare-rank">#${p.rank}</strong>
       <h3>${esc(p.name)}</h3>
       <span class="compare-team">${esc(p.team)} · ${esc(p.position)}</span>
       <div class="compare-portrait">${comparePhoto(p)}</div>
-      <div class="compare-player-footer"><span>AGE · DEC 1, 2026</span><strong>${esc(p.age)}</strong></div>
+      <div class="compare-player-footer"><span>AGE · ${ageDate}</span><strong>${esc(p.age)}</strong></div>
     </div>`;
   }
   function compareOptions(selected,other) {
@@ -241,7 +252,7 @@
 
   /* OCT 18 — 4DK expanded Head-to-Head extras. No new player evaluations or invented votes. */
   const voteMemory = Object.create(null);
-  const debateKey = (a,b) => `4dk-my-pick-2026-27-${Math.min(a,b)}-${Math.max(a,b)}`;
+  const debateKey = (a,b) => `4dk-my-pick-${edition}-${Math.min(a,b)}-${Math.max(a,b)}`;
   function ownPick(a,b){
     const key=debateKey(a,b);
     try { const val=localStorage.getItem(key); return val===null?(voteMemory[key]||null):Number(val); }
@@ -252,7 +263,7 @@
     try {localStorage.setItem(key,String(pick));}catch(_){/* browser storage may be unavailable */}
   }
   function currentMatchupLink(a,b){
-    const url=new URL(location.href); url.hash=''; url.searchParams.set('compare',`${a.rank}-${b.rank}`);
+    const url=new URL(location.href); url.hash=''; url.searchParams.set('edition',edition); url.searchParams.set('compare',`${a.rank}-${b.rank}`);
     return url.href;
   }
   async function copyText(str){
@@ -265,7 +276,7 @@
     const high=a.rank<b.rank?a:b;const low=a.rank<b.rank?b:a;
     return `<section class="extra-verdict" aria-label="4DK editorial comparison">
       <span class="eyebrow">THE 4DK VERDICT DESK</span><h2>THE RANKINGS EDGE. <em>THE REAL DEBATE.</em></h2>
-      <div class="verdict-grid"><div class="verdict-lead"><small>WHAT OUR PUBLISHED BOARD SAYS</small><strong>#${high.rank} ${esc(high.name)}</strong><p>4DK currently ranks ${esc(high.name)} above ${esc(low.name)} on its 2026–27 Top 50. That's our documented overall ranking, <b>not</b> a newly declared one-game or playoff-series winner.</p></div>
+      <div class="verdict-grid"><div class="verdict-lead"><small>WHAT OUR PUBLISHED BOARD SAYS</small><strong>#${high.rank} ${esc(high.name)}</strong><p>4DK ranks ${esc(high.name)} above ${esc(low.name)} on its ${editionName} Top 50. That's our documented overall ranking, <b>not</b> a newly declared one-game or playoff-series winner.</p></div>
       <div class="verdict-pending"><small>HEAD-TO-HEAD EDITORIAL CALL</small><strong>NOT YET PUBLISHED</strong><p>We won't invent 4DK's playoff pick, defensive grades, or overall winner. The original essays below contain the full case for both players. An official 4DK showdown verdict can be published once the editors make that call.</p></div></div>
       <div class="verdict-lenses"><div><b>SCORING & CREATION</b><p>Compare the documented scoring and playmaking plus each player's original 4DK analysis.</p></div><div><b>DEFENSE & AVAILABILITY</b><p>Use source game totals, scouting context, and what the original essays say about each player's impact.</p></div><div><b>PLAYOFF TRUST</b><p>Who would we take in a series? A separate editorial judgment—not something a stat bar can decide.</p></div></div>
     </section>`;
@@ -369,11 +380,11 @@
       const str=bv===null?'—':bv.toFixed(1);const width=ctx.measureText(str).width;ctx.fillStyle='#f2cc92';ctx.fillText(str,W-60-width,y);
       ctx.fillStyle='#54404a';ctx.fillRect(55,y+12,W-110,1);
     });
-    ctx.fillStyle='#c4ada6';ctx.font='18px Arial, sans-serif';ctx.fillText('SOURCE: 4DK 2026–27 TOP 50 • NOT AN AUTOMATED VERDICT',55,H-115);
+    ctx.fillStyle='#c4ada6';ctx.font='18px Arial, sans-serif';ctx.fillText('SOURCE: 4DK '+editionBadge+' TOP 50 • NOT AN AUTOMATED VERDICT',55,H-115);
     ctx.fillStyle='#edc887';ctx.font='900 25px Arial, sans-serif';ctx.fillText('4DAKULTUREMEDIA.COM',55,H-65);
     const blob=await new Promise(resolve=>{try{canvas.toBlob(resolve,'image/png')}catch(_){resolve(null)}});
     if(!blob){feedback.textContent='Graphic could not be exported. Try the copy-link option.';return;}
-    const obj=URL.createObjectURL(blob),anchor=document.createElement('a');anchor.href=obj;anchor.download=`4DK-${a.rank}-vs-${b.rank}-${story?'story':'feed'}.png`;
+    const obj=URL.createObjectURL(blob),anchor=document.createElement('a');anchor.href=obj;anchor.download=`4DK-${edition}-${a.rank}-vs-${b.rank}-${story?'story':'feed'}.png`;
     document.body.appendChild(anchor);anchor.click();anchor.remove();setTimeout(()=>URL.revokeObjectURL(obj),15000);
     feedback.textContent=`${story?'Story':'Feed'} graphic ready. Check your browser downloads.`;
   }
@@ -401,27 +412,27 @@
   function renderCompare(){
     const a=state.players[state.compareA-1], b=state.players[state.compareB-1];
     if(!a||!b) {panel.innerHTML='<div class="error">Comparison could not be loaded from the Top 50 source.</div>';return;}
-    const url=new URL(location.href);url.searchParams.set('compare',`${a.rank}-${b.rank}`);url.hash='';
+    const url=new URL(currentMatchupLink(a,b));
     const aGames=seasonGames(a),bGames=seasonGames(b);
     const gamesText= aGames===null||bGames===null ? 'Games-played information is unavailable for at least one player in the original source.' : `Games played in the source: ${a.name} ${aGames} · ${b.name} ${bGames}.`;
-    panel.innerHTML=`<div class="hub-title compare-title"><div><span class="eyebrow">4DK BASKETBALL · HEAD-TO-HEAD</span>
+    panel.innerHTML=`<div class="hub-title compare-title"><div><span class="eyebrow">4DK BASKETBALL · HEAD-TO-HEAD · ${editionBadge}</span>
     <h2>THE PLAYER SHOWDOWN.</h2>
     <p>Pick any two of our established Top 50. See their published numbers and complete original 4DK evaluations side by side. We don't invent a winner.</p></div></div>
     <div class="compare-picker" aria-label="Choose two ranked players"><label for="compare-select-a">PLAYER ONE<select id="compare-select-a">${compareOptions(a.rank,b.rank)}</select></label>
      <button class="compare-swap" type="button" id="compare-swap" aria-label="Swap player positions" title="Swap players">⇄ <span>SWAP</span></button>
      <label for="compare-select-b">PLAYER TWO<select id="compare-select-b">${compareOptions(b.rank,a.rank)}</select></label></div>
     <div class="compare-presets" role="group" aria-label="Quick matchup examples"><span>QUICK MATCHUPS</span>
-      <button type="button" data-matchup="1-3">WEMBY / SGA</button><button type="button" data-matchup="2-5">LUKA / JOKIĆ</button><button type="button" data-matchup="24-25">FLAGG / WAGNER</button>
+      <button type="button" data-matchup="1-3">WEMBY / SGA</button><button type="button" data-matchup="2-5">LUKA / JOKIĆ</button><button type="button" data-matchup="${state.players.find(p=>p.name==='Cooper Flagg')?.rank}-${state.players.find(p=>p.name==='Franz Wagner')?.rank}">FLAGG / WAGNER</button>
     </div>
     <div class="compare-card-grid">${comparePortrait(a,'a')}<div class="compare-vs" aria-hidden="true">VS</div>${comparePortrait(b,'b')}</div>
     <div class="compare-rank-note"><span><b>4DK BOARD POSITION</b><br>#${a.rank} ${esc(a.name)} · #${b.rank} ${esc(b.name)}</span>
        <span class="compare-rank-gap">${Math.abs(a.rank-b.rank)} RANK ${Math.abs(a.rank-b.rank)===1?'PLACE':'PLACES'} APART</span></div>
-    <div class="compare-stats"><div class="compare-stats-head"><span class="eyebrow">2026–27 · PUBLISHED PLAYER STAT LINES</span><h3>BY THE NUMBERS.</h3><p>Values use verified current-season averages when available, otherwise the original edition snapshot. Bars are proportional within each statistic, not a composite score.</p></div>
+    <div class="compare-stats"><div class="compare-stats-head"><span class="eyebrow">2026–27 · PUBLISHED PLAYER STAT LINES</span><h3>BY THE NUMBERS.</h3><p>Values use the exact published ${editionName} edition snapshot. Bars are proportional within each statistic, not a composite score.</p></div>
       <div class="compare-metric-names"><span>${esc(a.name)}</span><span>${esc(b.name)}</span></div>
       ${compareMetric(a,b,'POINTS','PPG')}${compareMetric(a,b,'REBOUNDS','RPG')}${compareMetric(a,b,'ASSISTS','APG')}
       ${compareMetric(a,b,'GAMES PLAYED','G')}${compareMetric(a,b,'FIELD GOAL %','FG%')}
       <div class="compare-stat-raw"><div><strong>${esc(a.name)}</strong><p>${esc(a.stats||'Not supplied')}</p><small>${esc(a.statLabel||'Edition snapshot')}</small></div><div><strong>${esc(b.name)}</strong><p>${esc(b.stats||'Not supplied')}</p><small>${esc(b.statLabel||'Edition snapshot')}</small></div></div>
-      <p class="fineprint">${esc(gamesText)} Different game totals and injury absences affect interpretation. A dash (—) means the published source does not supply a comparable value; it does not mean zero.</p>
+      ${a.latestStats&&b.latestStats?`<div class="compare-stat-raw"><div><strong>Latest verified · ${esc(a.name)}</strong><p>${esc(a.latestStats)}</p><small>${esc(a.latestLabel)}</small></div><div><strong>Latest verified · ${esc(b.name)}</strong><p>${esc(b.latestStats)}</p><small>${esc(b.latestLabel)}</small></div></div>`:''}<p class="fineprint">${esc(gamesText)} Different game totals and injury absences affect interpretation. A dash (—) means the published source does not supply a comparable value; it does not mean zero.</p>
     </div>
     ${verdictMarkup(a,b)}
     <div class="compare-essays-head"><span class="eyebrow">4DK SCOUTING ROOM</span><h2>THE ORIGINAL ARGUMENTS.</h2><p>These are the actual words from our existing Top 50, not a condensed or newly generated verdict.</p></div>
@@ -439,7 +450,7 @@
   function setMatchup(a,b){
     if(!Number.isInteger(a)||!Number.isInteger(b)||a<1||a>50||b<1||b>50||a===b)return;
     state.compareA=a;state.compareB=b;
-    const url=new URL(location.href);url.searchParams.set('compare',`${a}-${b}`);
+    const url=new URL(location.href);url.searchParams.set('edition',edition);url.searchParams.set('compare',`${a}-${b}`);
     try {history.replaceState(null,'',url.pathname+url.search+url.hash);} catch (_) { /* local/offline preview origin */ }
     renderCompare();
   }
@@ -452,10 +463,8 @@
       const data=readPlayers(pDoc);state.players=data.players;state.history=data.history;
       state.teams=readTeams(tDoc);
       try {
-        const api=window.FourDKSeasonStats;
-        const verified=await api.load();
-        for(const p of state.players){const row=api.find(verified,p.name);if(row){p.stats=api.line(row);p.statLabel=verified.label;}}
-      } catch (_) { /* Retain explicitly dated editorial snapshots. */ }
+        if(monthly){const api=window.FourDKSeasonStats;const verified=await api.load();for(const p of state.players){const row=api.find(verified,p.name);if(row){p.latestStats=api.line(row);p.latestLabel=verified.label;}}}
+      } catch (_) { /* Edition snapshots remain the source of truth. */ }
       if(location.hash){const rank=Number(location.hash.slice(1).replace('player-',''));if(rank>=1&&rank<=50)state.playerRank=rank;}
       const requested=new URLSearchParams(location.search).get('compare');
       if(requested){const match=/^(\d{1,2})-(\d{1,2})$/.exec(requested);if(match){const a=Number(match[1]),b=Number(match[2]);if(a>=1&&a<=50&&b>=1&&b<=50&&a!==b){state.compareA=a;state.compareB=b;state.tab='compare';tabMarkup('compare');}}}
