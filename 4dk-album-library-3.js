@@ -105,7 +105,8 @@
       {name:'Me Against the World',artist:'2Pac',href:'album-files-me-against-the-world.html',vol:'five',cover:'me-against-the-world-original.webp',rating:'9.4'},
       {name:'Soul Food',artist:'Goodie Mob',href:'album-files-soul-food.html',vol:'six',cover:'https://townsquare.media/site/812/files/2016/11/goodie-mob-soul-food1.jpg',rating:'9.1'},
       {name:"Lord Willin'",artist:'Clipse',href:'album-files-lord-willin.html',vol:'six',cover:'lord-willin-original.webp',rating:'9.2'},
-      {name:'Supa Dupa Fly',artist:'Missy Elliott',href:'album-files-supa-dupa-fly.html',vol:'six',cover:'supa-dupa-fly-original.webp',rating:'9.1'}
+      {name:'Supa Dupa Fly',artist:'Missy Elliott',href:'album-files-supa-dupa-fly.html',vol:'six',cover:'supa-dupa-fly-original.webp',rating:'9.1'},
+      {name:'Aquemini',artist:'OutKast',href:'album-files-aquemini.html',vol:'six',cover:'aquemini-original.webp',rating:'9.2'}
     ];
     let volume='all',q='',covers={}; const volLabel={one:'I',two:'II',three:'III',four:'IV',five:'V',six:'VI'};
     const output=$('#fx-album-results'),detail=$('#fx-album-detail');
