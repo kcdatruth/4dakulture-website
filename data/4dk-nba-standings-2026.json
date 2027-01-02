@@ -1,7 +1,7 @@
 {
   "league": "NBA",
   "season": "2026-27",
-  "updated_utc": "2027-01-01 16:50 UTC",
+  "updated_utc": "2027-01-02 15:36 UTC",
   "source": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings",
   "status": "verified",
   "teams": [
@@ -9,11 +9,22 @@
       "id": "24",
       "name": "San Antonio Spurs",
       "abbreviation": "SA",
-      "wins": 30,
+      "wins": 31,
       "losses": 6,
       "ties": null,
-      "pct": 0.833,
+      "pct": 0.838,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+      "group": "overall"
+    },
+    {
+      "id": "2",
+      "name": "Boston Celtics",
+      "abbreviation": "BOS",
+      "wins": 26,
+      "losses": 8,
+      "ties": null,
+      "pct": 0.765,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
       "group": "overall"
     },
     {
@@ -28,35 +39,13 @@
       "group": "overall"
     },
     {
-      "id": "2",
-      "name": "Boston Celtics",
-      "abbreviation": "BOS",
-      "wins": 25,
-      "losses": 8,
-      "ties": null,
-      "pct": 0.758,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-      "group": "overall"
-    },
-    {
-      "id": "10",
-      "name": "Houston Rockets",
-      "abbreviation": "HOU",
-      "wins": 22,
-      "losses": 11,
-      "ties": null,
-      "pct": 0.667,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
-      "group": "overall"
-    },
-    {
       "id": "20",
       "name": "Philadelphia 76ers",
       "abbreviation": "PHI",
-      "wins": 22,
+      "wins": 23,
       "losses": 12,
       "ties": null,
-      "pct": 0.647,
+      "pct": 0.657,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
       "group": "overall"
     },
@@ -64,11 +53,22 @@
       "id": "6",
       "name": "Dallas Mavericks",
       "abbreviation": "DAL",
-      "wins": 20,
+      "wins": 21,
       "losses": 11,
       "ties": null,
-      "pct": 0.645,
+      "pct": 0.656,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+      "group": "overall"
+    },
+    {
+      "id": "10",
+      "name": "Houston Rockets",
+      "abbreviation": "HOU",
+      "wins": 22,
+      "losses": 12,
+      "ties": null,
+      "pct": 0.647,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
       "group": "overall"
     },
     {
@@ -94,6 +94,17 @@
       "group": "overall"
     },
     {
+      "id": "8",
+      "name": "Detroit Pistons",
+      "abbreviation": "DET",
+      "wins": 21,
+      "losses": 13,
+      "ties": null,
+      "pct": 0.618,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+      "group": "overall"
+    },
+    {
       "id": "1",
       "name": "Atlanta Hawks",
       "abbreviation": "ATL",
@@ -102,17 +113,6 @@
       "ties": null,
       "pct": 0.606,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-      "group": "overall"
-    },
-    {
-      "id": "8",
-      "name": "Detroit Pistons",
-      "abbreviation": "DET",
-      "wins": 20,
-      "losses": 13,
-      "ties": null,
-      "pct": 0.606,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
       "group": "overall"
     },
     {
@@ -149,17 +149,6 @@
       "group": "overall"
     },
     {
-      "id": "19",
-      "name": "Orlando Magic",
-      "abbreviation": "ORL",
-      "wins": 18,
-      "losses": 15,
-      "ties": null,
-      "pct": 0.545,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-      "group": "overall"
-    },
-    {
       "id": "22",
       "name": "Portland Trail Blazers",
       "abbreviation": "POR",
@@ -168,6 +157,17 @@
       "ties": null,
       "pct": 0.545,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+      "group": "overall"
+    },
+    {
+      "id": "19",
+      "name": "Orlando Magic",
+      "abbreviation": "ORL",
+      "wins": 18,
+      "losses": 16,
+      "ties": null,
+      "pct": 0.529,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
       "group": "overall"
     },
     {
@@ -226,6 +226,17 @@
       "group": "overall"
     },
     {
+      "id": "28",
+      "name": "Toronto Raptors",
+      "abbreviation": "TOR",
+      "wins": 15,
+      "losses": 19,
+      "ties": null,
+      "pct": 0.441,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+      "group": "overall"
+    },
+    {
       "id": "30",
       "name": "Charlotte Hornets",
       "abbreviation": "CHA",
@@ -234,17 +245,6 @@
       "ties": null,
       "pct": 0.424,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-      "group": "overall"
-    },
-    {
-      "id": "28",
-      "name": "Toronto Raptors",
-      "abbreviation": "TOR",
-      "wins": 14,
-      "losses": 19,
-      "ties": null,
-      "pct": 0.424,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
       "group": "overall"
     },
     {
@@ -274,9 +274,9 @@
       "name": "Washington Wizards",
       "abbreviation": "WSH",
       "wins": 12,
-      "losses": 22,
+      "losses": 23,
       "ties": null,
-      "pct": 0.353,
+      "pct": 0.343,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
       "group": "overall"
     },
@@ -285,9 +285,9 @@
       "name": "Utah Jazz",
       "abbreviation": "UTAH",
       "wins": 9,
-      "losses": 25,
+      "losses": 26,
       "ties": null,
-      "pct": 0.265,
+      "pct": 0.257,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
       "group": "overall"
     },
@@ -307,9 +307,9 @@
       "name": "LA Clippers",
       "abbreviation": "LAC",
       "wins": 6,
-      "losses": 27,
+      "losses": 28,
       "ties": null,
-      "pct": 0.182,
+      "pct": 0.176,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
       "group": "overall"
     },
@@ -318,9 +318,9 @@
       "name": "Milwaukee Bucks",
       "abbreviation": "MIL",
       "wins": 5,
-      "losses": 30,
+      "losses": 31,
       "ties": null,
-      "pct": 0.143,
+      "pct": 0.139,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
       "group": "overall"
     },
